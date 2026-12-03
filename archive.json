@@ -1,5 +1,361 @@
 [
   {
+    "reportDate": "2026-12-04",
+    "visibleDate": "2026.12.04",
+    "basis": "",
+    "articleCount": 12,
+    "articles": [
+      {
+        "id": "clip-20261204-0",
+        "rank": 0,
+        "section": "국민성장펀드",
+        "subCategory": "정책펀드",
+        "rawSection": "국민성장펀드",
+        "title": "스틱, 1조 규모 국민성장펀드 스케일업 펀드 결성",
+        "titleBadges": [],
+        "source": "딜사이트",
+        "sourceBadge": "딜",
+        "sourceIconUrl": "https://dealsite.co.kr/static/images/favicon.svg",
+        "sourceIconStyle": "",
+        "url": "https://dealsite.co.kr/articles/174058",
+        "summaryText": "스틱인베스트먼트가 1조원 규모의 국민성장펀드 스케일업 분야 첫 펀드 결성을 완료했다. 산업은행 등 30곳 이상의 기관투자자가 참여했으며, 기업가치 1000억원 이상의 벤처·중소·중견기업에 성장자본을 공급한다.",
+        "summaryLines": [
+          "스틱인베스트먼트가 1조원 규모의 국민성장펀드 스케일업 분야 첫 펀드 결성을 완료",
+          "산업은행 등 30곳 이상의 기관투자자가 참여했으며, 기업가치 1000억원 이상의 벤처·중소·중견기업에 성장자본을…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 1,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [
+          "한국산업은행"
+        ],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": []
+      },
+      {
+        "id": "clip-20261204-1",
+        "rank": 1,
+        "section": "국민성장펀드",
+        "subCategory": "정책펀드",
+        "rawSection": "국민성장펀드",
+        "title": "스틱인베, ‘1조’ 국민성장펀드 스케일업 1호 펀드 결성",
+        "titleBadges": [],
+        "source": "매일경제",
+        "sourceBadge": "매",
+        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.mk.co.kr/news/stock/12225301",
+        "summaryText": "목표액 2배 달성…30개 기관 출자 사모펀드(PEF) 운용사 스틱인베스트먼트가 스케일업 분야 첫 번째 펀드를... 지난 7월 국민성장펀드 2차 출자사업 스케일업 분야 위탁운용사(GP)로 뽑힌 지 약 4개월 만이다.",
+        "summaryLines": [
+          "목표액 2배 달성",
+          "30개 기관 출자 사모펀드(PEF) 운용사 스틱인베스트먼트가 스케일업 분야 첫 번째 펀드를",
+          "지난 7월 국민성장펀드 2차 출자사업 스케일업 분야 위탁운용사(GP)로 뽑힌 지 약 4개월 만이다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 1,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": []
+      },
+      {
+        "id": "clip-20261204-2",
+        "rank": 2,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "MBK의 일본행이 남긴 씁쓸함",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더",
+        "sourceIconUrl": "https://image.thebell.co.kr/thebell10/img/2020/top-logo.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 17px;",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611261541240280103337",
+        "summaryText": "올해만 벌써 5건의 대형 인수합병(M&A) 거래를 추진했다. 간병·생활 서비스부터 소재, 부동산, 테크까지 분야도 다양하다.",
+        "summaryLines": [
+          "올해만 벌써 5건의 대형 인수합병(M&A) 거래를 추진",
+          "간병·생활 서비스부터 소재, 부동산, 테크까지 분야도 다양하다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "엠비케이파트너스"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": []
+      },
+      {
+        "id": "clip-20261204-3",
+        "rank": 3,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "KB뱅크 인니, 스틱-유진PE 엑시트 가닥…새 FI 찾는다",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더",
+        "sourceIconUrl": "https://image.thebell.co.kr/thebell10/img/2020/top-logo.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 17px;",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612012346282400104093",
+        "summaryText": "KB뱅크 인도네시아(구 KB부코핀은행)에 2500억원 규모로 투자한 스틱인베스트먼트-유진프라이빗에쿼티(PE) 컨소시엄이 투자 회수 수순을 밟을 전망이다. 스틱-유진PE 컨소시엄은 앞서 계약 만기 연장(롤오버)을 제안했지만 KB 측은 투자자를 교체하는 쪽으로 방향을 잡은",
+        "summaryLines": [
+          "KB뱅크 인도네시아(구 KB부코핀은행)에 2500억원 규모로 투자한 스틱인베스트먼트-유진프라이빗에쿼티(PE) 컨소…",
+          "스틱-유진PE 컨소시엄은 앞서 계약 만기 연장(롤오버)을 제안했지만 KB 측은 투자자를 교체하는 쪽으로 방향을 잡은"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "스틱인베스트먼트",
+          "유진프라이빗에쿼티"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": []
+      },
+      {
+        "id": "clip-20261204-4",
+        "rank": 4,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "고려아연 \"MBK·영풍, 투자 원금 회수와 성과 외면…손실만 부각\"",
+        "titleBadges": [],
+        "source": "연합인포맥스",
+        "sourceBadge": "연",
+        "sourceIconUrl": "https://news.einfomax.co.kr/image/logo/snslogo_20231006045256.png",
+        "sourceIconStyle": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447959",
+        "summaryText": "고려아연[010130]은 MBK파트너스와 영풍[000670]이 타이드스퀘어 지분 매각을 빌미로 무리한 의혹을 제기하고 있다는 입장을 내놨다. 해당 사안은 이미 고려아연의 재무제표 등에 지속 반영해 온 내용이라고도 강조했다.고려아연은 3일 입장문을 통해 \"고려아연의 일부 펀드 투자에서 발생한 손실만을 부각하며 회사 자금이 특정 목적을 위해 사용된 것처럼 일방적 주장을 내놓는 것은 명백한 논리적 비약이자 사실 왜곡\"이라고 비판했다.이를 두고 \"고려아연에 대한 부정적 인식을 확대 재생산해 사모펀드 MBK가 추진하는 약탈적 M&A를 성공",
+        "summaryLines": [
+          "고려아연[010130]은 MBK파트너스와 영풍[000670]이 타이드스퀘어 지분 매각을 빌미로 무리한 의혹을 제기…",
+          "해당 사안은 이미 고려아연의 재무제표 등에 지속 반영해 온 내용이라고도 강조",
+          "고려아연은 3일 입장문을 통해 \"고려아연의 일부 펀드 투자에서 발생한 손실만을 부각하며 회사 자금이 특정 목적을…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "엠비케이파트너스"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": []
+      },
+      {
+        "id": "clip-20261204-5",
+        "rank": 5,
+        "section": "LP",
+        "subCategory": "Allocation",
+        "rawSection": "LP",
+        "title": "성장금융, '2026 모험투자포럼' 성료…올해 2.2조 출자",
+        "titleBadges": [],
+        "source": "블로터",
+        "sourceBadge": "블",
+        "sourceIconUrl": "https://www.bloter.net/image/logo/snslogo_20240118025249.png",
+        "sourceIconStyle": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680368",
+        "summaryText": "한국성장금융투자운용이 '2026 모험투자포럼'을 열고 국내 모험자본의 글로벌 투자 방향을 모색했다고 3일 밝혔다. 올해 10월 말 기준 약정액 13조9000억원 규모의 모펀드를 운용하는 성장금융은 올해 약 2조2000억원을 출자했다.성장금융은 이날 서울 여의도 SK증권빌딩 본사 대강당",
+        "summaryLines": [
+          "한국성장금융투자운용이 '2026 모험투자포럼'을 열고 국내 모험자본의 글로벌 투자 방향을 모색했다고 3일",
+          "올해 10월 말 기준 약정액 13조9000억원 규모의 모펀드를 운용하는 성장금융은 올해 약 2조2000억원을 출자",
+          "성장금융은 이날 서울 여의도 SK증권빌딩 본사 대강당"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [
+          "한국성장금융"
+        ],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": []
+      },
+      {
+        "id": "clip-20261204-6",
+        "rank": 6,
+        "section": "GP",
+        "subCategory": "Fundraising",
+        "rawSection": "GP",
+        "title": "스틱인베, 1조 스케일업 펀드 결성…목표액 '두 배'",
+        "titleBadges": [],
+        "source": "이투데이",
+        "sourceBadge": "투",
+        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
+        "url": "https://www.etoday.co.kr/news/view/2656571",
+        "summaryText": "▲스틱인베스트먼트 (스틱인베스트먼트)국내 사모펀드(PEF) 운용사 스틱인베스트먼트가 1조원 규모의 성장자본(그로쓰캐피탈) 펀드 조성을 마무리했다.",
+        "summaryLines": [
+          "펀드 조성·운용 업데이트"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": []
+      },
+      {
+        "id": "clip-20261204-7",
+        "rank": 7,
+        "section": "GP",
+        "subCategory": "Fundraising",
+        "rawSection": "GP",
+        "title": "스틱인베, 1조 스케일업 펀드 결성 [시그널]",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20122399",
+        "summaryText": "국내 사모펀드(PEF) 운용사 스틱인베스트먼트가 1조 원 규모 ‘스틱 케이스케일업 사모투자 합자회사’를 지난달 30일 결성 완료했다고 3일 밝혔다. 올 7월 국민성장펀드 2차 출자사업 스케일업 분야 위탁운용사(GP)로 선정된 지 약 넉 달 만이다.",
+        "summaryLines": [
+          "국내 사모펀드(PEF) 운용사 스틱인베스트먼트가 1조 원 규모 ‘스틱 케이스케일업 사모투자 합자회사’를 지난달 3…",
+          "올 7월 국민성장펀드 2차 출자사업 스케일업 분야 위탁운용사(GP)로 선정된 지 약 넉 달 만이다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": []
+      },
+      {
+        "id": "clip-20261204-8",
+        "rank": 8,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "스틱PE, 정책자금 2000억으로 1兆 실탄 마련…'K-유니콘' 키운다 [fn마켓워치]",
+        "titleBadges": [],
+        "source": "파이낸셜뉴스",
+        "sourceBadge": "파",
+        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
+        "sourceIconStyle": "",
+        "url": "https://www.fnnews.com/news/202612031532431981",
+        "summaryText": "국내 1세대 사모펀드(PEF) 운용사 스틱인베스트먼트가 1조원 규모의 성장자본을 확보했다. 국민성장펀드 정책출자금 2000억원을 마중물로 당초 목표의 두 배에 달하는 자금을 모았다.",
+        "summaryLines": [
+          "국내 1세대 사모펀드(PEF) 운용사 스틱인베스트먼트가 1조원 규모의 성장자본을 확보",
+          "국민성장펀드 정책출자금 2000억원을 마중물로 당초 목표의 두 배에 달하는 자금을 모았다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": []
+      },
+      {
+        "id": "clip-20261204-9",
+        "rank": 9,
+        "section": "GP",
+        "subCategory": "Track Record",
+        "rawSection": "GP",
+        "title": "고려아연 \"MBK·영풍, 무리한 의혹 제기 반복…투자 성과 감추고 손실만 부각\"",
+        "titleBadges": [],
+        "source": "뉴시스",
+        "sourceBadge": "뉴",
+        "sourceIconUrl": "https://img1.newsis.com/n_www/images/ci/2024/logo2024.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 11px;",
+        "url": "https://www.newsis.com/view/NISX20261203_0003895038",
+        "summaryText": "MBK·영풍 의혹 제기에 반박 입장문 \"MBK·영풍, 수익 창출 철저히 외면\" \"허위 의혹 제기, 경영 활동에 부담\"",
+        "summaryLines": [
+          "MBK·영풍 의혹 제기에 반박 입장문 \"MBK·영풍",
+          "수익 창출 철저히 외면\" \"허위 의혹 제기",
+          "경영 활동에 부담"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [
+          "엠비케이파트너스"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": []
+      },
+      {
+        "id": "clip-20261204-10",
+        "rank": 10,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "[마켓인]첨단기업 찾아 나선 중국 자본…韓 자본시장에 '러브콜'",
+        "titleBadges": [],
+        "source": "이데일리",
+        "sourceBadge": "이",
+        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01282486645675240",
+        "summaryText": "이 기사는 2026년12월03일 17시55분에 마켓인 프리미엄 콘텐츠로 선공개 되었습니다. 중국 자본시장 관계자들과 지방정부가 국내 기업을 현지에 유치시키기 위해 발 벗고 나섰다.",
+        "summaryLines": [
+          "중국 자본시장 관계자들과 지방정부가 국내 기업을 현지에 유치시키기 위해 발 벗고"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": []
+      },
+      {
+        "id": "clip-20261204-11",
+        "rank": 11,
+        "section": "Market",
+        "subCategory": "Market View",
+        "rawSection": "Market",
+        "title": "베어허그 시각 차이 드러낸 사모펀드와 행동주의",
+        "titleBadges": [],
+        "source": "아시아경제",
+        "sourceBadge": "아",
+        "sourceIconUrl": "https://cwstatic.asiae.co.kr/asiae_v2/asiae_news.png",
+        "sourceIconStyle": "",
+        "url": "https://www.asiae.co.kr/article/2026120315035817754",
+        "summaryText": "이른바 '한국형 베어허그' 법안을 두고 자본시장 업권 간 시각 차이가 뚜렷하다.",
+        "summaryLines": [
+          "이른바 '한국형 베어허그' 법안을 두고 자본시장 업권 간 시각 차이가 뚜렷하다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 5,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": []
+      }
+    ]
+  },
+  {
     "reportDate": "2026-12-03",
     "visibleDate": "2026.12.03",
     "basis": "",
@@ -14106,494 +14462,6 @@
           "IBK기업은행",
           "한국수출입은행"
         ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      }
-    ]
-  },
-  {
-    "reportDate": "2026-11-04",
-    "visibleDate": "2026.11.04",
-    "basis": "",
-    "articleCount": 17,
-    "articles": [
-      {
-        "id": "clip-20261104-0",
-        "rank": 0,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "고금리가 바꾼 M&A 공식…차입 대신 현금으로",
-        "titleBadges": [],
-        "source": "매일경제",
-        "sourceBadge": "매",
-        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.mk.co.kr/news/stock/12195065",
-        "summaryText": "8%대 인수금융 이자부담에차입 25% 수준으로 낮추고기존 출자자 공동펀드 활용금융사 인수금융 경쟁 치열무리한 주선 부메랑 될수도",
-        "summaryLines": [
-          "8%대 인수금융 이자부담에차입 25% 수준으로 낮추고기존 출자자 공동펀드 활용금융사 인수금융 경쟁 치열무리한 주선…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-1",
-        "rank": 1,
-        "section": "Deal",
-        "subCategory": "Issue",
-        "rawSection": "Deal",
-        "title": "“한진도, 호반도 우리 고객”… 한진칼 분쟁에 사모펀드는 침묵",
-        "titleBadges": [],
-        "source": "조선비즈",
-        "sourceBadge": "조",
-        "sourceIconUrl": "https://biz.chosun.com/pf/resources/icons/favicon_chosun.png?d=446",
-        "sourceIconStyle": "",
-        "url": "https://biz.chosun.com/stock/market_trend/2026/11/04/SKCFSRZNVFG2JMIH5OSIO5DXYI",
-        "summaryText": "대형 PEF, 한진칼 분쟁 미대응 방침 한진은 매도자, 호반은 원매자…모두 고객 호반 한진칼 단가 5만원대…고점 투자는 부담 국민연금 적대적 M&A 출자 배제도 우려 요인 이 기사는 2026년 11월 3일 15시 39분 조선비즈 머니무브(MM) 사이트에 표출됐습니다.",
-        "summaryLines": [
-          "대형 PEF, 한진칼 분쟁 미대응 방침 한진은 매도자, 호반은 원매자",
-          "모두 고객 호반 한진칼 단가 5만원대",
-          "고점 투자는 부담 국민연금 적대적 M&A 출자 배제도 우려 요인"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-2",
-        "rank": 2,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "[길 잃은 의무공개매수] M&A 위축? 이미 '100% 매수 후 상폐'가 대세",
-        "titleBadges": [],
-        "source": "블로터",
-        "sourceBadge": "블",
-        "sourceIconUrl": "https://www.bloter.net/image/logo/snslogo_20240118025249.png",
-        "sourceIconStyle": "",
-        "url": "https://www.bloter.net/news/articleView.html?idxno=677506",
-        "summaryText": "외환위기 직후 폐지됐던 의무공개매수제도가 28년 만에 국회 문턱을 넘으려 하고 있다. 기업 결합 과정에서 지배주주가 독점하던 경영권 프리미엄을 일반 소액주주와 나누고 '코리아 디스카운트'를 해소하겠다는 취지다.",
-        "summaryLines": [
-          "외환위기 직후 폐지됐던 의무공개매수제도가 28년 만에 국회 문턱을 넘으려 하고 있다",
-          "기업 결합 과정에서 지배주주가 독점하던 경영권 프리미엄을 일반 소액주주와 나누고 '코리아 디스카운트'를 해소하겠다…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-3",
-        "rank": 3,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "[카카오모빌리티 M&A] ADR 비협조한 김범수…결국 TPG 국제중재 신청",
-        "titleBadges": [],
-        "source": "딜사이트",
-        "sourceBadge": "딜",
-        "sourceIconUrl": "https://dealsite.co.kr/static/images/favicon.svg",
-        "sourceIconStyle": "",
-        "url": "https://dealsite.co.kr/articles/171821",
-        "summaryText": "TPG가 카카오를 상대로 홍콩국제중재센터에 국제중재를 신청했다. TPG는 2017년과 2021년 약 5900억원을 투자해 지분 약 29%를 보유하고 있다.",
-        "summaryLines": [
-          "TPG가 카카오를 상대로 홍콩국제중재센터에 국제중재를 신청",
-          "TPG는 2017년과 2021년 약 5900억원을 투자해 지분 약 29%를 보유하고 있다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-4",
-        "rank": 4,
-        "section": "Deal",
-        "subCategory": "Ownership",
-        "rawSection": "Deal",
-        "title": "매출 70% '점프'…웰투시 만난 엔코스, ‘스킨케어 ODM’ 선두 노린다 [PEF 밸류업 사례탐구]",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://marketinsight.hankyung.com/article/202611033107r",
-        "summaryText": "매출 70% '점프'…웰투시 만난 엔코스, ‘스킨케어 ODM’ 선두 노린다 [PEF 밸류업 사례탐구], 과감한 설비 투자 적중 글로벌 300여 개 고객사 확보",
-        "summaryLines": [
-          "매출 70% '점프'",
-          "웰투시 만난 엔코스, ‘스킨케어 ODM’ 선두 노린다 [PEF 밸류업 사례탐구], 과감한 설비 투자 적중 글로벌…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-5",
-        "rank": 5,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "한국콜마 손잡은 산은인베스트, 블루엠텍 인수 눈앞",
-        "titleBadges": [],
-        "source": "뉴스톱",
-        "sourceBadge": "톱",
-        "sourceIconUrl": "https://cdn.newstopkorea.com/image/logo/toplogo_20250923031735.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 5px;",
-        "url": "https://www.newstopkorea.com/news/articleView.html?idxno=48731",
-        "summaryText": "국내 사모펀드(PEF) 운용사 산은인베스트먼트가 한국콜마그룹 지주사 콜마홀딩스와 손잡고 의약품 유통 플랫폼 기업 블루엠텍을 총 591억원에 인수한다.",
-        "summaryLines": [
-          "국내 사모펀드(PEF) 운용사 산은인베스트먼트가 한국콜마그룹 지주사 콜마홀딩스와 손잡고 의약품 유통 플랫폼 기업…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "산은인베스트먼트"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-6",
-        "rank": 6,
-        "section": "Deal",
-        "subCategory": "Ownership",
-        "rawSection": "Deal",
-        "title": "[길 잃은 의무공개매수] 손발 안 맞는 밸류업 입법…\"베어허그와 양립 불가\"",
-        "titleBadges": [],
-        "source": "블로터",
-        "sourceBadge": "블",
-        "sourceIconUrl": "https://www.bloter.net/image/logo/snslogo_20240118025249.png",
-        "sourceIconStyle": "",
-        "url": "https://www.bloter.net/news/articleView.html?idxno=677508",
-        "summaryText": "외환위기 직후 폐지됐던 의무공개매수제도가 28년 만에 국회 문턱을 넘으려 하고 있다. 기업 결합 과정에서 지배주주가 독점하던 경영권 프리미엄을 일반 소액주주와 나누고 '코리아 디스카운트'를 해소하겠다는 취지다.",
-        "summaryLines": [
-          "외환위기 직후 폐지됐던 의무공개매수제도가 28년 만에 국회 문턱을 넘으려 하고 있다",
-          "기업 결합 과정에서 지배주주가 독점하던 경영권 프리미엄을 일반 소액주주와 나누고 '코리아 디스카운트'를 해소하겠다…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-7",
-        "rank": 7,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "신공장에 300억 베팅…엔코스 1년 만에 매출 70%↑",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://www.hankyung.com/article/2026110335501",
-        "summaryText": "신공장에 300억 베팅…엔코스 1년 만에 매출 70%↑, PEF 밸류업 경영권 인수한 웰투시인베 시설투자 규모 2배로 늘려",
-        "summaryLines": [
-          "신공장에 300억 베팅",
-          "엔코스 1년 만에 매출 70%↑, PEF 밸류업 경영권 인수한 웰투시인베 시설투자 규모 2배로 늘려"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "웰투시인베스트먼트"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-8",
-        "rank": 8,
-        "section": "LP",
-        "subCategory": "Governance",
-        "rawSection": "LP",
-        "title": "동양생명 팔고 배상금 독박…유안타, VIG·국민연금 상대 1350억 소송 2심 본격화[Invest&Law]",
-        "titleBadges": [],
-        "source": "아시아경제",
-        "sourceBadge": "아",
-        "sourceIconUrl": "https://cwstatic.asiae.co.kr/asiae_v2/asiae_news.png",
-        "sourceIconStyle": "",
-        "url": "https://www.asiae.co.kr/article/2026110217363018644",
-        "summaryText": "동양생명 지분 3%를 팔았다가 손해배상금 등 1910억원을 떠안은 유안타증권이 사모펀드(PEF) 운용사 VIG파트너스 측 .",
-        "summaryLines": [
-          "동양생명 지분 3%를 팔았다가 손해배상금 등 1910억원을 떠안은 유안타증권이 사모펀드(PEF) 운용사 VIG파트…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [
-          "브이아이지파트너스",
-          "유안타증권"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-9",
-        "rank": 9,
-        "section": "LP",
-        "subCategory": "Allocation",
-        "rawSection": "LP",
-        "title": "아크앤파트너스, 과기공·군공 등 LP 출자 유치…3000억 확보",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://www.hankyung.com/article/202611020937O",
-        "summaryText": "아크앤파트너스, 과기공·군공 등 LP 출자 유치…3000억 확보, 배경민 기자, 경제",
-        "summaryLines": [
-          "3000억 확보, 배경민 기자, 경제"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [
-          "아크앤파트너스"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "과학기술인공제회",
-          "군인공제회"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-10",
-        "rank": 10,
-        "section": "LP",
-        "subCategory": "Governance",
-        "rawSection": "LP",
-        "title": "국내 최대 '71조' 국민연금 부동산실 쇄신 시험대…핵심 과제는",
-        "titleBadges": [],
-        "source": "연합인포맥스",
-        "sourceBadge": "연",
-        "sourceIconUrl": "https://news.einfomax.co.kr/image/logo/snslogo_20231006045256.png",
-        "sourceIconStyle": "",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4442805",
-        "summaryText": "국내 부동산투자 시장의 최대 출자자(LP)인 국민연금의 부동산투자실 책임자가 해임되면서 '큰손'의 후속 대응과 향후 행보에 시장 참가자들의 관심이 쏠리고 있다.이들은 부동산투자 전문성은 물론, 기금운용 원칙에 충실한 후임 인선을 최우선 과제로 꼽았다. 특히 외부의 정치적 영향력에 흔들리지 않고 독립적인 의사결정을 내릴 수 있는 내부통제 체계를 확립하는 계기로 삼아야 한다는 의견도 나왔다.3일 금융투자업계에 따르면 국민연금공단은 최근 열린 기금운용본부 전 부동산투자실장에 대한 징계위원회에서 해임 처분이 결정된 사실을 내부에 공지했다",
-        "summaryLines": [
-          "국내 부동산투자 시장의 최대 출자자(LP)인 국민연금의 부동산투자실 책임자가 해임되면서 '큰손'의 후속 대응과 향…",
-          "이들은 부동산투자 전문성은 물론, 기금운용 원칙에 충실한 후임 인선을 최우선 과제로 꼽았다",
-          "특히 외부의 정치적 영향력에 흔들리지 않고 독립적인 의사결정을 내릴 수 있는 내부통제 체계를 확립하는 계기로 삼아…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-11",
-        "rank": 11,
-        "section": "LP",
-        "subCategory": "Governance",
-        "rawSection": "LP",
-        "title": "기금형 수탁법인 요건 윤곽…엇갈린 증권·운용",
-        "titleBadges": [],
-        "source": "더벨",
-        "sourceBadge": "더",
-        "sourceIconUrl": "https://image.thebell.co.kr/thebell10/img/2020/top-logo.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 17px;",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202610301622145560101463",
-        "summaryText": "정부가 기금형 퇴직연금의 수탁법인 설립 주체와 요건을 구체화했다. 증권업계는 참여 가능한 유형이 금융기관 개방형 하나로 한정된 점을 우려하고 운용업계는 외부위탁운용(OCIO) 시장이 열린다는 점을 기대한다.",
-        "summaryLines": [
-          "정부가 기금형 퇴직연금의 수탁법인 설립 주체와 요건을 구체화",
-          "증권업계는 참여 가능한 유형이 금융기관 개방형 하나로 한정된 점을 우려하고 운용업계는 외부위탁운용(OCIO) 시장…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-12",
-        "rank": 12,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "한국PE연합회 출범 앞두고 99곳 '결집'…소시어스 합류",
-        "titleBadges": [],
-        "source": "더벨",
-        "sourceBadge": "더",
-        "sourceIconUrl": "https://image.thebell.co.kr/thebell10/img/2020/top-logo.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 17px;",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611020749415400106250",
-        "summaryText": "한국프라이빗에쿼티(PE)연합회 출범을 앞두고 사모펀드(PEF) 운용사가 결집에 속도를 내고 있다. 중형 PEF 운용사인 소시어스가 기존 협의회에 합류하면서 회원사가 99곳으로 늘었다.",
-        "summaryLines": [
-          "한국프라이빗에쿼티(PE)연합회 출범을 앞두고 사모펀드(PEF) 운용사가 결집에 속도를 내고 있다",
-          "중형 PEF 운용사인 소시어스가 기존 협의회에 합류하면서 회원사가 99곳으로 늘었다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "소시어스"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-13",
-        "rank": 13,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "'10년 동행' TPG 인사 해임 고려, 글로벌 FI 신뢰 시험대",
-        "titleBadges": [],
-        "source": "더벨",
-        "sourceBadge": "더",
-        "sourceIconUrl": "https://image.thebell.co.kr/thebell10/img/2020/top-logo.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 17px;",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611020824319440101649",
-        "summaryText": "카카오와 글로벌 사모펀드(PEF) 운용사 텍사스퍼시픽그룹(TPG)의 갈등이 국제중재를 넘어 이사회까지 확산하고 있다. 카카오모빌리티가 TPG 윤신원 부대표의 롯데렌탈 이사 겸임을 불허한 것이 계기가 됐다.",
-        "summaryLines": [
-          "카카오와 글로벌 사모펀드(PEF) 운용사 텍사스퍼시픽그룹(TPG)의 갈등이 국제중재를 넘어 이사회까지 확산하고 있다",
-          "카카오모빌리티가 TPG 윤신원 부대표의 롯데렌탈 이사 겸임을 불허한 것이 계기가"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-14",
-        "rank": 14,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "반도체공장의 '숨은주역'… IMM PE, 에어퍼스트 3배 신화",
-        "titleBadges": [],
-        "source": "뉴스톱",
-        "sourceBadge": "톱",
-        "sourceIconUrl": "https://cdn.newstopkorea.com/image/logo/toplogo_20250923031735.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 5px;",
-        "url": "https://www.newstopkorea.com/news/articleView.html?idxno=48718",
-        "summaryText": "반도체 공장이 단 1초도 멈추지 않고 돌아가기 위해 반드시 필요한 보이지 않는 손이 있다. 투입되는 '산업용 가스'이다.국내 사",
-        "summaryLines": [
-          "반도체 공장이 단 1초도 멈추지 않고 돌아가기 위해 반드시 필요한 보이지 않는 손이 있다",
-          "투입되는 '산업용 가스'이다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "아이엠엠프라이빗에쿼티"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-15",
-        "rank": 15,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "고려아연 “MBK·영풍, 소모적 여론전 멈추고 책임부터 돌아봐야”",
-        "titleBadges": [],
-        "source": "헤럴드경제",
-        "sourceBadge": "헤",
-        "sourceIconUrl": "https://static.heraldcorp.com/wbazic/biz/www/image/m_touch_icon180.png",
-        "sourceIconStyle": "",
-        "url": "https://biz.heraldcorp.com/article/10924529",
-        "summaryText": "고려아연이 최윤범 회장의 투자 관련 의혹을 거듭 제기하고 있는 MBK파트너스와 영풍을 향해 자신들이 직면한 중대한 논란과 책임 문제는 외면한 채 일방적인 주장과 자극",
-        "summaryLines": [
-          "고려아연이 최윤범 회장의 투자 관련 의혹을 거듭 제기하고 있는 MBK파트너스와 영풍을 향해 자신들이 직면한 중대한…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261104-16",
-        "rank": 16,
-        "section": "Market",
-        "subCategory": "Market View",
-        "rawSection": "Market",
-        "title": "어피니티, 흑자낸 락앤락 리캡…메리츠 800억 상환",
-        "titleBadges": [],
-        "source": "딜사이트",
-        "sourceBadge": "딜",
-        "sourceIconUrl": "https://dealsite.co.kr/static/images/favicon.svg",
-        "sourceIconStyle": "",
-        "url": "https://dealsite.co.kr/articles/171593",
-        "summaryText": "어피니티에쿼티파트너스가 락앤락의 흑자 전환을 바탕으로 약 1000억원 규모의 자본재조정(리캡)을 추진한다. 락앤락은 2023년 영업손실 211억원에서 2024년 영업이익 181억원으로 흑자 전환했으며, EBITDA는 77억원에서 392억원으로 증가했다.",
-        "summaryLines": [
-          "어피니티에쿼티파트너스가 락앤락의 흑자 전환을 바탕으로 약 1000억원 규모의 자본재조정(리캡)을 추진",
-          "락앤락은 2023년 영업손실 211억원에서 2024년 영업이익 181억원으로 흑자 전환했으며, EBITDA는 77…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
         "searchTerms": []
