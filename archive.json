@@ -1,5 +1,492 @@
 [
   {
+    "reportDate": "2026-12-12",
+    "visibleDate": "2026.12.12",
+    "basis": "",
+    "articleCount": 17,
+    "articles": [
+      {
+        "id": "clip-20261212-0",
+        "rank": 0,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "IMM PE, 코오롱 전자재료 2208억 인수…소부장 확대",
+        "titleBadges": [],
+        "source": "뉴스톱",
+        "sourceBadge": "톱",
+        "sourceIconUrl": "https://cdn.newstopkorea.com/image/logo/toplogo_20250923031735.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 5px;",
+        "url": "https://www.newstopkorea.com/ko-kr/articles/49659",
+        "summaryText": "국내 사모펀드(PEF) 운용사 IMM프라이빗에쿼티(IMM PE)가 코오롱인더스트리의 전자재료 사업을 인수한다. 올해 이화다이아몬드공업에 이어 반도체·디스플레이 관련 사업을 추가로 확보하는 거래다.",
+        "summaryLines": [
+          "국내 사모펀드(PEF) 운용사 IMM프라이빗에쿼티(IMM PE)가 코오롱인더스트리의 전자재료 사업을 인수",
+          "올해 이화다이아몬드공업에 이어 반도체·디스플레이 관련 사업을 추가로 확보하는 거래다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-1",
+        "rank": 1,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "IMM PE, 코오롱인더 반도체 소재 사업부 인수",
+        "titleBadges": [],
+        "source": "헤럴드경제",
+        "sourceBadge": "헤",
+        "sourceIconUrl": "https://static.heraldcorp.com/wbazic/biz/www/image/m_touch_icon180.png",
+        "sourceIconStyle": "",
+        "url": "https://biz.heraldcorp.com/article/10966728",
+        "summaryText": "사모펀드(PEF) 운용사 IMM프라이빗에쿼티(IMM PE)가 코오롱인더스트리의 반도체·디스플레이 소재 사업부를 품는다. 지난 6월 우선협상대상자로 선정된 지 약 6개월만에 본",
+        "summaryLines": [
+          "사모펀드(PEF) 운용사 IMM프라이빗에쿼티(IMM PE)가 코오롱인더스트리의 반도체·디스플레이 소재 사업부를 품…",
+          "지난 6월 우선협상대상자로 선정된 지 약 6개월만에 본"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-2",
+        "rank": 2,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "LG생활건강, 퓨리토서울 인수 검토…해외 수익 기반 확대 모색",
+        "titleBadges": [],
+        "source": "딜사이트",
+        "sourceBadge": "딜",
+        "sourceIconUrl": "https://dealsite.co.kr/static/images/favicon.svg",
+        "sourceIconStyle": "",
+        "url": "https://dealsite.co.kr/articles/174508",
+        "summaryText": "LG생활건강이 거래 규모 4000억원대로 추산되는 비건 스킨케어 브랜드 '퓨리토서울' 운영사 하이네이처의 지분 100% 인수를 검토 중입니다. 하이네이처는 지난해 매출 683억9000만원(전년 대비 101.2% 증가)과 영업이익 204억2000만원(전년 대비 104.1% 증가)을 기록했으며, 퓨리토서울은 해외 매출 비중이 90% 이상입니다.",
+        "summaryLines": [
+          "LG생활건강이 거래 규모 4000억원대로 추산되는 비건 스킨케어 브랜드 '퓨리토서울' 운영사 하이네이처의 지분…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-3",
+        "rank": 3,
+        "section": "Deal",
+        "subCategory": "Financing",
+        "rawSection": "Deal",
+        "title": "바이오플러스, 자회사 제이원글로벌 585억에 매각…CB 일부 상환 검토",
+        "titleBadges": [],
+        "source": "이데일리",
+        "sourceBadge": "이",
+        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04001606645677536",
+        "summaryText": "바이오플러스 로고 (사진=바이오플러스) 바이오플러스가 자회사 제이원글로벌을 인수한 지 3년 만에 매각한다. 이번 매각을 통해 확보한 자금은 주력사업 투자와 재무구조 개선에 활용할 예정이다.바이오플러스(099430)는 제이원글로벌의 보유 지분 38%(57만주) 전량을 5...",
+        "summaryLines": [
+          "바이오플러스 로고 (사진=바이오플러스) 바이오플러스가 자회사 제이원글로벌을 인수한 지 3년 만에 매각",
+          "이번 매각을 통해 확보한 자금은 주력사업 투자와 재무구조 개선에 활용할",
+          "바이오플러스(099430)는 제이원글로벌의 보유 지분 38%(57만주) 전량을 5"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-4",
+        "rank": 4,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "케이스톤, 필러제조사 ‘제이원글로벌’ 1420억에 인수 [시그널]",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20125746",
+        "summaryText": "사모펀드(PEF) 운용사 케이스톤파트너스가 코스닥 상장사 바이오플러스(099430)의 자회사인 ‘제이원글로벌’을 인수한다. 케이스톤은 뷰티·에듀테크·반도체 장비에 이어 미용 의료 분야로 포트폴리오를 넓히게 됐다.",
+        "summaryLines": [
+          "사모펀드(PEF) 운용사 케이스톤파트너스가 코스닥 상장사 바이오플러스(099430)의 자회사인 ‘제이원글로벌’을…",
+          "케이스톤은 뷰티·에듀테크·반도체 장비에 이어 미용 의료 분야로 포트폴리오를 넓히게"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-5",
+        "rank": 5,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "\"테일러메이드 이어 여수 석화재편까지…\" 제프리스, '8.5兆 빅딜 자문' 존재감 [fn마켓워치]",
+        "titleBadges": [],
+        "source": "파이낸셜뉴스",
+        "sourceBadge": "파",
+        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
+        "sourceIconStyle": "",
+        "url": "https://www.fnnews.com/news/202612111059465248",
+        "summaryText": "글로벌 투자은행(IB) 제프리스가 국내 빅딜 시장에서 존재감을 키우고 있다. 3조8000억원 규모의 글로벌 골프용품 브랜드 테일러메이드 매각에 이어 4조7000억원 규모의 여수 석유화학 산업 구조재편에도 재무자문사로 이름을 올렸다.",
+        "summaryLines": [
+          "글로벌 투자은행(IB) 제프리스가 국내 빅딜 시장에서 존재감을 키우고 있다",
+          "3조8000억원 규모의 글로벌 골프용품 브랜드 테일러메이드 매각에 이어 4조7000억원 규모의 여수 석유화학 산업…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-6",
+        "rank": 6,
+        "section": "Deal",
+        "subCategory": "Ownership",
+        "rawSection": "Deal",
+        "title": "H&Q, 파이브가이즈 인수…직영 강점·일본 진출로 밸류업",
+        "titleBadges": [],
+        "source": "뉴스톱",
+        "sourceBadge": "톱",
+        "sourceIconUrl": "https://cdn.newstopkorea.com/image/logo/toplogo_20250923031735.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 5px;",
+        "url": "https://www.newstopkorea.com/ko-kr/articles/49666",
+        "summaryText": "국내 1세대 사모펀드(PEF) 운용사 H&Q에쿼티파트너스(H&Q)가 한화갤러리아로부터 미국 버거 브랜드 파이브가이즈의 국내 운영사 에프지코리아를 인수한다. 가맹 분쟁이 잦은 외식 업황 속에서 100% 직영 체제의 운영 안정성을 발판으로 점포 효율화와 일본 시장 공략에 나서며...",
+        "summaryLines": [
+          "국내 1세대 사모펀드(PEF) 운용사 H&Q에쿼티파트너스(H&Q)가 한화갤러리아로부터 미국 버거 브랜드 파이브가이…",
+          "가맹 분쟁이 잦은 외식 업황 속에서 100% 직영 체제의 운영 안정성을 발판으로 점포 효율화와 일본 시장 공략에…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-7",
+        "rank": 7,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "[특징주] 한화갤러리아, 파이브가이즈 매각 공시에 8%↑",
+        "titleBadges": [],
+        "source": "뉴스핌",
+        "sourceBadge": "핌",
+        "sourceIconUrl": "https://img.newspim.com/m/mweb/favicon_144X144V2.png",
+        "sourceIconStyle": "",
+        "url": "https://www.newspim.com/news/view/20261211000261",
+        "summaryText": "[서울=뉴스핌] 이정아 기자 = 한화갤러리아가 미국 햄버거 브랜드 파이브가이즈의 국내 운영사 경영권을 매각한다는 소식에 장 초반 강세를 보이고 있다. 투자금 회수에 따른 재무구조 개선 기대감이 매수세로 이어진 것으로 풀이된다.11일 한국거래소에 따르면 이날 오",
+        "summaryLines": [
+          "한화갤러리아가 미국 햄버거 브랜드 파이브가이즈의 국내 운영사 경영권을 매각한다는 소식에 장 초반 강세를 보이고 있다",
+          "투자금 회수에 따른 재무구조 개선 기대감이 매수세로 이어진 것으로 풀이된다.11일 한국거래소에 따르면 이날 오"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-8",
+        "rank": 8,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "IMM PE, 반도체 소부장 포트 강화…5호펀드 투트랙 전략 '속도'",
+        "titleBadges": [],
+        "source": "머니투데이",
+        "sourceBadge": "머",
+        "sourceIconUrl": "https://menu.mt.co.kr/mt24/assets/20260605151524/logo-ClKSLyDR.svg",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 10px;",
+        "url": "https://www.mt.co.kr/stock/2026/12/11/2026121116324023869",
+        "summaryText": "AI(인공지능) 인프라 확대에 따른 구조적 수혜가 기대되는 가운데 이번 투자를 통한 '로즈골드 5호 펀드(RG5)'의 수익률 성장이 주목받는다. 인수한 부문은 앞서 투자한 에어퍼스트, 이화다이아몬드 등과 같은 '구조적 성장산업'에 해당한다.",
+        "summaryLines": [
+          "AI(인공지능) 인프라 확대에 따른 구조적 수혜가 기대되는 가운데 이번 투자를 통한 '로즈골드 5호 펀드(RG5)…",
+          "인수한 부문은 앞서 투자한 에어퍼스트, 이화다이아몬드 등과 같은 '구조적 성장산업'에 해당"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-9",
+        "rank": 9,
+        "section": "LP",
+        "subCategory": "Allocation",
+        "rawSection": "LP",
+        "title": "교공 첫 헤지펀드 출자, 타임·마이다스·더제이·라이프",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더",
+        "sourceIconUrl": "https://image.thebell.co.kr/thebell10/img/2020/top-logo.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 17px;",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612091411012640109439",
+        "summaryText": "교직원공제회가 첫 국내주식 헤지펀드 출자사업의 위탁운용사로 타임폴리오자산운용과 마이다스에셋자산운용, 더제이자산운용, 라이프자산운용을 낙점했다. 공제회는 이달 안에 각 운용사 헤지펀드에 출자해 펀드를 설정할 계획이다.",
+        "summaryLines": [
+          "교직원공제회가 첫 국내주식 헤지펀드 출자사업의 위탁운용사로 타임폴리오자산운용과 마이다스에셋자산운용, 더제이자산운용…",
+          "공제회는 이달 안에 각 운용사 헤지펀드에 출자해 펀드를 설정할 계획이다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [
+          "한국교직원공제회"
+        ],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-10",
+        "rank": 10,
+        "section": "LP",
+        "subCategory": "Allocation",
+        "rawSection": "LP",
+        "title": "전문건설공제조합, 600억 롱숏 출자 숏리스트 4곳 압축",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더",
+        "sourceIconUrl": "https://image.thebell.co.kr/thebell10/img/2020/top-logo.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 17px;",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612090837246880101994",
+        "summaryText": "전문건설공제조합이 최대 600억원을 맡길 국내주식 절대수익형 위탁운용사 후보를 4곳으로 좁혔다. 최근 3년 평균 순노출도를 40% 이하로 제한한 만큼 롱숏 전략을 3년 이상 운용해 온 하우스로 후보군이 짜였다.",
+        "summaryLines": [
+          "전문건설공제조합이 최대 600억원을 맡길 국내주식 절대수익형 위탁운용사 후보를 4곳으로 좁혔다",
+          "최근 3년 평균 순노출도를 40% 이하로 제한한 만큼 롱숏 전략을 3년 이상 운용해 온 하우스로 후보군이 짜였다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [
+          "전문건설공제조합"
+        ],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-11",
+        "rank": 11,
+        "section": "GP",
+        "subCategory": "Track Record",
+        "rawSection": "GP",
+        "title": "'5호 펀드 소진 속도' IMM PE, 올해 회수·투자 성과 '두 마리 토끼'",
+        "titleBadges": [],
+        "source": "이투데이",
+        "sourceBadge": "투",
+        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
+        "url": "https://www.etoday.co.kr/news/view/2659658",
+        "summaryText": "현대LNG해운·키다리스튜디오 등 장기 보유 자산 정리에어퍼스트 컨티뉴에이션 펀드 활용해 회수 전략 다변화이화다이아몬드 이어 코오롱인더 소재 사",
+        "summaryLines": [
+          "현대LNG해운·키다리스튜디오 등 장기 보유 자산 정리에어퍼스트 컨티뉴에이션 펀드 활용해 회수 전략 다변화이화다이아…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-12",
+        "rank": 12,
+        "section": "GP",
+        "subCategory": "People",
+        "rawSection": "GP",
+        "title": "김현진 NH벤처투자 대표 연임 기로…'모펀드'가 변수",
+        "titleBadges": [],
+        "source": "블로터",
+        "sourceBadge": "블",
+        "sourceIconUrl": "https://www.bloter.net/image/logo/snslogo_20240118025249.png",
+        "sourceIconStyle": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=681037",
+        "summaryText": "5대 금융지주 계열 벤처캐피탈(VC) 가운데 우리·하나·신한이 일주일 사이 현 대표를 모두 재신임하면서 김현진 NH벤처투자 대표의 거취만 남았다. 김 대표 체제에서 NH벤처투자는 운용자산(AUM)을 60% 넘게 늘리고 설립 이후 첫 흑자를 냈지만 연간 투자액은 나머지 금융지주 VC 네",
+        "summaryLines": [
+          "5대 금융지주 계열 벤처캐피탈(VC) 가운데 우리·하나·신한이 일주일 사이 현 대표를 모두 재신임하면서 김현진 N…",
+          "김 대표 체제에서 NH벤처투자는 운용자산(AUM)을 60% 넘게 늘리고 설립 이후 첫 흑자를 냈지만 연간 투자액은…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-13",
+        "rank": 13,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "반도체 너머 투자 기회 찾는 KKR…韓 기업 '자본 재배치' 주목 [fn마켓워치]",
+        "titleBadges": [],
+        "source": "파이낸셜뉴스",
+        "sourceBadge": "파",
+        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
+        "sourceIconStyle": "",
+        "url": "https://www.fnnews.com/news/202612111657386068",
+        "summaryText": "글로벌 사모펀드(PEF) 운용사 KKR이 한국의 반도체 중심 성장세 이면에 있는 기업들의 자본 재배치에 주목했다. 인공지능(AI) 투자 확대가 글로벌 경기 성장을 뒷받침하더라도 높은 자본조달 비용으로 투자 수익률은 이전보다",
+        "summaryLines": [
+          "글로벌 사모펀드(PEF) 운용사 KKR이 한국의 반도체 중심 성장세 이면에 있는 기업들의 자본 재배치에 주목",
+          "인공지능(AI) 투자 확대가 글로벌 경기 성장을 뒷받침하더라도 높은 자본조달 비용으로 투자 수익률은 이전보다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-14",
+        "rank": 14,
+        "section": "GP",
+        "subCategory": "People",
+        "rawSection": "GP",
+        "title": "윤신원 TPG 부대표, 카카오모빌리티 이사 네 번째 중임",
+        "titleBadges": [],
+        "source": "블로터",
+        "sourceBadge": "블",
+        "sourceIconUrl": "https://www.bloter.net/image/logo/snslogo_20240118025249.png",
+        "sourceIconStyle": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=681154",
+        "summaryText": "글로벌 사모펀드(PEF) 운용사 텍사스퍼시픽그룹(TPG)의 윤신원 한국 부대표가 카카오모빌리티 기타비상무이사로 중임됐다. 2017년 처음 취임한 이후 네 번째 중임이다.",
+        "summaryLines": [
+          "글로벌 사모펀드(PEF) 운용사 텍사스퍼시픽그룹(TPG)의 윤신원 한국 부대표가 카카오모빌리티 기타비상무이사로 중임",
+          "2017년 처음 취임한 이후 네 번째 중임이다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-15",
+        "rank": 15,
+        "section": "GP",
+        "subCategory": "People",
+        "rawSection": "GP",
+        "title": "카카오모빌리티 이사회 반대에도…TPG 윤신원 재선임[시그널]",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20125673",
+        "summaryText": "글로벌 사모펀드(PEF) 텍사스퍼시픽그룹(TPG)의 윤신원 한국 부대표가 카카오모빌리티 이사로 재선임됐다. 카카오모빌리티 이사회는 경업 금지 의무를 이유로 윤 부대표의 재선임에 반대했지만 주주총회 표결에서 안건이 통과됐다.",
+        "summaryLines": [
+          "글로벌 사모펀드(PEF) 텍사스퍼시픽그룹(TPG)의 윤신원 한국 부대표가 카카오모빌리티 이사로 재선임",
+          "카카오모빌리티 이사회는 경업 금지 의무를 이유로 윤 부대표의 재선임에 반대했지만 주주총회 표결에서 안건이 통과"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261212-16",
+        "rank": 16,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "코오롱인더, IMM PE에 전자재료 사업 2200억 양도",
+        "titleBadges": [],
+        "source": "딜사이트",
+        "sourceBadge": "딜",
+        "sourceIconUrl": "https://dealsite.co.kr/static/images/favicon.svg",
+        "sourceIconStyle": "",
+        "url": "https://dealsite.co.kr/articles/174482",
+        "summaryText": "코오롱인더스트리가 IMM PE에 전자재료 사업부문 및 관련 지분을 2208억원에 양도한다. 양도 대상은 드라이필름(DFR), 오버코트(OC), OLED 봉지재 관련 국내 사업부문과 중국 혜주법인 지분 100%다.",
+        "summaryLines": [
+          "코오롱인더스트리가 IMM PE에 전자재료 사업부문 및 관련 지분을 2208억원에 양도",
+          "양도 대상은 드라이필름(DFR), 오버코트(OC), OLED 봉지재 관련 국내 사업부문과 중국 혜주법인 지분 10…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      }
+    ]
+  },
+  {
     "reportDate": "2026-12-11",
     "visibleDate": "2026.12.11",
     "basis": "",
@@ -32,7 +519,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-1",
@@ -59,7 +547,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-2",
@@ -86,7 +575,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-3",
@@ -112,7 +602,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-4",
@@ -138,7 +629,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-5",
@@ -165,7 +657,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-6",
@@ -192,7 +685,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-7",
@@ -219,7 +713,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-8",
@@ -246,7 +741,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-9",
@@ -273,7 +769,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-10",
@@ -300,7 +797,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-11",
@@ -326,7 +824,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-12",
@@ -353,7 +852,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-13",
@@ -380,7 +880,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-14",
@@ -410,7 +911,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-15",
@@ -439,7 +941,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-16",
@@ -466,7 +969,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-17",
@@ -493,7 +997,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261211-18",
@@ -519,7 +1024,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -554,7 +1060,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-1",
@@ -581,7 +1088,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-2",
@@ -608,7 +1116,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-3",
@@ -635,7 +1144,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-4",
@@ -662,7 +1172,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-5",
@@ -689,7 +1200,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-6",
@@ -715,7 +1227,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-7",
@@ -742,7 +1255,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-8",
@@ -769,7 +1283,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-9",
@@ -797,7 +1312,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-10",
@@ -824,7 +1340,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-11",
@@ -852,7 +1369,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-12",
@@ -881,7 +1399,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-13",
@@ -908,7 +1427,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-14",
@@ -936,7 +1456,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-15",
@@ -965,7 +1486,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-16",
@@ -991,7 +1513,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-17",
@@ -1018,7 +1541,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-18",
@@ -1045,7 +1569,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-19",
@@ -1073,7 +1598,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-20",
@@ -1099,7 +1625,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261210-21",
@@ -1126,7 +1653,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -1161,7 +1689,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-1",
@@ -1188,7 +1717,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-2",
@@ -1215,7 +1745,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-3",
@@ -1242,7 +1773,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-4",
@@ -1269,7 +1801,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-5",
@@ -1295,7 +1828,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-6",
@@ -1321,7 +1855,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-7",
@@ -1348,7 +1883,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-8",
@@ -1375,7 +1911,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-9",
@@ -1402,7 +1939,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-10",
@@ -1428,7 +1966,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-11",
@@ -1455,7 +1994,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-12",
@@ -1482,7 +2022,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-13",
@@ -1508,7 +2049,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-14",
@@ -1535,7 +2077,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261209-15",
@@ -1562,7 +2105,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -1596,7 +2140,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261208-1",
@@ -1622,7 +2167,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261208-2",
@@ -1649,7 +2195,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261208-3",
@@ -1676,7 +2223,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261208-4",
@@ -1703,7 +2251,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261208-5",
@@ -1733,7 +2282,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261208-6",
@@ -1760,7 +2310,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261208-7",
@@ -1786,7 +2337,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261208-8",
@@ -1813,7 +2365,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261208-9",
@@ -1839,7 +2392,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261208-10",
@@ -1866,7 +2420,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261208-11",
@@ -1893,7 +2448,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261208-12",
@@ -1919,7 +2475,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -1953,7 +2510,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-1",
@@ -1979,7 +2537,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-2",
@@ -2008,7 +2567,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-3",
@@ -2035,7 +2595,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-4",
@@ -2062,7 +2623,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-5",
@@ -2090,7 +2652,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-6",
@@ -2117,7 +2680,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-7",
@@ -2144,7 +2708,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-8",
@@ -2178,7 +2743,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-9",
@@ -2205,7 +2771,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-10",
@@ -2234,7 +2801,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-11",
@@ -2261,7 +2829,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-12",
@@ -2287,7 +2856,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-13",
@@ -2313,7 +2883,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-14",
@@ -2339,7 +2910,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-15",
@@ -2366,7 +2938,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-16",
@@ -2393,7 +2966,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261207-17",
@@ -2420,7 +2994,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -2455,7 +3030,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -2498,7 +3074,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-1",
@@ -2524,7 +3101,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-2",
@@ -2553,7 +3131,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-3",
@@ -2587,7 +3166,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-4",
@@ -2614,7 +3194,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-5",
@@ -2648,7 +3229,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-6",
@@ -2683,7 +3265,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-7",
@@ -2710,7 +3293,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-8",
@@ -2745,7 +3329,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-9",
@@ -2772,7 +3357,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-10",
@@ -2798,7 +3384,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-11",
@@ -2833,7 +3420,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-12",
@@ -2868,7 +3456,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-13",
@@ -2897,7 +3486,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-14",
@@ -2924,7 +3514,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-15",
@@ -2950,7 +3541,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261205-16",
@@ -2977,7 +3569,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -3022,7 +3615,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261204-1",
@@ -3058,7 +3652,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261204-2",
@@ -3093,7 +3688,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261204-3",
@@ -3129,7 +3725,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261204-4",
@@ -3165,7 +3762,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261204-5",
@@ -3195,7 +3793,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261204-6",
@@ -3229,7 +3828,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261204-7",
@@ -3264,7 +3864,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261204-8",
@@ -3299,7 +3900,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261204-9",
@@ -3335,7 +3937,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261204-10",
@@ -3361,7 +3964,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261204-11",
@@ -3387,7 +3991,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -3422,7 +4027,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-1",
@@ -3451,7 +4057,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-2",
@@ -3478,7 +4085,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-3",
@@ -3505,7 +4113,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-4",
@@ -3531,7 +4140,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-5",
@@ -3557,7 +4167,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-6",
@@ -3586,7 +4197,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-7",
@@ -3613,7 +4225,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-8",
@@ -3640,7 +4253,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-9",
@@ -3669,7 +4283,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-10",
@@ -3700,7 +4315,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-11",
@@ -3729,7 +4345,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-12",
@@ -3756,7 +4373,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-13",
@@ -3782,7 +4400,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-14",
@@ -3816,7 +4435,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261203-15",
@@ -3843,7 +4463,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -3878,7 +4499,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-1",
@@ -3905,7 +4527,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-2",
@@ -3939,7 +4562,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-3",
@@ -3965,7 +4589,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-4",
@@ -3991,7 +4616,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-5",
@@ -4018,7 +4644,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-6",
@@ -4045,7 +4672,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-7",
@@ -4072,7 +4700,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-8",
@@ -4098,7 +4727,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-9",
@@ -4125,7 +4755,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-10",
@@ -4155,7 +4786,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-11",
@@ -4183,7 +4815,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-12",
@@ -4212,7 +4845,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-13",
@@ -4240,7 +4874,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-14",
@@ -4268,7 +4903,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-15",
@@ -4297,7 +4933,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-16",
@@ -4324,7 +4961,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-17",
@@ -4355,7 +4993,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-18",
@@ -4385,7 +5024,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-19",
@@ -4412,7 +5052,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261202-20",
@@ -4438,7 +5079,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -4473,7 +5115,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-1",
@@ -4500,7 +5143,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-2",
@@ -4527,7 +5171,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-3",
@@ -4556,7 +5201,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-4",
@@ -4591,7 +5237,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-5",
@@ -4618,7 +5265,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-6",
@@ -4653,7 +5301,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-7",
@@ -4681,7 +5330,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-8",
@@ -4716,7 +5366,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-9",
@@ -4750,7 +5401,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-10",
@@ -4777,7 +5429,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-11",
@@ -4804,7 +5457,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-12",
@@ -4832,7 +5486,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-13",
@@ -4859,7 +5514,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-14",
@@ -4886,7 +5542,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-15",
@@ -4913,7 +5570,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-16",
@@ -4943,7 +5601,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-17",
@@ -4972,7 +5631,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-18",
@@ -4999,7 +5659,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-19",
@@ -5029,7 +5690,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-20",
@@ -5056,7 +5718,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-21",
@@ -5083,7 +5746,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-22",
@@ -5109,7 +5773,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-23",
@@ -5136,7 +5801,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261201-24",
@@ -5162,7 +5828,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -5197,7 +5864,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261130-1",
@@ -5224,7 +5892,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261130-2",
@@ -5251,7 +5920,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261130-3",
@@ -5279,7 +5949,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261130-4",
@@ -5305,7 +5976,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261130-5",
@@ -5332,7 +6004,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261130-6",
@@ -5361,7 +6034,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261130-7",
@@ -5390,7 +6064,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261130-8",
@@ -5418,7 +6093,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261130-9",
@@ -5445,7 +6121,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261130-10",
@@ -5472,7 +6149,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261130-11",
@@ -5499,7 +6177,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261130-12",
@@ -5526,7 +6205,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261130-13",
@@ -5553,7 +6233,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -5595,7 +6276,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261129-1",
@@ -5622,7 +6304,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261129-2",
@@ -5649,7 +6332,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -5684,7 +6368,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-1",
@@ -5711,7 +6396,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-2",
@@ -5745,7 +6431,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-3",
@@ -5780,7 +6467,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-4",
@@ -5815,7 +6503,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-5",
@@ -5841,7 +6530,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-6",
@@ -5868,7 +6558,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-7",
@@ -5903,7 +6594,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-8",
@@ -5938,7 +6630,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-9",
@@ -5973,7 +6666,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-10",
@@ -6008,7 +6702,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-11",
@@ -6043,7 +6738,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-12",
@@ -6072,7 +6768,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-13",
@@ -6100,7 +6797,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-14",
@@ -6127,7 +6825,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-15",
@@ -6154,7 +6853,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-16",
@@ -6183,7 +6883,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-17",
@@ -6220,7 +6921,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-18",
@@ -6246,7 +6948,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261128-19",
@@ -6273,7 +6976,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -6308,7 +7012,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-1",
@@ -6337,7 +7042,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-2",
@@ -6372,7 +7078,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-3",
@@ -6407,7 +7114,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-4",
@@ -6443,7 +7151,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-5",
@@ -6472,7 +7181,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-6",
@@ -6499,7 +7209,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-7",
@@ -6526,7 +7237,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-8",
@@ -6552,7 +7264,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-9",
@@ -6587,7 +7300,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-10",
@@ -6614,7 +7328,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-11",
@@ -6641,7 +7356,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-12",
@@ -6668,7 +7384,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-13",
@@ -6695,7 +7412,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-14",
@@ -6721,7 +7439,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-15",
@@ -6752,7 +7471,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-16",
@@ -6787,7 +7507,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-17",
@@ -6814,7 +7535,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-18",
@@ -6849,7 +7571,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-19",
@@ -6875,7 +7598,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-20",
@@ -6905,7 +7629,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-21",
@@ -6940,7 +7665,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261127-22",
@@ -6967,7 +7693,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -7010,7 +7737,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-1",
@@ -7046,7 +7774,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-2",
@@ -7070,7 +7799,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-3",
@@ -7104,7 +7834,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-4",
@@ -7139,7 +7870,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-5",
@@ -7165,7 +7897,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-6",
@@ -7192,7 +7925,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-7",
@@ -7218,7 +7952,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-8",
@@ -7249,7 +7984,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-9",
@@ -7283,7 +8019,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-10",
@@ -7310,7 +8047,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-11",
@@ -7337,7 +8075,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-12",
@@ -7366,7 +8105,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-13",
@@ -7407,7 +8147,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-14",
@@ -7441,7 +8182,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-15",
@@ -7468,7 +8210,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-16",
@@ -7494,7 +8237,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-17",
@@ -7529,7 +8273,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-18",
@@ -7555,7 +8300,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-19",
@@ -7582,7 +8328,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-20",
@@ -7609,7 +8356,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-21",
@@ -7650,7 +8398,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-22",
@@ -7676,7 +8425,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261126-23",
@@ -7703,7 +8453,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -7740,7 +8491,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-1",
@@ -7774,7 +8526,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-2",
@@ -7809,7 +8562,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-3",
@@ -7840,7 +8594,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-4",
@@ -7866,7 +8621,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-5",
@@ -7895,7 +8651,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-6",
@@ -7922,7 +8679,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-7",
@@ -7956,7 +8714,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-8",
@@ -7982,7 +8741,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-9",
@@ -8009,7 +8769,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-10",
@@ -8036,7 +8797,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-11",
@@ -8063,7 +8825,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-12",
@@ -8090,7 +8853,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-13",
@@ -8119,7 +8883,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-14",
@@ -8146,7 +8911,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-15",
@@ -8175,7 +8941,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-16",
@@ -8216,7 +8983,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-17",
@@ -8245,7 +9013,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-18",
@@ -8275,7 +9044,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-19",
@@ -8310,7 +9080,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-20",
@@ -8337,7 +9108,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261125-21",
@@ -8364,7 +9136,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -8398,7 +9171,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-1",
@@ -8425,7 +9199,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-2",
@@ -8460,7 +9235,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-3",
@@ -8487,7 +9263,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-4",
@@ -8514,7 +9291,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-5",
@@ -8549,7 +9327,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-6",
@@ -8578,7 +9357,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-7",
@@ -8612,7 +9392,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-8",
@@ -8639,7 +9420,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-9",
@@ -8665,7 +9447,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-10",
@@ -8692,7 +9475,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-11",
@@ -8722,7 +9506,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-12",
@@ -8749,7 +9534,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-13",
@@ -8778,7 +9564,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-14",
@@ -8806,7 +9593,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-15",
@@ -8833,7 +9621,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-16",
@@ -8860,7 +9649,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-17",
@@ -8896,7 +9686,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-18",
@@ -8923,7 +9714,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261124-19",
@@ -8950,7 +9742,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -8986,7 +9779,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261123-1",
@@ -9021,7 +9815,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261123-2",
@@ -9048,7 +9843,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261123-3",
@@ -9090,7 +9886,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261123-4",
@@ -9117,7 +9914,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261123-5",
@@ -9157,7 +9955,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261123-6",
@@ -9192,7 +9991,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261123-7",
@@ -9226,7 +10026,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261123-8",
@@ -9261,7 +10062,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261123-9",
@@ -9296,7 +10098,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261123-10",
@@ -9330,7 +10133,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261123-11",
@@ -9358,7 +10162,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -9401,7 +10206,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261122-1",
@@ -9427,7 +10233,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261122-2",
@@ -9461,7 +10268,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261122-3",
@@ -9495,7 +10303,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261122-4",
@@ -9523,7 +10332,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -9560,7 +10370,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261121-1",
@@ -9589,7 +10400,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261121-2",
@@ -9616,7 +10428,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261121-10",
@@ -9642,7 +10455,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261121-11",
@@ -9672,7 +10486,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261121-3",
@@ -9700,7 +10515,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261121-4",
@@ -9734,7 +10550,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261121-5",
@@ -9761,7 +10578,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261121-6",
@@ -9796,7 +10614,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261121-7",
@@ -9830,7 +10649,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261121-8",
@@ -9856,7 +10676,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261121-9",
@@ -9883,7 +10704,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -9921,7 +10743,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-1",
@@ -9956,7 +10779,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-2",
@@ -9983,7 +10807,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-3",
@@ -10009,7 +10834,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-4",
@@ -10039,7 +10865,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-5",
@@ -10066,7 +10893,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-6",
@@ -10095,7 +10923,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-7",
@@ -10122,7 +10951,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-8",
@@ -10148,7 +10978,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-9",
@@ -10176,7 +11007,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-10",
@@ -10205,7 +11037,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-11",
@@ -10236,7 +11069,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-12",
@@ -10267,7 +11101,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-13",
@@ -10293,7 +11128,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-14",
@@ -10330,7 +11166,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-15",
@@ -10357,7 +11194,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-16",
@@ -10385,7 +11223,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-17",
@@ -10412,7 +11251,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-18",
@@ -10439,7 +11279,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261120-19",
@@ -10465,7 +11306,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -10499,7 +11341,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-1",
@@ -10526,7 +11369,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-2",
@@ -10553,7 +11397,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-3",
@@ -10579,7 +11424,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-4",
@@ -10603,7 +11449,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-5",
@@ -10632,7 +11479,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-6",
@@ -10658,7 +11506,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-7",
@@ -10687,7 +11536,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-8",
@@ -10713,7 +11563,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-9",
@@ -10748,7 +11599,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-10",
@@ -10777,7 +11629,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-11",
@@ -10806,7 +11659,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-12",
@@ -10835,7 +11689,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-13",
@@ -10861,7 +11716,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-14",
@@ -10888,7 +11744,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-15",
@@ -10918,7 +11775,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-16",
@@ -10952,7 +11810,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-17",
@@ -10987,7 +11846,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-18",
@@ -11013,7 +11873,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-19",
@@ -11055,7 +11916,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261119-20",
@@ -11090,7 +11952,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -11125,7 +11988,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-1",
@@ -11152,7 +12016,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-2",
@@ -11186,7 +12051,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-3",
@@ -11215,7 +12081,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-4",
@@ -11242,7 +12109,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-5",
@@ -11271,7 +12139,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-6",
@@ -11306,7 +12175,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-7",
@@ -11333,7 +12203,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-8",
@@ -11368,7 +12239,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-9",
@@ -11403,7 +12275,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-10",
@@ -11430,7 +12303,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-11",
@@ -11464,7 +12338,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-19",
@@ -11491,7 +12366,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-12",
@@ -11525,7 +12401,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-13",
@@ -11554,7 +12431,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-14",
@@ -11588,7 +12466,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-15",
@@ -11623,7 +12502,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-16",
@@ -11653,7 +12533,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-17",
@@ -11679,7 +12560,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261118-18",
@@ -11706,7 +12588,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -11740,7 +12623,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-1",
@@ -11767,7 +12651,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-2",
@@ -11795,7 +12680,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-3",
@@ -11824,7 +12710,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-4",
@@ -11852,7 +12739,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-5",
@@ -11880,7 +12768,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-6",
@@ -11906,7 +12795,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-7",
@@ -11933,7 +12823,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-8",
@@ -11960,7 +12851,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-9",
@@ -11987,7 +12879,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-10",
@@ -12014,7 +12907,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-11",
@@ -12050,7 +12944,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-12",
@@ -12079,7 +12974,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-16",
@@ -12108,7 +13004,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-13",
@@ -12138,7 +13035,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-14",
@@ -12164,7 +13062,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261117-15",
@@ -12198,7 +13097,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -12232,7 +13132,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-1",
@@ -12261,7 +13162,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-2",
@@ -12290,7 +13192,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-3",
@@ -12325,7 +13228,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-4",
@@ -12354,7 +13258,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-5",
@@ -12381,7 +13286,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-6",
@@ -12415,7 +13321,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-7",
@@ -12442,7 +13349,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-8",
@@ -12477,7 +13385,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-9",
@@ -12506,7 +13415,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-10",
@@ -12535,7 +13445,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-11",
@@ -12562,7 +13473,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-12",
@@ -12589,7 +13501,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-13",
@@ -12616,7 +13529,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-14",
@@ -12643,7 +13557,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-17",
@@ -12677,7 +13592,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-15",
@@ -12712,7 +13628,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261116-16",
@@ -12739,7 +13656,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -12774,7 +13692,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261115-1",
@@ -12801,7 +13720,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261115-3",
@@ -12835,7 +13755,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261115-2",
@@ -12862,7 +13783,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -12897,7 +13819,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-1",
@@ -12932,7 +13855,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-2",
@@ -12960,7 +13884,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-3",
@@ -12986,7 +13911,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-4",
@@ -13019,7 +13945,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-5",
@@ -13054,7 +13981,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-6",
@@ -13090,7 +14018,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-7",
@@ -13117,7 +14046,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-8",
@@ -13153,7 +14083,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-9",
@@ -13187,7 +14118,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-10",
@@ -13214,7 +14146,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-11",
@@ -13241,7 +14174,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-12",
@@ -13268,7 +14202,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-13",
@@ -13297,7 +14232,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-14",
@@ -13325,7 +14261,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-15",
@@ -13359,7 +14296,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-18",
@@ -13386,7 +14324,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-16",
@@ -13413,7 +14352,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261114-17",
@@ -13441,7 +14381,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   },
@@ -13475,7 +14416,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-1",
@@ -13502,7 +14444,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-2",
@@ -13528,7 +14471,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-3",
@@ -13555,7 +14499,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-4",
@@ -13582,7 +14527,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-5",
@@ -13609,7 +14555,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-6",
@@ -13635,7 +14582,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-7",
@@ -13662,7 +14610,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-8",
@@ -13689,7 +14638,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-9",
@@ -13715,7 +14665,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-10",
@@ -13743,7 +14694,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-11",
@@ -13771,7 +14723,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-12",
@@ -13798,7 +14751,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-13",
@@ -13827,7 +14781,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-14",
@@ -13856,7 +14811,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-15",
@@ -13883,7 +14839,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-25",
@@ -13914,7 +14871,8 @@
         ],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-16",
@@ -13949,7 +14907,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-17",
@@ -13983,7 +14942,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-18",
@@ -14010,7 +14970,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-19",
@@ -14045,7 +15006,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-20",
@@ -14081,7 +15043,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-21",
@@ -14115,7 +15078,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-22",
@@ -14150,7 +15114,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-23",
@@ -14177,7 +15142,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       },
       {
         "id": "clip-20261113-24",
@@ -14203,536 +15169,8 @@
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
-        "searchTerms": []
-      }
-    ]
-  },
-  {
-    "reportDate": "2026-11-12",
-    "visibleDate": "2026.11.12",
-    "basis": "",
-    "articleCount": 18,
-    "articles": [
-      {
-        "id": "clip-20261112-0",
-        "rank": 0,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "넥스플렉스 인수전서 발뺐던 어펄마, 부산EP행 확정되면 지분 동맹 타진",
-        "titleBadges": [],
-        "source": "조선비즈",
-        "sourceBadge": "조",
-        "sourceIconUrl": "https://biz.chosun.com/pf/resources/icons/favicon_chosun.png?d=446",
-        "sourceIconStyle": "",
-        "url": "https://biz.chosun.com/stock/market_trend/2026/11/12/5HSTQQW27VAJLEKX4NVWZGZS7I",
-        "summaryText": "플렉시온-넥스플렉스 지분 교환 논의 거래 종결 불확실성에 ‘인수 후 협업’ 택해 원재료 공동 구매·교차판매 시너지 겨냥 이 기사는 2026년 11월 11일 16시 06분 조선비즈 머니무브(MM) 사이트에 표출됐습니다.",
-        "summaryLines": [
-          "플렉시온-넥스플렉스 지분 교환 논의 거래 종결 불확실성에 ‘인수 후 협업’ 택해 원재료 공동 구매·교차판매 시너지…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "어펄마캐피탈"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "7361",
-            "name": "어펄마캐피탈",
-            "url": "https://kpef-gp.vercel.app/gp-7361.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-1",
-        "rank": 1,
-        "section": "Deal",
-        "subCategory": "Exit",
-        "rawSection": "Deal",
-        "title": "AI 거품 징후에 사모펀드 회수난…글로벌 운용사들 \"크레딧서 기회\"",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://marketinsight.hankyung.com/article/202611110739r",
-        "summaryText": "AI 거품 징후에 사모펀드 회수난…글로벌 운용사들 \"크레딧서 기회\", 한경 CIO 라운드테이블 주제 발표 \"美 증시 거품 신호 뚜렷\"…AI 투자 과열 경고 사모대출 숨은 부실 경계…구조화금융 투자 주목",
-        "summaryLines": [
-          "AI 거품 징후에 사모펀드 회수난",
-          "글로벌 운용사들 \"크레딧서 기회\", 한경 CIO 라운드테이블 주제 발표 \"美 증시 거품 신호 뚜렷",
-          "AI 투자 과열 경고 사모대출 숨은 부실 경계"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-2",
-        "rank": 2,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "“해외·가업승계 M&A 더 나온다” [시그널]",
-        "titleBadges": [],
-        "source": "서울경제",
-        "sourceBadge": "서",
-        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
-        "sourceIconStyle": "",
-        "url": "https://www.sedaily.com/article/20112859",
-        "summaryText": "올해 인수합병(M&A) 시장에서는 돈보다 ‘왜 사고파느냐’가 거래 성사를 갈랐다.",
-        "summaryLines": [
-          "올해 인수합병(M&A) 시장에서는 돈보다 ‘왜 사고파느냐’가 거래 성사를 갈랐다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-3",
-        "rank": 3,
-        "section": "Deal",
-        "subCategory": "Exit",
-        "rawSection": "Deal",
-        "title": "예보 지분 인수부터 3배 수익…유진PE,3800억 우리금융 펀드 청산",
-        "titleBadges": [],
-        "source": "뉴스톱",
-        "sourceBadge": "톱",
-        "sourceIconUrl": "https://cdn.newstopkorea.com/image/logo/toplogo_20250923031735.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 5px;",
-        "url": "https://www.newstopkorea.com/news/articleView.html?idxno=48957",
-        "summaryText": "국내 사모펀드(PEF) 운용사 유진프라이빗에쿼티(PE)가 과거 정부의 우리금융지주 민영화 과정에서 지분을 인수한 지 5년 만에 투자기구 펀드 청산 절차에 돌입했다",
-        "summaryLines": [
-          "국내 사모펀드(PEF) 운용사 유진프라이빗에쿼티(PE)가 과거 정부의 우리금융지주 민영화 과정에서 지분을 인수한…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "유진프라이빗에쿼티"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-4",
-        "rank": 4,
-        "section": "Deal",
-        "subCategory": "Exit",
-        "rawSection": "Deal",
-        "title": "5년 전 우리금융 투자한 유진투자證, 918억원어치 주식 확보…추가 매각 여부 주목",
-        "titleBadges": [],
-        "source": "조선비즈",
-        "sourceBadge": "조",
-        "sourceIconUrl": "https://biz.chosun.com/pf/resources/icons/favicon_chosun.png?d=446",
-        "sourceIconStyle": "",
-        "url": "https://biz.chosun.com/stock/stock_general/2026/11/12/B4OTQSQILBB6DP45GHTIMBGCDA",
-        "summaryText": "2021년 PEF에 400억원 출자 배당수익 649억원에 우리금융지주 주식 918억원어치 확보 유진證 “추가 매각 여부는 검토 중” 유진투자증권(001200)이 5년 전 우리금융지주에 투자한 자금을 회수하는 과정에서 상당한 투자 성과를 거둔 것으로 나타났다.",
-        "summaryLines": [
-          "2021년 PEF에 400억원 출자 배당수익 649억원에 우리금융지주 주식 918억원어치 확보 유진證 “추가 매각…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-5",
-        "rank": 5,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "자금조달 막히고 M&A 내몰려…벤처 위협하는 ‘상폐기준 강화’",
-        "titleBadges": [],
-        "source": "서울경제",
-        "sourceBadge": "서",
-        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
-        "sourceIconStyle": "",
-        "url": "https://www.sedaily.com/article/20113156",
-        "summaryText": "정부의 상장폐지 개혁안 발표 이후 코스닥 상장 벤처기업들 사이에서 우려가 커지고 있다. 자본시장을 선진화하겠다는 정책 취지와 달리 시가총액이 줄었다는 이유만으로 상장폐지(상폐) 위기에 몰리면서 경영과 자금 조달에 어려움을 겪는 기업이 늘고 있어서다.",
-        "summaryLines": [
-          "정부의 상장폐지 개혁안 발표 이후 코스닥 상장 벤처기업들 사이에서 우려가 커지고 있다",
-          "자본시장을 선진화하겠다는 정책 취지와 달리 시가총액이 줄었다는 이유만으로 상장폐지(상폐) 위기에 몰리면서 경영과…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-6",
-        "rank": 6,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "'백상예술대상' HLL중앙 인수전에 하이브·신세계 참전",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://www.hankyung.com/article/2026111110261",
-        "summaryText": "[단독] '백상예술대상' HLL중앙 인수전에 하이브·신세계 참전, 코스모폴리탄 등 잡지 발행 유튜브 제작·연예기획사 보유 시너지 노린 엔터·유통사 눈독",
-        "summaryLines": [
-          "코스모폴리탄 등 잡지 발행 유튜브 제작·연예기획사 보유 시너지 노린 엔터·유통사 눈독"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-7",
-        "rank": 7,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "'터미널 큰손' 장금상선, 한진 지분 7.34% 확보…속내는? [fn마켓워치]",
-        "titleBadges": [],
-        "source": "파이낸셜뉴스",
-        "sourceBadge": "파",
-        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
-        "sourceIconStyle": "",
-        "url": "https://www.fnnews.com/news/202611111752171664",
-        "summaryText": "장금상선이 한진그룹 물류 계열사 ㈜한진 지분율을 7% 이상으로 끌어올렸다.HYK파트너스는 한진칼 경영권 분쟁이 한창이던 2020년 경방이 보유하던 ㈜한진 지분을 넘겨받은 바 있다.장금상선은 한진평택컨테이너터미널 지분 16.5%를 보유한 2대 주주이자 최대 고객이다.",
-        "summaryLines": [
-          "장금상선이 한진그룹 물류 계열사 ㈜한진 지분율을 7% 이상으로 끌어올렸다",
-          "HYK파트너스는 한진칼 경영권 분쟁이 한창이던 2020년 경방이 보유하던 ㈜한진 지분을 넘겨받은 바 있다",
-          "장금상선은 한진평택컨테이너터미널 지분 16.5%를 보유한 2대 주주이자 최대 고객이다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-17",
-        "rank": 8,
-        "section": "Deal",
-        "subCategory": "Exit",
-        "rawSection": "Deal",
-        "title": "[K유니콘 리포트] 카카오엔터,기업가치 68% 뚝...1조 국부펀드 '회수비상'",
-        "titleBadges": [],
-        "source": "뉴스톱",
-        "sourceBadge": "톱",
-        "sourceIconUrl": "https://cdn.newstopkorea.com/image/logo/toplogo_20250923031735.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 5px;",
-        "url": "https://www.newstopkorea.com/news/articleView.html?idxno=48845",
-        "summaryText": "한때 11조원대 기업가치를 인정받으며 '데카콘' 왕관을 가졌던 카카오엔터테인먼트(이하 '카카오엔터')의 몸값이 3조6000억원대로 대폭 낮아졌다.",
-        "summaryLines": [
-          "한때 11조원대 기업가치를 인정받으며 '데카콘' 왕관을 가졌던 카카오엔터테인먼트(이하 '카카오엔터')의 몸값이…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-8",
-        "rank": 9,
-        "section": "LP",
-        "subCategory": "Allocation",
-        "rawSection": "LP",
-        "title": "성장금융, 혁신성장펀드 3000억 출자…GP 최대 10곳",
-        "titleBadges": [],
-        "source": "딜사이트",
-        "sourceBadge": "딜",
-        "sourceIconUrl": "https://dealsite.co.kr/static/images/favicon.svg",
-        "sourceIconStyle": "",
-        "url": "https://dealsite.co.kr/articles/172595",
-        "summaryText": "한국성장금융이 연기금투자풀 자금을 활용해 총 3000억원 내외 규모의 혁신성장펀드 출자사업을 추진하며 최대 10곳의 위탁운용사를 선정한다. 이번 사업은 중소·중견 상장기업에 대한 성장자금 공급을 목적으로 하며, 선정된 운용사는 30개월의 투자기간 동안 혁신성장 분야 중소·중견기업, 벤처기업, 상장기업 메자닌 투자 요건을 충족해야 한다.",
-        "summaryLines": [
-          "한국성장금융이 연기금투자풀 자금을 활용해 총 3000억원 내외 규모의 혁신성장펀드 출자사업을 추진하며 최대 10곳…",
-          "이번 사업은 중소·중견 상장기업에 대한 성장자금 공급을 목적으로 하며, 선정된 운용사는 30개월의 투자기간 동안…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "한국성장금융"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-9",
-        "rank": 10,
-        "section": "LP",
-        "subCategory": "Allocation",
-        "rawSection": "LP",
-        "title": "국민연금, JP모간과 전략적 제휴…주식·채권·대체투자 협력 확대",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://marketinsight.hankyung.com/article/202611110548r",
-        "summaryText": "국민연금, JP모간과 전략적 제휴…주식·채권·대체투자 협력 확대, 뉴욕 본사서 업무협약 체결 내년 전주 사무소 개설 추진",
-        "summaryLines": [
-          "국민연금, JP모간과 전략적 제휴",
-          "주식·채권·대체투자 협력 확대, 뉴욕 본사서 업무협약 체결 내년 전주 사무소 개설 추진"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-10",
-        "rank": 11,
-        "section": "LP",
-        "subCategory": "Governance",
-        "rawSection": "LP",
-        "title": "국민연금·JP모건, 11년 위탁관계 넘어 전략적 협력…전주 사무소도 낸다",
-        "titleBadges": [],
-        "source": "이데일리",
-        "sourceBadge": "이",
-        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=05500566645644736",
-        "summaryText": "국민연금이 글로벌 대형 자산운용사인 JP모건자산운용과의 협력 범위를 전 자산군으로 확대한다. 10년 넘게 이어온 위탁운용 관계를 넘어 글로벌 금융시장 분석과 자산배분 전략 등에서도 협력을 강화하기로 했다.",
-        "summaryLines": [
-          "국민연금이 글로벌 대형 자산운용사인 JP모건자산운용과의 협력 범위를 전 자산군으로 확대",
-          "10년 넘게 이어온 위탁운용 관계를 넘어 글로벌 금융시장 분석과 자산배분 전략 등에서도 협력을 강화하기로"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-11",
-        "rank": 12,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "[LP Scope] 군인공제회 김기범 임기만료…후임에 장운호 물망",
-        "titleBadges": [],
-        "source": "딜사이트",
-        "sourceBadge": "딜",
-        "sourceIconUrl": "https://dealsite.co.kr/static/images/favicon.svg",
-        "sourceIconStyle": "",
-        "url": "https://dealsite.co.kr/articles/172248",
-        "summaryText": "김기범 군인공제회 기업금융본부장의 임기가 올해 말 만료됨에 따라 후임 인선에 대한 관심이 커지고 있다. 올해 군인공제회는 블라인드펀드 출자사업에 총 3000억원을 배정했으며, 이는 지난해 4800억원→3000억원으로 감소한 수치다.",
-        "summaryLines": [
-          "김기범 군인공제회 기업금융본부장의 임기가 올해 말 만료됨에 따라 후임 인선에 대한 관심이 커지고 있다",
-          "올해 군인공제회는 블라인드펀드 출자사업에 총 3000억원을 배정했으며, 이는 지난해 4800억원→3000억원으로…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "군인공제회"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-12",
-        "rank": 13,
-        "section": "GP",
-        "subCategory": "Fundraising",
-        "rawSection": "GP",
-        "title": "노앤파트너스, 과기공·수은 연속 선정…후속 블라인드 '순항'",
-        "titleBadges": [],
-        "source": "더벨",
-        "sourceBadge": "더",
-        "sourceIconUrl": "https://image.thebell.co.kr/thebell10/img/2020/top-logo.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 17px;",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611101035444360107588",
-        "summaryText": "사모투자펀드(PEF) 운용사 노앤파트너스가 과학기술인공제회와 한국수출입은행의 블라인드펀드 출자사업에서 잇따라 운용사로 선정됐다. 최대 4000억원 규모의 후속 펀드를 추진하는 가운데 기관 자금 조달 기반을 넓혔다.",
-        "summaryLines": [
-          "사모투자펀드(PEF) 운용사 노앤파트너스가 과학기술인공제회와 한국수출입은행의 블라인드펀드 출자사업에서 잇따라 운용…",
-          "최대 4000억원 규모의 후속 펀드를 추진하는 가운데 기관 자금 조달 기반을 넓혔다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "노앤파트너스"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "과학기술인공제회",
-          "한국수출입은행"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-13",
-        "rank": 14,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "'OLED 소재 사업화 베팅' H&Q·헬리오스, 일본 큐럭스 투자 완료",
-        "titleBadges": [],
-        "source": "더벨",
-        "sourceBadge": "더",
-        "sourceIconUrl": "https://image.thebell.co.kr/thebell10/img/2020/top-logo.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 17px;",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611090957513480103696",
-        "summaryText": "국내 사모펀드(PEF) 운용사 H&Q코리아(이하 H&Q)와 헬리오스프라이빗에쿼티(이하 헬리오스PE)가 일본 차세대 유기발광다이오드(OLED) 소재기업 큐럭스(Kyulux) 투자에 나섰다. 일본 대학에서 출발한 원천기술이 제조·공급 기반을 갖추고 글로벌 시",
-        "summaryLines": [
-          "국내 사모펀드(PEF) 운용사 H&Q코리아(이하 H&Q)와 헬리오스프라이빗에쿼티(이하 헬리오스PE)가 일본 차세대…",
-          "일본 대학에서 출발한 원천기술이 제조·공급 기반을 갖추고 글로벌 시"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "에이치앤큐코리아파트너스",
-          "헬리오스프라이빗에쿼티"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-14",
-        "rank": 15,
-        "section": "GP",
-        "subCategory": "People",
-        "rawSection": "GP",
-        "title": "대표 불참했는데 계약 체결?…고려아연 지분 좌우 '영풍·MBK 계약' 물음표",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://www.hankyung.com/article/202611119564g",
-        "summaryText": "대표 불참했는데 계약 체결?…고려아연 지분 좌우 '영풍·MBK 계약' 물음표, 영풍, MBK 경영협력계약 승인 경위 논란 대표 2명 구속…독립이사 3명만 의결 콜옵션 조건에 장형진 고문 역할도 쟁점",
-        "summaryLines": [
-          "대표 불참했는데 계약 체결?",
-          "고려아연 지분 좌우 '영풍·MBK 계약' 물음표, 영풍, MBK 경영협력계약 승인 경위 논란 대표 2명 구속",
-          "독립이사 3명만 의결 콜옵션 조건에 장형진 고문 역할도 쟁점"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-15",
-        "rank": 16,
-        "section": "Market",
-        "subCategory": "Market View",
-        "rawSection": "Market",
-        "title": "코엔텍 인수 첫해 화재 악재…거캐피탈, 5200억 인수금융 '촉각'",
-        "titleBadges": [],
-        "source": "이투데이",
-        "sourceBadge": "투",
-        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
-        "url": "https://www.etoday.co.kr/news/view/2646635",
-        "summaryText": "울산 사업장 화재로 공장 2개 동 소실…피해 규모 주목인수대금 71% 차입 조달…가동 중단 장기화 시 실적 부담화재보험 가입·피해 조사 진행…재무약정",
-        "summaryLines": [
-          "울산 사업장 화재로 공장 2개 동 소실",
-          "피해 규모 주목인수대금 71% 차입 조달",
-          "가동 중단 장기화 시 실적 부담화재보험 가입·피해 조사 진행"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
-      },
-      {
-        "id": "clip-20261112-16",
-        "rank": 17,
-        "section": "Market",
-        "subCategory": "Capital Market",
-        "rawSection": "Market",
-        "title": "금리 오르자 부동산 대출펀드 주목…건근공, 1000억 또 공모",
-        "titleBadges": [],
-        "source": "이투데이",
-        "sourceBadge": "투",
-        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
-        "url": "https://www.etoday.co.kr/news/view/2646967",
-        "summaryText": "상반기 이지스에만 700억…이번엔 두 곳에 500억씩담보 기준 유지하고 운용사 문턱 낮춰…목표수익률 6%▲건설근로자공제회 로고건설근로자공제회가 연초",
-        "summaryLines": [
-          "상반기 이지스에만 700억",
-          "이번엔 두 곳에 500억씩담보 기준 유지하고 운용사 문턱 낮춰",
-          "목표수익률 6%"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "건설근로자공제회"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": []
+        "searchTerms": [],
+        "programLinks": []
       }
     ]
   }

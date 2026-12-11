@@ -544,12 +544,13 @@
       chip.textContent = label;
       chips.append(chip);
     };
-    const appendLinkChip = (label, href, extraClass = "") => {
+    const appendLinkChip = (label, href, extraClass = "", hint = "") => {
       if (!label || !href) return;
       const chip = document.createElement("a");
       chip.className = `context-chip ${extraClass}`.trim();
       chip.href = href;
       chip.textContent = label;
+      if (hint) chip.title = hint;
       chips.append(chip);
     };
     const lpLinks = Array.isArray(article.lpProfileLinks) ? article.lpProfileLinks.filter((item) => item && item.name && item.url) : [];
@@ -557,6 +558,8 @@
     lpLinks.forEach((item) => appendLinkChip(item.name, item.url, "lp-chip"));
     const lpNames = Array.isArray(article.lpNames) ? article.lpNames.filter(Boolean) : [];
     lpNames.filter((name) => !lpLinkedNames.has(name)).forEach((name) => appendChip(name, "lp-chip"));
+    const programLinks = Array.isArray(article.programLinks) ? article.programLinks.filter((item) => item && item.name && item.url) : [];
+    programLinks.forEach((item) => appendLinkChip(item.name, item.url, "lp-chip program-chip", [item.stage, item.name].filter(Boolean).join(" · ")));
     const gpLinks = Array.isArray(article.gpProfileLinks) ? article.gpProfileLinks.filter((item) => item && item.name && item.url) : [];
     const gpLinkedNames = new Set(gpLinks.map((item) => item.name));
     gpLinks.forEach((item) => appendLinkChip(item.name, item.url, "gp-chip"));
