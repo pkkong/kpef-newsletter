@@ -2168,7 +2168,13 @@
         "gpNames": [
           "센트로이드인베스트먼트파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "1551",
+            "name": "센트로이드인베스트먼트파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1551.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -2482,7 +2488,13 @@
         "gpNames": [
           "센트로이드인베스트먼트파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "1551",
+            "name": "센트로이드인베스트먼트파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1551.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -2565,7 +2577,13 @@
         "gpNames": [
           "센트로이드인베스트먼트파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "1551",
+            "name": "센트로이드인베스트먼트파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1551.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -2620,7 +2638,13 @@
         "gpNames": [
           "센트로이드인베스트먼트파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "1551",
+            "name": "센트로이드인베스트먼트파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1551.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -2649,7 +2673,13 @@
         "gpNames": [
           "유씨케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "21453",
+            "name": "유씨케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-21453.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -2705,7 +2735,13 @@
         "gpNames": [
           "센트로이드인베스트먼트파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "1551",
+            "name": "센트로이드인베스트먼트파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1551.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -2787,7 +2823,13 @@
         "gpNames": [
           "센트로이드인베스트먼트파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "1551",
+            "name": "센트로이드인베스트먼트파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1551.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -2816,7 +2858,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -2962,7 +3010,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [
           "한국산업은행"
         ],
@@ -2994,7 +3048,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -3023,7 +3083,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -3053,7 +3119,13 @@
           "스틱인베스트먼트",
           "유진프라이빗에쿼티"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -3083,7 +3155,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -3141,7 +3219,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -3170,7 +3254,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -3199,7 +3289,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -3229,7 +3325,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -3704,7 +3806,13 @@
         "gpNames": [
           "맥쿼리자산운용"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "9162",
+            "name": "맥쿼리자산운용",
+            "url": "https://kpef-gp.vercel.app/gp-9162.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -3821,7 +3929,13 @@
         "gpNames": [
           "브이아이지파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "1048",
+            "name": "브이아이지파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1048.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -4467,7 +4581,13 @@
         "gpNames": [
           "프리미어파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "283",
+            "name": "프리미어파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-283.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -4523,7 +4643,13 @@
         "gpNames": [
           "글랜우드프라이빗에쿼티"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "311",
+            "name": "글랜우드프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-311.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -4580,7 +4706,13 @@
         "gpNames": [
           "브이아이지파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "1048",
+            "name": "브이아이지파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1048.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -4608,7 +4740,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -5447,7 +5585,13 @@
         "gpNames": [
           "유씨케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "21453",
+            "name": "유씨케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-21453.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -5591,7 +5735,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -5620,7 +5770,13 @@
         "gpNames": [
           "맥쿼리자산운용"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "9162",
+            "name": "맥쿼리자산운용",
+            "url": "https://kpef-gp.vercel.app/gp-9162.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -5649,7 +5805,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -5731,7 +5893,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -5760,7 +5928,13 @@
         "gpNames": [
           "맥쿼리자산운용"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "9162",
+            "name": "맥쿼리자산운용",
+            "url": "https://kpef-gp.vercel.app/gp-9162.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -5789,7 +5963,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -5818,7 +5998,13 @@
         "gpNames": [
           "어펄마캐피탈"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "7361",
+            "name": "어펄마캐피탈",
+            "url": "https://kpef-gp.vercel.app/gp-7361.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -5847,7 +6033,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -6016,7 +6208,13 @@
         "gpNames": [
           "NH투자증권"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "44",
+            "name": "NH투자증권",
+            "url": "https://kpef-gp.vercel.app/gp-44.html"
+          }
+        ],
         "lpNames": [
           "고용보험기금"
         ],
@@ -6164,7 +6362,13 @@
         "gpNames": [
           "어펄마캐피탈"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "7361",
+            "name": "어펄마캐피탈",
+            "url": "https://kpef-gp.vercel.app/gp-7361.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -6193,7 +6397,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -6223,7 +6433,13 @@
         "gpNames": [
           "메리츠증권"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "28066",
+            "name": "메리츠증권",
+            "url": "https://kpef-gp.vercel.app/gp-28066.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -6361,7 +6577,13 @@
         "gpNames": [
           "한앤컴퍼니"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "56",
+            "name": "한앤컴퍼니",
+            "url": "https://kpef-gp.vercel.app/gp-56.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -6555,7 +6777,13 @@
         "gpNames": [
           "한국투자프라이빗에쿼티"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "8188",
+            "name": "한국투자프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-8188.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -6611,7 +6839,13 @@
         "gpNames": [
           "글랜우드프라이빗에쿼티"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "311",
+            "name": "글랜우드프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-311.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -6696,7 +6930,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -6760,7 +7000,13 @@
         "gpNames": [
           "이앤에프프라이빗에퀴티"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "291",
+            "name": "이앤에프프라이빗에퀴티",
+            "url": "https://kpef-gp.vercel.app/gp-291.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -6790,7 +7036,13 @@
           "스틱인베스트먼트",
           "기앤파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -6842,7 +7094,13 @@
         "gpNames": [
           "프리미어파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "283",
+            "name": "프리미어파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-283.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -6871,7 +7129,13 @@
         "gpNames": [
           "프리미어파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "283",
+            "name": "프리미어파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-283.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -7009,7 +7273,13 @@
         "gpNames": [
           "아이엠엠인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "41",
+            "name": "아이엠엠인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-41.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -7122,7 +7392,18 @@
           "스톤브릿지캐피탈",
           "아이엠엠인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "232",
+            "name": "스톤브릿지캐피탈",
+            "url": "https://kpef-gp.vercel.app/gp-232.html"
+          },
+          {
+            "id": "41",
+            "name": "아이엠엠인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-41.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -7150,7 +7431,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -7232,7 +7519,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -7342,7 +7635,18 @@
           "아이엠엠인베스트먼트",
           "아이엠엠크레딧앤솔루션"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "41",
+            "name": "아이엠엠인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-41.html"
+          },
+          {
+            "id": "17237",
+            "name": "아이엠엠크레딧앤솔루션",
+            "url": "https://kpef-gp.vercel.app/gp-17237.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -7460,7 +7764,13 @@
         "gpNames": [
           "한앤컴퍼니"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "56",
+            "name": "한앤컴퍼니",
+            "url": "https://kpef-gp.vercel.app/gp-56.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -7489,7 +7799,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -7630,7 +7946,13 @@
         "gpNames": [
           "어펄마캐피탈"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "7361",
+            "name": "어펄마캐피탈",
+            "url": "https://kpef-gp.vercel.app/gp-7361.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -7879,7 +8201,18 @@
           "글랜우드프라이빗에쿼티",
           "브이아이지파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "311",
+            "name": "글랜우드프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-311.html"
+          },
+          {
+            "id": "1048",
+            "name": "브이아이지파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1048.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -7967,7 +8300,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -8111,7 +8450,13 @@
         "gpNames": [
           "센트로이드인베스트먼트파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "1551",
+            "name": "센트로이드인베스트먼트파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1551.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -8194,7 +8539,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -8251,7 +8602,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -8529,7 +8886,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -8648,7 +9011,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -8706,7 +9075,18 @@
           "아이엠엠프라이빗에쿼티",
           "아이엠엠인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "9",
+            "name": "아이엠엠프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-9.html"
+          },
+          {
+            "id": "41",
+            "name": "아이엠엠인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-41.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -8762,7 +9142,18 @@
           "아이엠엠프라이빗에쿼티",
           "아이엠엠인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "9",
+            "name": "아이엠엠프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-9.html"
+          },
+          {
+            "id": "41",
+            "name": "아이엠엠인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-41.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -8791,7 +9182,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -8819,7 +9216,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -8848,7 +9251,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -8877,7 +9286,13 @@
         "gpNames": [
           "제네시스프라이빗에쿼티"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "20271",
+            "name": "제네시스프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-20271.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -8905,7 +9320,13 @@
         "gpNames": [
           "아이엠엠프라이빗에쿼티"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "9",
+            "name": "아이엠엠프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-9.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -8970,7 +9391,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -9024,7 +9451,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -9052,7 +9485,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -9285,7 +9724,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -9341,7 +9786,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -9369,7 +9820,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -9489,7 +9946,13 @@
         "gpNames": [
           "에스케이에스프라이빗에쿼티"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "8229",
+            "name": "에스케이에스프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-8229.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -9855,7 +10318,13 @@
         "gpNames": [
           "파라투스인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "215",
+            "name": "파라투스인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-215.html"
+          }
+        ],
         "lpNames": [
           "한국수출입은행"
         ],
@@ -10269,7 +10738,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -10467,7 +10942,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -10496,7 +10977,13 @@
         "gpNames": [
           "아이엠엠인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "41",
+            "name": "아이엠엠인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-41.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -10553,7 +11040,18 @@
           "한앤컴퍼니",
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "56",
+            "name": "한앤컴퍼니",
+            "url": "https://kpef-gp.vercel.app/gp-56.html"
+          },
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -10582,7 +11080,13 @@
         "gpNames": [
           "한앤컴퍼니"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "56",
+            "name": "한앤컴퍼니",
+            "url": "https://kpef-gp.vercel.app/gp-56.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -10672,7 +11176,13 @@
         "gpNames": [
           "제네시스프라이빗에쿼티"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "20271",
+            "name": "제네시스프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-20271.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -10786,7 +11296,13 @@
         "gpNames": [
           "프리미어파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "283",
+            "name": "프리미어파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-283.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -10842,7 +11358,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -10871,7 +11393,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -10926,7 +11454,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -10981,7 +11515,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -11038,7 +11578,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -11067,7 +11613,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -11488,7 +12040,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -11630,7 +12188,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -11751,7 +12315,13 @@
         "gpNames": [
           "에스케이에스프라이빗에쿼티"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "8229",
+            "name": "에스케이에스프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-8229.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -11835,7 +12405,13 @@
         "gpNames": [
           "글랜우드프라이빗에쿼티"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "311",
+            "name": "글랜우드프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-311.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -11891,7 +12467,13 @@
         "gpNames": [
           "브이아이지파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "1048",
+            "name": "브이아이지파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1048.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -12085,7 +12667,13 @@
         "gpNames": [
           "프리미어파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "283",
+            "name": "프리미어파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-283.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -12114,7 +12702,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -12231,7 +12825,13 @@
         "gpNames": [
           "브이아이지파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "1048",
+            "name": "브이아이지파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1048.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -12322,7 +12922,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -12403,7 +13009,13 @@
           "엠비케이파트너스",
           "부산에쿼티파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -12432,7 +13044,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -12462,7 +13080,13 @@
           "엠비케이파트너스",
           "부산에쿼티파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -12519,7 +13143,13 @@
           "엠비케이파트너스",
           "부산에쿼티파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -12547,7 +13177,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -12713,7 +13349,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -13297,7 +13939,13 @@
         "gpNames": [
           "제네시스프라이빗에쿼티"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "20271",
+            "name": "제네시스프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-20271.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -13325,7 +13973,13 @@
         "gpNames": [
           "프랙시스캐피탈파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "165",
+            "name": "프랙시스캐피탈파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-165.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -13381,7 +14035,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -13411,7 +14071,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -13439,7 +14105,13 @@
         "gpNames": [
           "스틱인베스트먼트"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -13468,7 +14140,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -13557,7 +14235,13 @@
         "gpNames": [
           "어펄마캐피탈"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "7361",
+            "name": "어펄마캐피탈",
+            "url": "https://kpef-gp.vercel.app/gp-7361.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -13980,7 +14664,13 @@
         "gpNames": [
           "엠비케이파트너스"
         ],
-        "gpProfileLinks": [],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
