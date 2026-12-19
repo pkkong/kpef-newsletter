@@ -6,6 +6,7 @@
   const searchToggle = document.getElementById("searchToggle");
   const searchClose = document.getElementById("searchClose");
   const serviceBar = document.querySelector(".service-bar");
+  const dateControl = document.querySelector(".date-control");
   const dateSelect = document.getElementById("briefDateSelect");
   const dateInput = document.getElementById("briefDateInput");
   const dateLabel = document.getElementById("briefDateLabel");
@@ -65,6 +66,39 @@
     else url.searchParams.delete("q");
     if (activeBrief.reportDate) url.searchParams.set("date", activeBrief.reportDate);
     window.history.replaceState({}, "", url);
+  };
+
+  // Section keys stay as stored (news_taxonomy); only the visible name is Korean.
+  const SECTION_LABELS = { "AI & PE": "AI·PE", "Deal": "거래", "LP": "출자", "GP": "운용사", "Market": "시장" };
+  const sectionLabel = (section) => SECTION_LABELS[section] || section || "뉴스";
+
+  // Summary lines are cleaned for display only; stored text is unchanged.
+  const compactText = (value) => String(value || "").toLowerCase().replace(/[^0-9a-z가-힣]/g, "");
+  const escapeRegExp = (value) => String(value).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const cleanSummaryLine = (line, source) => {
+    let text = String(line || "").trim();
+    const credit = text.match(/\((?:사진|사진제공|제공|자료|그래픽)\s*=[^)]*\)\s*/);
+    if (credit && credit.index <= 40) text = text.slice(credit.index + credit[0].length);
+    text = text.replace(/^[가-힣]{2,4}\s*(?:기자|특파원)\s*=\s*/, "");
+    text = text.replace(/,\s*[가-힣]{2,4}\s*기자(?:\s*,\s*[가-힣·]{1,8})?\s*$/, "");
+    if (source) text = text.replace(new RegExp(`\\s*-\\s*${escapeRegExp(source)}\\s*$`), "");
+    return text.trim();
+  };
+  const displaySummary = (article) => {
+    const title = compactText(article.title);
+    const seen = new Set();
+    const keep = (line) => {
+      const key = compactText(line);
+      if (key.length < 4 || seen.has(key)) return false;
+      seen.add(key);
+      return !(title && (title.includes(key) || key.includes(title)));
+    };
+    const stored = Array.isArray(article.summaryLines) ? article.summaryLines : [];
+    if (stored.length) {
+      return { lines: stored.map((line) => cleanSummaryLine(line, article.source)).filter(keep).slice(0, 3), text: "" };
+    }
+    const text = cleanSummaryLine(article.summaryText, article.source);
+    return { lines: [], text: keep(text) ? text : "" };
   };
 
   const textMatches = (values, query) => {
@@ -146,6 +180,7 @@
     article.summaryText,
     article.source,
     article.section,
+    sectionLabel(article.section),
     article.subCategory,
     article.rawSection,
     article.visibleDate,
@@ -203,61 +238,161 @@
   };
 
   const issueStopwords = new Set([
+    "pe", "pef", "vc", "m&a", "사모펀드", "운용사", "펀드", "투자", "시그널", "마켓인", "fn마켓워치", "더벨", "딜사이트",
     "단독", "인터뷰", "인수", "매각", "매물", "품는다", "사들인다", "추진", "마무리", "엑시트",
     "리캡", "인수금융", "우선협상", "입찰", "지분", "지분매각", "회수", "전망", "기대감", "언급",
     "신규", "최종", "공식", "전략", "전문", "국내", "해외", "업계"
   ]);
 
+  // Story words come from the headline alone. GP/LP tags are left out because a
+  // firm named in both the headline and its tag counted twice and joined two
+  // different deals of the same firm; bracketed series labels such as
+  // [패밀리오피스의 부상] are left out because they join different articles.
   const issueTokens = (article) => {
-    const text = [
-      article.title,
-      Array.isArray(article.gpNames) ? article.gpNames.join(" ") : "",
-      Array.isArray(article.lpNames) ? article.lpNames.join(" ") : ""
-    ].join(" ");
+    const text = String(article.title || "").replace(/\[[^\]]*\]/g, " ");
     return new Set(
       text
         .toLowerCase()
         .replace(/[()[\]'"“”‘’….,·:：]/g, " ")
         .split(/\s+/)
-        .map((token) => token.trim())
+        .map((token) => token.trim().replace(/^\[|\]$/g, ""))
+        .map((token) => (token.length >= 3 ? token.replace(/(와|과|의|이|가|은|는|을|를|에|도|로|으로|에서)$/, "") : token))
         .filter((token) => token.length >= 2 && !issueStopwords.has(token))
     );
   };
+
+  // '코오롱' and '코오롱인더' name the same company in two headlines.
+  const tokenMatches = (token, other) => token === other
+    || (Math.min(token.length, other.length) >= 3 && (token.startsWith(other) || other.startsWith(token)));
+
+  // Words such as 국민연금, MBK or 내년 appear in many briefs; a story match also
+  // needs one word that only a few briefs use (테일러메이드, 코오롱, 3.8조).
+  let tokenDateCounts = null;
+  const tokenDates = (token) => {
+    if (!tokenDateCounts) {
+      tokenDateCounts = new Map();
+      (archive.length ? archive : [activeBrief]).forEach((brief) => {
+        const seen = new Set();
+        (Array.isArray(brief.articles) ? brief.articles : []).forEach((article) => issueTokens(article).forEach((t) => seen.add(t)));
+        seen.forEach((t) => tokenDateCounts.set(t, (tokenDateCounts.get(t) || 0) + 1));
+      });
+    }
+    return tokenDateCounts.get(token) || 0;
+  };
+  const RARE_DATES = 3;
 
   const issueOverlap = (left, right) => {
     if (left.section !== right.section) return 0;
     const a = issueTokens(left);
     const b = issueTokens(right);
     let score = 0;
+    let specific = false;
     a.forEach((token) => {
-      if (b.has(token)) score += 1;
+      for (const other of b) {
+        if (tokenMatches(token, other)) {
+          score += 1;
+          if (Math.min(tokenDates(token), tokenDates(other)) <= RARE_DATES) specific = true;
+          break;
+        }
+      }
     });
-    return score;
+    return specific ? score : 0;
   };
 
-  const clusterOrder = (items) => {
+  // One issue's articles become story groups: a lead plus articles on the same story.
+  const clusterStories = (items) => {
     const remaining = items.slice().sort((a, b) => (a.sectionOrder - b.sectionOrder) || ((a.rank || 0) - (b.rank || 0)));
-    const ordered = [];
+    const clusters = [];
     while (remaining.length) {
       const seed = remaining.shift();
-      ordered.push(seed);
+      const cluster = [seed];
       for (let index = 0; index < remaining.length; index += 1) {
         if (issueOverlap(seed, remaining[index]) >= 2) {
-          ordered.push(remaining.splice(index, 1)[0]);
+          cluster.push(remaining.splice(index, 1)[0]);
           index -= 1;
         }
       }
+      clusters.push(cluster);
     }
-    return ordered;
+    return clusters;
   };
 
   const groupBySection = (items) => {
     const groups = new Map();
-    clusterOrder(items).forEach((article) => {
-      if (!groups.has(article.section)) groups.set(article.section, []);
-      groups.get(article.section).push(article);
+    if (queryText()) {
+      // Search spans the whole archive: newest issue first, one heading per date,
+      // every hit shown on its own row.
+      items
+        .slice()
+        .sort((a, b) => String(b.reportDate || "").localeCompare(String(a.reportDate || ""))
+          || ((a.sectionOrder || 0) - (b.sectionOrder || 0)) || ((a.rank || 0) - (b.rank || 0)))
+        .forEach((article) => {
+          const key = article.visibleDate || article.reportDate || "날짜 미상";
+          if (!groups.has(key)) groups.set(key, []);
+          groups.get(key).push([article]);
+        });
+      return groups;
+    }
+    clusterStories(items).forEach((cluster) => {
+      const section = cluster[0].section;
+      if (!groups.has(section)) groups.set(section, []);
+      groups.get(section).push(cluster);
     });
     return groups;
+  };
+
+  // The lead row carries every GP/LP tag of its story group, each tag once.
+  const mergeTags = (cluster) => {
+    if (cluster.length === 1) return cluster[0];
+    const lead = { ...cluster[0] };
+    const all = (field) => cluster.flatMap((article) => (Array.isArray(article[field]) ? article[field] : []));
+    const uniqNames = (values) => [...new Set(values.filter(Boolean))];
+    const uniqLinks = (values) => {
+      const seen = new Set();
+      return values.filter((item) => {
+        if (!item || !item.name || !item.url) return false;
+        if (seen.has(item.url) || seen.has(item.name)) return false;
+        seen.add(item.url);
+        seen.add(item.name);
+        return true;
+      });
+    };
+    lead.gpNames = uniqNames(all("gpNames"));
+    lead.lpNames = uniqNames(all("lpNames"));
+    lead.gpProfileLinks = uniqLinks(all("gpProfileLinks"));
+    lead.lpProfileLinks = uniqLinks(all("lpProfileLinks"));
+    lead.programLinks = uniqLinks(all("programLinks"));
+    return lead;
+  };
+
+  // Folded by default; the reader opens "관련 기사 N건" to see the other articles.
+  const makeStory = (cluster) => {
+    const item = makeCell(mergeTags(cluster));
+    if (cluster.length < 2) return item;
+    const more = document.createElement("details");
+    more.className = "related-stories";
+    const summary = document.createElement("summary");
+    summary.textContent = `관련 기사 ${formatCount(cluster.length - 1)}건`;
+    const list = document.createElement("ul");
+    cluster.slice(1).forEach((article) => {
+      const row = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = article.url;
+      link.target = "_blank";
+      link.rel = "noreferrer";
+      const title = document.createElement("span");
+      title.className = "related-title";
+      title.textContent = article.title || "";
+      const source = document.createElement("span");
+      source.className = "related-source";
+      source.textContent = article.source || "출처 미확인";
+      link.append(title, source);
+      row.append(link);
+      list.append(row);
+    });
+    more.append(summary, list);
+    (item.querySelector(".kpef-row-body") || item).append(more);
+    return item;
   };
 
   const eventLabel = (value) => ({
@@ -452,39 +587,38 @@
 
   const makeCell = (article) => {
     const item = document.createElement("li");
-    item.className = "clip-cell";
+    item.className = "kpef-row";
 
     const mark = document.createElement("span");
-    mark.className = "publisher-icon";
+    mark.className = "kpef-logo";
     mark.setAttribute("aria-label", article.source || "언론사");
     if (article.sourceIconStyle) mark.setAttribute("style", article.sourceIconStyle);
     const fallback = document.createElement("span");
-    fallback.className = "publisher-fallback";
+    fallback.className = "kpef-logo-mono";
     fallback.textContent = article.sourceBadge || "뉴";
     if (article.sourceIconUrl) {
-      mark.classList.add("has-logo");
       const icon = document.createElement("img");
       icon.src = article.sourceIconUrl;
       icon.alt = "";
       icon.loading = "lazy";
-      icon.addEventListener("error", () => mark.classList.add("fallback"));
+      icon.addEventListener("error", () => mark.classList.add("mono"));
       mark.append(icon, fallback);
     } else {
-      mark.classList.add("fallback-only");
+      mark.classList.add("mono");
       mark.append(fallback);
     }
 
     const main = document.createElement("div");
-    main.className = "cell-main-wrap";
+    main.className = "kpef-row-body";
 
     const link = document.createElement("a");
-    link.className = "cell-main";
+    link.className = "brief-row-link";
     link.href = article.url;
     link.target = "_blank";
     link.rel = "noreferrer";
 
     const title = document.createElement("span");
-    title.className = "cell-title";
+    title.className = "kpef-row-title";
     const titleBadges = Array.isArray(article.titleBadges) ? article.titleBadges.filter(Boolean) : [];
     titleBadges.forEach((label) => {
       const badge = document.createElement("span");
@@ -496,18 +630,15 @@
     titleText.textContent = article.title;
     title.append(titleText);
 
-    const summaryLines = Array.isArray(article.summaryLines)
-      ? article.summaryLines.map((line) => String(line || "").trim()).filter(Boolean).slice(0, 3)
-      : [];
-    const summaryText = summaryLines.length ? "" : String(article.summaryText || "").trim();
+    const { lines: summaryLines, text: summaryText } = displaySummary(article);
     let summary = null;
     if (summaryLines.length || summaryText) {
       summary = document.createElement("span");
-      summary.className = "cell-summary";
+      summary.className = "kpef-row-text";
       if (summaryLines.length) {
         summaryLines.forEach((line) => {
           const item = document.createElement("span");
-          item.className = "cell-summary-line";
+          item.className = "brief-summary-line";
           item.textContent = line;
           summary.append(item);
         });
@@ -517,11 +648,12 @@
     }
 
     const meta = document.createElement("span");
-    meta.className = "cell-meta";
+    meta.className = "kpef-row-meta";
     const source = document.createElement("span");
     source.textContent = article.source || "출처 미확인";
     const articleDate = article.visibleDate || article.reportDate || "";
-    if (articleDate && (queryText() || article.reportDate !== activeBrief.reportDate)) {
+    // Search results are grouped under date headings, so rows do not repeat the date.
+    if (articleDate && !queryText() && article.reportDate !== activeBrief.reportDate) {
       const date = document.createElement("span");
       date.className = "article-date-meta";
       date.textContent = articleDate;
@@ -539,7 +671,7 @@
       if (!label) return;
       const chip = document.createElement("button");
       chip.type = "button";
-      chip.className = `context-chip ${extraClass}`.trim();
+      chip.className = `kpef-chip small ${extraClass}`.trim();
       chip.dataset.filter = label;
       chip.textContent = label;
       chips.append(chip);
@@ -547,7 +679,7 @@
     const appendLinkChip = (label, href, extraClass = "", hint = "") => {
       if (!label || !href) return;
       const chip = document.createElement("a");
-      chip.className = `context-chip ${extraClass}`.trim();
+      chip.className = `kpef-chip small ${extraClass}`.trim();
       chip.href = href;
       chip.textContent = label;
       if (hint) chip.title = hint;
@@ -627,10 +759,10 @@
       block.dataset.sectionName = section || "뉴스";
       const title = document.createElement("h2");
       title.className = "section-title";
-      title.textContent = section || "뉴스";
+      title.textContent = sectionLabel(section);
       const list = document.createElement("ul");
-      list.className = "cell-list";
-      groupItems.forEach((article) => list.append(makeCell(article)));
+      list.className = "kpef-list";
+      groupItems.forEach((cluster) => list.append(makeStory(cluster)));
       block.append(title, list);
       target.append(block);
     });
@@ -639,6 +771,7 @@
 
   const render = () => {
     if (skeleton) skeleton.classList.add("hidden");
+    if (dateControl) dateControl.hidden = Boolean(queryText());
     const newsItems = filtered();
     const noticeItems = filteredLpMonitor();
     updateBriefChrome();
@@ -669,7 +802,7 @@
       return;
     }
 
-    const filterChip = event.target.closest(".context-chip[data-filter]");
+    const filterChip = event.target.closest(".kpef-chip[data-filter]");
     if (filterChip) {
       searchInput.value = filterChip.dataset.filter || "";
       setSearchOpen(true);
