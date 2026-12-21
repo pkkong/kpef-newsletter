@@ -1,5 +1,308 @@
 [
   {
+    "reportDate": "2026-12-21",
+    "visibleDate": "2026.12.21",
+    "basis": "",
+    "articleCount": 10,
+    "articles": [
+      {
+        "id": "clip-20261221-0",
+        "rank": 0,
+        "section": "AI & PE",
+        "subCategory": "AI 투자·인프라",
+        "rawSection": "AI & PE",
+        "title": "현대차 새만금 AIDC에 은행 9곳…판 커진 GPU금융 [시그널INSIDE]",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20128843",
+        "summaryText": "현대차(005380)그룹의 국내 첫 그래픽처리장치(GPU) 파이낸싱에 5대 시중은행을 비롯한 은행 9곳이 몰렸다. 인공지능(AI) 컴퓨팅 수요가 커지며 신용도가 높은 대기업 집단이 잇따라 AI 데이터센터(DC) 사업에 진출하자, 리스크를 깐깐히 보는 은행권도 모그룹의",
+        "summaryLines": [
+          "현대차(005380)그룹의 국내 첫 그래픽처리장치(GPU) 파이낸싱에 5대 시중은행을 비롯한 은행 9곳이 몰렸다",
+          "인공지능(AI) 컴퓨팅 수요가 커지며 신용도가 높은 대기업 집단이 잇따라 AI 데이터센터(DC) 사업에 진출하자…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 0,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261221-1",
+        "rank": 1,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "'한앤코·IMM 출신 포진' 브룩필드, 국내 PE 투자 시동",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더벨",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612162115012160106461",
+        "summaryText": "국내에서 부동산과 인프라를 중심으로 투자해 온 브룩필드자산운용(이하 브룩필드)이 경영권 인수 가능성까지 열어두고 기업투자에 나섰다. 국내 대기업들과 논의 중인 거래 가운데 한 건을 사모투자(PE) 방식으로 검토하고 있다.",
+        "summaryLines": [
+          "국내에서 부동산과 인프라를 중심으로 투자해 온 브룩필드자산운용(이하 브룩필드)이 경영권 인수 가능성까지 열어두고…",
+          "국내 대기업들과 논의 중인 거래 가운데 한 건을 사모투자(PE) 방식으로 검토하고 있다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "한앤컴퍼니"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "56",
+            "name": "한앤컴퍼니",
+            "url": "https://kpef-gp.vercel.app/gp-56.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261221-2",
+        "rank": 2,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "[PE는 지금] \"버티면 더 준다\"…공개매수 학습효과에 골머리 앓는 PEF",
+        "titleBadges": [],
+        "source": "아시아경제",
+        "sourceBadge": "아경",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.asiae.co.kr/article/2026121717574283969",
+        "summaryText": "301만9087주를 사들이겠다며 한 달간 공개매수에 나섰지만 실제 응모한 물량은 단 612주였다.",
+        "summaryLines": [
+          "301만9087주를 사들이겠다며 한 달간 공개매수에 나섰지만 실제 응모한 물량은 단 612주였다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261221-3",
+        "rank": 3,
+        "section": "Deal",
+        "subCategory": "Ownership",
+        "rawSection": "Deal",
+        "title": "'먹튀' 편견넘어 '파트너'로…20년차 PEF 대표가 꺼낸 밸류업 레시피",
+        "titleBadges": [],
+        "source": "연합인포맥스",
+        "sourceBadge": "인포",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450520",
+        "summaryText": "그런데 당신을 만났다는 소문이 나면 안 되지 않겠습니까?\"국내에 사모펀드(PEF) 제도가 막 도입됐던 지난 2005년 무렵, 이는 운용사 심사역이 기업 오너에게 연락하면 흔히 돌아오던 대답이었다고 한다. 해외 자본의 '먹튀' 논란 속에 사모펀드는 기업인들이 가까이하기를 꺼리는 존재였다.20년이 지난 지금은 어떨까.",
+        "summaryLines": [
+          "그런데 당신을 만났다는 소문이 나면 안 되지 않겠습니까?",
+          "국내에 사모펀드(PEF) 제도가 막 도입됐던 지난 2005년 무렵, 이는 운용사 심사역이 기업 오너에게 연락하면…",
+          "해외 자본의 '먹튀' 논란 속에 사모펀드는 기업인들이 가까이하기를 꺼리는 존재였다.20년이 지난 지금은 어떨까"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261221-4",
+        "rank": 4,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "환율 200원 내리자 매각 측 ‘버티기’… VIG, 에어프레미아 인수 협상 중단",
+        "titleBadges": [],
+        "source": "조선비즈",
+        "sourceBadge": "조",
+        "sourceIconUrl": "https://biz.chosun.com/pf/resources/icons/favicon_chosun.png?d=446",
+        "sourceIconStyle": "",
+        "url": "https://biz.chosun.com/stock/market_trend/2026/12/21/YSKP6ZQ7LZEKRF4BCORXAWXFUU",
+        "summaryText": "환율 10원에 손익 77억 출렁 환율 200원 하락에 환산이익 730억 증자 목표 미달에도 자본잠식률 50% 이하로 낮춰 이 기사는 2026년 12월 18일 15시 28분 조선비즈 머니무브(MM) 사이트에 표출됐습니다.",
+        "summaryLines": [
+          "환율 10원에 손익 77억 출렁 환율 200원 하락에 환산이익 730억 증자 목표 미달에도 자본잠식률 50% 이하…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "브이아이지파트너스"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "1048",
+            "name": "브이아이지파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1048.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261221-5",
+        "rank": 5,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "에스디바이오센서, 美 메리디안에 올해만 3000억 투입…인수 시너지 언제쯤",
+        "titleBadges": [],
+        "source": "이데일리",
+        "sourceBadge": "이",
+        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01318566645680816",
+        "summaryText": "에스디바이오센서(137310)가 약 2조원 규모의 미국 진단기업 메리디안 바이오사이언스(Meridian Bioscience, 이하 메리디안) 인수 이후 3년 여가 지났지만 미국 사업의 수익성 회복은 더딘 것으로 나타났다. 지난해 7000억원대 손상차손을 인식한 데 이...",
+        "summaryLines": [
+          "에스디바이오센서(137310)가 약 2조원 규모의 미국 진단기업 메리디안 바이오사이언스(Meridian Biosc…",
+          "지난해 7000억원대 손상차손을 인식한 데 이"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261221-6",
+        "rank": 6,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "카카오게임즈, 자본잠식 라인게임즈 베팅 이유 '내년 신작'",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더벨",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612170140531190108684",
+        "summaryText": "카카오게임즈가 완전자본잠식 상태인 라인게임즈에 269억원을 투자하는 배경에는 신작 확보를 통한 사업적 실익과 경영 정상화에 따른 투자 수익을 기대하는 판단이 깔린 것으로 분석된다. 라인게임즈는 올해 경영진 교체와 구조조정을 마치고 내년 상반기에만 최소 4종의 신작 출",
+        "summaryLines": [
+          "카카오게임즈가 완전자본잠식 상태인 라인게임즈에 269억원을 투자하는 배경에는 신작 확보를 통한 사업적 실익과 경영…",
+          "라인게임즈는 올해 경영진 교체와 구조조정을 마치고 내년 상반기에만 최소 4종의 신작 출"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261221-7",
+        "rank": 7,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "[데스크 칼럼] 모범적인 M&A라는 착각",
+        "titleBadges": [],
+        "source": "한국경제",
+        "sourceBadge": "한",
+        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
+        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
+        "url": "https://www.hankyung.com/article/2026122012731",
+        "summaryText": "[데스크 칼럼] 모범적인 M&A라는 착각, 이태호 마켓인사이트부장",
+        "summaryLines": [
+          "모범적인 M&A라는 착각",
+          "이태호 마켓인사이트부장"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261221-8",
+        "rank": 8,
+        "section": "Market",
+        "subCategory": "Regulation",
+        "rawSection": "Market",
+        "title": "“PEF, 사회적 책임 강화... 협회 설립으로 자율규제 확대”",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20128850",
+        "summaryText": "올해 들어 고려아연 경영권 분쟁, 홈플러스 사태 등 사모펀드(PEF)의 책임과 투자 행태를 둘러싼 논란이 이어졌다. 정치권은 이와 관련 사모펀드의 차입 한도 제한, 내부통제 의무 강화 등 PEF 규제에 착수했다.",
+        "summaryLines": [
+          "올해 들어 고려아연 경영권 분쟁, 홈플러스 사태 등 사모펀드(PEF)의 책임과 투자 행태를 둘러싼 논란이 이어졌다",
+          "정치권은 이와 관련 사모펀드의 차입 한도 제한, 내부통제 의무 강화 등 PEF 규제에 착수"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 5,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261221-9",
+        "rank": 9,
+        "section": "Market",
+        "subCategory": "Market View",
+        "rawSection": "Market",
+        "title": "“실적 추정 모델 알려주세요”…M&A 시장서도 문의 받는 반도체 애널리스트",
+        "titleBadges": [],
+        "source": "인베스트조선",
+        "sourceBadge": "인베",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/18/2026121880202.html",
+        "summaryText": "“실적 추정 모델 알려주세요”…M&A 시장서도 문의 받는 반도체 애널리스트-인베스트조선",
+        "summaryLines": [
+          "실적 추정 모델 알려주세요",
+          "M&A 시장서도 문의 받는 반도체 애널리스트-인베스트조선"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 5,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      }
+    ]
+  },
+  {
     "reportDate": "2026-12-20",
     "visibleDate": "2026.12.20",
     "basis": "",
@@ -14243,378 +14546,6 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      }
-    ]
-  },
-  {
-    "reportDate": "2026-11-21",
-    "visibleDate": "2026.11.21",
-    "basis": "",
-    "articleCount": 12,
-    "articles": [
-      {
-        "id": "clip-20261121-0",
-        "rank": 0,
-        "section": "Deal",
-        "subCategory": "Signing·Closing",
-        "rawSection": "Deal",
-        "title": "IMM, 현대LNG 매각 완료…산업부 이중심사 1년 만에 뚫었다",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://marketinsight.hankyung.com/article/202611211022r",
-        "summaryText": "IMM, 현대LNG 매각 완료…산업부 이중심사 1년 만에 뚫었다, SPA 체결 1년 만에 26일 매각 완료, 외국 안보 심사 통과 씨티글로벌마켓증권과 전례 없던 '규제 난관' 끝까지 돌파 기업가치 3.8조, 국민연금 등 출자 펀드 12년 만에 회수",
-        "summaryLines": [
-          "IMM, 현대LNG 매각 완료",
-          "산업부 이중심사 1년 만에 뚫었다, SPA 체결 1년 만에 26일 매각 완료, 외국 안보 심사 통과 씨티글로벌마켓…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261121-1",
-        "rank": 1,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "헬리오스PE, 위고비 지주사 홀렸다… 운용자산 1조 돌파",
-        "titleBadges": [],
-        "source": "뉴스톱",
-        "sourceBadge": "톱",
-        "sourceIconUrl": "https://cdn.newstopkorea.com/image/logo/toplogo_20250923031735.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 5px;",
-        "url": "https://www.newstopkorea.com/ko-kr/articles/49223",
-        "summaryText": "국내 사모펀드(PEF) 운용사 헬리오스프라이빗에쿼티(PE)가 세계적인 비만치료제 ‘위고비’ 제조사의 지주사를 핵심 출자자로 끌어들이며 설립 8년 만에 누적 운용자산(AUM) 1조원을 돌파했다. 높은 투자 회수 실적을 기반으로 1년 만에 몸집을 두 배 이상 불린 결과다.",
-        "summaryLines": [
-          "국내 사모펀드(PEF) 운용사 헬리오스프라이빗에쿼티(PE)가 세계적인 비만치료제 ‘위고비’ 제조사의 지주사를 핵심…",
-          "높은 투자 회수 실적을 기반으로 1년 만에 몸집을 두 배 이상 불린 결과다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "헬리오스프라이빗에쿼티"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261121-2",
-        "rank": 2,
-        "section": "Deal",
-        "subCategory": "Financing",
-        "rawSection": "Deal",
-        "title": "SK하이닉스, 키옥시아 투자용 CB 주식 전환…최대주주 지분 간접 확보",
-        "titleBadges": [],
-        "source": "인베스트조선",
-        "sourceBadge": "인베",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.investchosun.com/site/data/html_dir/2026/11/20/2026112080169.html",
-        "summaryText": "SK하이닉스, 키옥시아 투자용 CB 주식 전환…최대주주 지분 간접 확보-인베스트조선",
-        "summaryLines": [
-          "SK하이닉스, 키옥시아 투자용 CB 주식 전환",
-          "최대주주 지분 간접 확보-인베스트조선"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261121-10",
-        "rank": 3,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "“상장사 오너들, 의무공개매수제 도입 전 회사 팔고 싶어해”... 사모펀드는 신중",
-        "titleBadges": [],
-        "source": "조선비즈",
-        "sourceBadge": "조",
-        "sourceIconUrl": "https://biz.chosun.com/pf/resources/icons/favicon_chosun.png?d=446",
-        "sourceIconStyle": "",
-        "url": "https://biz.chosun.com/stock/market_trend/2026/11/21/PTTVXVE37VGODG4DH5SUR2MJEE",
-        "summaryText": "이 기사는 2026년 11월 18일 09시 59분 조선비즈 머니무브(MM) 사이트에 표출됐습니다. 의무공개매수제 도입을 앞두고 경영권 매각을 타진하는 상장사 최대주주들이 늘고 있다.",
-        "summaryLines": [
-          "의무공개매수제 도입을 앞두고 경영권 매각을 타진하는 상장사 최대주주들이 늘고 있다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261121-11",
-        "rank": 4,
-        "section": "LP",
-        "subCategory": "Governance",
-        "rawSection": "LP",
-        "title": "\"스타트업처럼 도전하는 VC\"…위벤처스, 새로운 길 개척한다",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://marketinsight.hankyung.com/article/202611157005r",
-        "summaryText": "\"스타트업처럼 도전하는 VC\"…위벤처스, 새로운 길 개척한다, 하태훈 위벤처스 대표 LB인베스트먼트·DSC인베스트먼트 거쳐 2019년 위벤처스 설립 실리콘웍스·컨텍 투자 성과…국민성장펀드 GP 선정 LP 지분 유동화 등 차별화 전략으로 AUM 1조원 도전",
-        "summaryLines": [
-          "스타트업처럼 도전하는 VC",
-          "위벤처스, 새로운 길 개척한다, 하태훈 위벤처스 대표 LB인베스트먼트·DSC인베스트먼트 거쳐 2019년 위벤처…",
-          "국민성장펀드 GP 선정 LP 지분 유동화 등 차별화 전략으로 AUM 1조원 도전"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [
-          "위벤처스"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261121-3",
-        "rank": 5,
-        "section": "GP",
-        "subCategory": "Fundraising",
-        "rawSection": "GP",
-        "title": "웰투시, 6000억 신규 블라인드 펀드 결성…5대 금융지주 총출동",
-        "titleBadges": [],
-        "source": "헤럴드경제",
-        "sourceBadge": "헤",
-        "sourceIconUrl": "https://static.heraldcorp.com/wbazic/biz/www/image/m_touch_icon180.png",
-        "sourceIconStyle": "",
-        "url": "https://biz.heraldcorp.com/article/10944251",
-        "summaryText": "국내 사모펀드 운용사 웰투시인베스트먼트가 정책출자사업인 국민성장펀드 위탁운용사(GP)로 선정된 지 약 6개월 만에 6000억원 규모의 신규 블라인드 펀드 결성을 마무리",
-        "summaryLines": [
-          "국내 사모펀드 운용사 웰투시인베스트먼트가 정책출자사업인 국민성장펀드 위탁운용사(GP)로 선정된 지 약 6개월 만에…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "웰투시인베스트먼트"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261121-4",
-        "rank": 6,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "헤어지지 못한 CGV와 사모펀드…불편한 빚잔치[위클리IB]",
-        "titleBadges": [],
-        "source": "이데일리",
-        "sourceBadge": "이",
-        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01702326645648016",
-        "summaryText": "이 기사는 2026년11월21일 06시10분에 마켓인 프리미엄 콘텐츠로 선공개 되었습니다. 사모펀드(PEF) 운용사 MBK파트너스와 미래에셋증권 컨소시엄이 CJ CGV 해외 영화관 사업에 투자하며 받은 대출금을 갚지 못하면서, CJ CGV가 1061억원을 대신 빌려주게...",
-        "summaryLines": [
-          "사모펀드(PEF) 운용사 MBK파트너스와 미래에셋증권 컨소시엄이 CJ CGV 해외 영화관 사업에 투자하며 받은 대…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261121-5",
-        "rank": 7,
-        "section": "GP",
-        "subCategory": "People",
-        "rawSection": "GP",
-        "title": "美 운용사 공략하는 한투…'오너십 vs 파트너십' 한 지붕 두 전략?",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://marketinsight.hankyung.com/article/202611197686r",
-        "summaryText": "美 운용사 공략하는 한투…'오너십 vs 파트너십' 한 지붕 두 전략?, \"협력하다 경쟁하면 누가 파트너 되겠나\" 운용사 지분 투자에 일각선 회의론",
-        "summaryLines": [
-          "美 운용사 공략하는 한투",
-          "'오너십 vs 파트너십' 한 지붕 두 전략?, \"협력하다 경쟁하면 누가 파트너 되겠나\" 운용사 지분 투자에 일각선…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261121-6",
-        "rank": 8,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "고려아연 “증선위 최윤범 ‘조치없음’ 판단…MBK·영풍 사실 왜곡”",
-        "titleBadges": [],
-        "source": "이투데이",
-        "sourceBadge": "투",
-        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
-        "url": "https://www.etoday.co.kr/news/view/2651088",
-        "summaryText": "“성격 다른 투자 연결해 의혹 제기…사실관계 왜곡”증선위 최윤범 회장 ‘조치없음’ 결정 강조핵심광물 공급망 강화·제련소 고도화 투자 지속▲9일 오전",
-        "summaryLines": [
-          "성격 다른 투자 연결해 의혹 제기",
-          "사실관계 왜곡”증선위 최윤범 회장 ‘조치없음’ 결정 강조핵심광물 공급망 강화·제련소 고도화 투자 지속"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261121-7",
-        "rank": 9,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "고려아연, MBK·영풍 ‘사적 유용’ 의혹 반박…“투자 구조 무시한 주장”",
-        "titleBadges": [],
-        "source": "헤럴드경제",
-        "sourceBadge": "헤",
-        "sourceIconUrl": "https://static.heraldcorp.com/wbazic/biz/www/image/m_touch_icon180.png",
-        "sourceIconStyle": "",
-        "url": "https://biz.heraldcorp.com/article/10944373",
-        "summaryText": "고려아연이 사모펀드 출자금을 둘러싼 MBK파트너스·영풍의 사적 유용 의혹을 정면으로 반박하며 개별 거래의 조건과 투자 주체를 구분하지 않고 최윤범 회장과 연관됐다는",
-        "summaryLines": [
-          "고려아연이 사모펀드 출자금을 둘러싼 MBK파트너스·영풍의 사적 유용 의혹을 정면으로 반박하며 개별 거래의 조건과…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261121-8",
-        "rank": 10,
-        "section": "Market",
-        "subCategory": "Market View",
-        "rawSection": "Market",
-        "title": "\"글로벌 사모대출 옥석 가리는 중…투자기회 여전\"",
-        "titleBadges": [],
-        "source": "매일경제",
-        "sourceBadge": "매",
-        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.mk.co.kr/news/stock/12214847",
-        "summaryText": "덩치 작은 美알짜기업 대출年 9~11% 안정적 수익률",
-        "summaryLines": [
-          "덩치 작은 美알짜기업 대출年 9~11% 안정적 수익률"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261121-9",
-        "rank": 11,
-        "section": "Market",
-        "subCategory": "Market View",
-        "rawSection": "Market",
-        "title": "SK하이닉스, 日 키옥시아 CB 주식 전환…사실상 최대주주 등극",
-        "titleBadges": [],
-        "source": "헤럴드경제",
-        "sourceBadge": "헤",
-        "sourceIconUrl": "https://static.heraldcorp.com/wbazic/biz/www/image/m_touch_icon180.png",
-        "sourceIconStyle": "",
-        "url": "https://biz.heraldcorp.com/article/10944380",
-        "summaryText": "SK하이닉스가 펀드를 통해 보유하던 일본 키옥시아 전환사채(CB)를 주식으로 전환하면서 사실상 최대주주에 올랐다. 베인캐피탈 측 보유 지분까지 사들이면 키옥시아 지분",
-        "summaryLines": [
-          "SK하이닉스가 펀드를 통해 보유하던 일본 키옥시아 전환사채(CB)를 주식으로 전환하면서 사실상 최대주주에 올랐다",
-          "베인캐피탈 측 보유 지분까지 사들이면 키옥시아 지분"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
         "gpNames": [],
         "gpProfileLinks": [],
         "lpNames": [],
