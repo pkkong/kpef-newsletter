@@ -1,5 +1,786 @@
 [
   {
+    "reportDate": "2026-12-23",
+    "visibleDate": "2026.12.23",
+    "basis": "",
+    "articleCount": 23,
+    "articles": [
+      {
+        "id": "clip-20261223-0",
+        "rank": 0,
+        "section": "Deal",
+        "subCategory": "Ownership",
+        "rawSection": "Deal",
+        "title": "ICS·KB인베, PE 밸류업 접목한 '거버넌스 VC' 도입",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더벨",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221122525840109357",
+        "summaryText": "IMM크레딧앤솔루션(이하 ICS)과 KB인베스트먼트가 '거버넌스 VC'를 내걸고 공동 투자에 나선다. 벤처캐피탈(VC)의 성장기업 발굴 역량에 사모투자펀드(PEF) 운용사의 기업가치 제고(밸류업) 방법론을 접목하는 게 골자다.",
+        "summaryLines": [
+          "IMM크레딧앤솔루션(이하 ICS)과 KB인베스트먼트가 '거버넌스 VC'를 내걸고 공동 투자에 나선다",
+          "벤처캐피탈(VC)의 성장기업 발굴 역량에 사모투자펀드(PEF) 운용사의 기업가치 제고(밸류업) 방법론을 접목하는…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "아이엠엠크레딧앤솔루션",
+          "케이비인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "17237",
+            "name": "아이엠엠크레딧앤솔루션",
+            "url": "https://kpef-gp.vercel.app/gp-17237.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-1",
+        "rank": 1,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "적자에도 배당 한도 900억 높인 바디프랜드…사모펀드 엑시트 속도전",
+        "titleBadges": [],
+        "source": "뉴스핌",
+        "sourceBadge": "핌",
+        "sourceIconUrl": "https://img.newspim.com/m/mweb/favicon_144X144V2.png",
+        "sourceIconStyle": "",
+        "url": "https://www.newspim.com/news/view/20261222001037",
+        "summaryText": "[서울=뉴스핌] 이석훈 기자 = 바디프랜드가 실적 부진에도 배당 재원으로 활용할 수 있는 금액을 900억원 늘린 것으로 나타났다. 최대주주 측인 사모펀드(PEF) 운용사 스톤브릿지캐피탈이 투자금 회수(엑시트)를 위해 배당을 확대할 수 있는 기반을 마련한 것으로",
+        "summaryLines": [
+          "바디프랜드가 실적 부진에도 배당 재원으로 활용할 수 있는 금액을 900억원 늘린 것으로 나타났다",
+          "최대주주 측인 사모펀드(PEF) 운용사 스톤브릿지캐피탈이 투자금 회수(엑시트)를 위해 배당을 확대할 수 있는 기반…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "스톤브릿지캐피탈"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "232",
+            "name": "스톤브릿지캐피탈",
+            "url": "https://kpef-gp.vercel.app/gp-232.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-2",
+        "rank": 2,
+        "section": "Deal",
+        "subCategory": "Financing",
+        "rawSection": "Deal",
+        "title": "아이텍, 넥스플렉스 인수 위한 유상증자 ‘난항’... 대출 카드까지 만지작",
+        "titleBadges": [],
+        "source": "조선비즈",
+        "sourceBadge": "조",
+        "sourceIconUrl": "https://biz.chosun.com/pf/resources/icons/favicon_chosun.png?d=446",
+        "sourceIconStyle": "",
+        "url": "https://biz.chosun.com/stock/market_trend/2026/12/23/CMNAQOPO4ZC5XLTQPKCIQQWY4Y",
+        "summaryText": "아이텍, 900억 주주배정 유증... 대출·자기 CB 매각도 추진 납입일이 거래 종결일보다",
+        "summaryLines": [
+          "아이텍, 900억 주주배정 유증",
+          "대출·자기 CB 매각도 추진 납입일이 거래 종결일보다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-3",
+        "rank": 3,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "UCK파트너스, 피부과 필링 '라라필' 인수…쎄라덤 이어 메디컬 뷰티 확장",
+        "titleBadges": [],
+        "source": "한국경제",
+        "sourceBadge": "한경",
+        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
+        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
+        "url": "https://marketinsight.hankyung.com/article/202612213149r",
+        "summaryText": "[단독] UCK파트너스, 피부과 필링 '라라필' 인수…쎄라덤 이어 메디컬 뷰티 확장, 최다은,송은경 기자, 경제",
+        "summaryLines": [
+          "UCK파트너스, 피부과 필링 '라라필' 인수",
+          "쎄라덤 이어 메디컬 뷰티 확장, 최다은,송은경 기자, 경제"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "유씨케이파트너스"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "21453",
+            "name": "유씨케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-21453.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-4",
+        "rank": 4,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "[마켓인]기회 널렸는데 엔저까지...'바이 재팬' 나선 韓 투자자",
+        "titleBadges": [],
+        "source": "이데일리",
+        "sourceBadge": "이데",
+        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01866326645681472",
+        "summaryText": "이 기사는 2026년12월22일 17시06분에 마켓인 프리미엄 콘텐츠로 선공개 되었습니다. 올해 크로스보더 딜(deal)에 주목하는 국내 자본시장 관계자들의 화두는 '바이재팬'으로 압축됐다.",
+        "summaryLines": [
+          "올해 크로스보더 딜(deal)에 주목하는 국내 자본시장 관계자들의 화두는 '바이재팬'으로 압축"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-5",
+        "rank": 5,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "홈플러스 매각 불확실성 여전…한투, 점포 개발 투자 의향 철회",
+        "titleBadges": [],
+        "source": "이투데이",
+        "sourceBadge": "투",
+        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
+        "url": "https://www.etoday.co.kr/news/view/2664014",
+        "summaryText": "3000억원 규모 금융참여의향서 철회▲지난달 27일 서울의 한 홈플러스 매장에 임시휴업 안내문이 게시돼 있다. 신태현 기자 holjjak@홈플러스 인수를",
+        "summaryLines": [
+          "3000억원 규모 금융참여의향서 철회",
+          "신태현 기자 holjjak@홈플러스 인수를"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-6",
+        "rank": 6,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "UCK, ‘라라필’ 에이치투메디 인수…국내 1위 필링 기업 만든다",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20129860",
+        "summaryText": "국내 사모펀드(PEF) 운용사 UCK파트너스가 필링 솔루션 기업 에이치투메디를 인수한다. 메디컬 스킨케어 기업 쎄라덤을 인수한 지 3개월 만이다.",
+        "summaryLines": [
+          "국내 사모펀드(PEF) 운용사 UCK파트너스가 필링 솔루션 기업 에이치투메디를 인수",
+          "메디컬 스킨케어 기업 쎄라덤을 인수한 지 3개월 만이다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "유씨케이파트너스"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "21453",
+            "name": "유씨케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-21453.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-7",
+        "rank": 7,
+        "section": "Deal",
+        "subCategory": "Financing",
+        "rawSection": "Deal",
+        "title": "코미코 1500억원 CB 전량 인수 미코⋯“주가 회복 시 남는 장사”",
+        "titleBadges": [],
+        "source": "이투데이",
+        "sourceBadge": "투",
+        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
+        "url": "https://www.etoday.co.kr/news/view/2664119",
+        "summaryText": "회사 측 “대출 2년ㆍ대주단 오버부킹…0% 조달ㆍ연 5% 남짓 이자 감안해도 유리”유안타증권 “희석보다 생산능력 확대 주목”…목표가 2만3000원 유지▲AI",
+        "summaryLines": [
+          "회사 측 “대출 2년ㆍ대주단 오버부킹",
+          "0% 조달ㆍ연 5% 남짓 이자 감안해도 유리”유안타증권 “희석보다 생산능력 확대 주목",
+          "목표가 2만3000원 유지"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-8",
+        "rank": 8,
+        "section": "LP",
+        "subCategory": "Governance",
+        "rawSection": "LP",
+        "title": "스틱인베스트먼트, 곽동걸 대표파트너·채진호 CIO 선임",
+        "titleBadges": [],
+        "source": "이데일리",
+        "sourceBadge": "이데",
+        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04877366645681144",
+        "summaryText": "국내 대표 사모펀드(PEF) 운용사 스틱인베스트먼트가 2027년 1월 1일자로 경영진 인사를 단행한다고 22일 밝혔다. 검증된 핵심 리더들의 역할과 책임을 확대해 하우스 전반의 투자 경쟁력과 출자자(LP) 네트워크를 강화하는 데 초점을 맞췄다.(사진 좌측부터)곽동걸 C...",
+        "summaryLines": [
+          "국내 대표 사모펀드(PEF) 운용사 스틱인베스트먼트가 2027년 1월 1일자로 경영진 인사를 단행한다고 22일",
+          "검증된 핵심 리더들의 역할과 책임을 확대해 하우스 전반의 투자 경쟁력과 출자자(LP) 네트워크를 강화하는 데 초점…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-9",
+        "rank": 9,
+        "section": "LP",
+        "subCategory": "Governance",
+        "rawSection": "LP",
+        "title": "스틱인베스트먼트, 채진호 CIO 선임…곽동걸 대표파트너 승진",
+        "titleBadges": [],
+        "source": "블로터",
+        "sourceBadge": "블로터",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682136",
+        "summaryText": "사모펀드(PEF) 운용사 스틱인베스트먼트가 경영진 인사를 단행한다. 곽동걸 최고경영자(CEO)가 대표파트너로 승진하고 채진호 PE부문 대표가 최고투자책임자(CIO)를 맡는다.",
+        "summaryLines": [
+          "사모펀드(PEF) 운용사 스틱인베스트먼트가 경영진 인사를 단행",
+          "곽동걸 최고경영자(CEO)가 대표파트너로 승진하고 채진호 PE부문 대표가 최고투자책임자(CIO)를 맡는다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-10",
+        "rank": 10,
+        "section": "LP",
+        "subCategory": "Governance",
+        "rawSection": "LP",
+        "title": "스틱인베 리더십 개편…곽동걸 대표파트너·채진호 CIO 선임 [시그널]",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20129708",
+        "summaryText": "국내 대형 사모펀드(PEF) 운용사 스틱인베스트먼트가 창립 멤버인 곽동걸 최고경영자(CEO)를 대표파트너로 승진시키는 등 리더십을 개편한다. 곽 CEO가 겸하던 최고투자책임자(CIO) 자리는 채진호 PE부문 대표가 맡는다.",
+        "summaryLines": [
+          "국내 대형 사모펀드(PEF) 운용사 스틱인베스트먼트가 창립 멤버인 곽동걸 최고경영자(CEO)를 대표파트너로 승진시…",
+          "곽 CEO가 겸하던 최고투자책임자(CIO) 자리는 채진호 PE부문 대표가 맡는다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-11",
+        "rank": 11,
+        "section": "LP",
+        "subCategory": "Governance",
+        "rawSection": "LP",
+        "title": "스틱인베스트먼트, 곽동걸 대표파트너 승진…CIO에 채진호",
+        "titleBadges": [],
+        "source": "한국경제TV",
+        "sourceBadge": "한",
+        "sourceIconUrl": "https://img.wowtv.co.kr/MobileStyle/images/common/img-header-ci01.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 10px;",
+        "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220131",
+        "summaryText": "사모펀드(PEF) 운용사 스틱인베스트먼트가 곽동걸 최고경영자(CEO)를 대표파트너로 승진시키고 채진호 시니어파트너를 최고투자책임자(CIO)로 선임했다. 성과를 낸 경영진의 역할을 확대하고 차세대 리더에게 권한을 ...",
+        "summaryLines": [
+          "사모펀드(PEF) 운용사 스틱인베스트먼트가 곽동걸 최고경영자(CEO)를 대표파트너로 승진시키고 채진호 시니어파트너…",
+          "성과를 낸 경영진의 역할을 확대하고 차세대 리더에게 권한을"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-12",
+        "rank": 12,
+        "section": "LP",
+        "subCategory": "Governance",
+        "rawSection": "LP",
+        "title": "스틱인베스트먼트, 곽동걸 대표파트너·채진호 CIO 승진",
+        "titleBadges": [],
+        "source": "헤럴드경제",
+        "sourceBadge": "헤",
+        "sourceIconUrl": "https://static.heraldcorp.com/wbazic/biz/www/image/m_touch_icon180.png",
+        "sourceIconStyle": "",
+        "url": "https://biz.heraldcorp.com/article/10977188",
+        "summaryText": "사모펀드(PEF) 운용사 스틱인베스트먼트는 오는 2027년 1월 1일자로 경영진 인사를 단행하고 곽동걸 CEO는 대표파트너로 승진해 파트너 조직 전체를 이끄는 역할로 영역을",
+        "summaryLines": [
+          "사모펀드(PEF) 운용사 스틱인베스트먼트는 오는 2027년 1월 1일자로 경영진 인사를 단행하고 곽동걸 CEO는…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-13",
+        "rank": 13,
+        "section": "LP",
+        "subCategory": "Governance",
+        "rawSection": "LP",
+        "title": "곽동걸 스틱인베 CEO, 대표 파트너 승진…채진호 대표 CIO 임명",
+        "titleBadges": [],
+        "source": "연합인포맥스",
+        "sourceBadge": "인포",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450834",
+        "summaryText": "스틱이벤스트먼트는 곽동걸 CEO가 대표 파트너로 승진했다고 22일 밝혔다.PE부문을 이끌어 온 채진호 대표(시니어 파트너)는 CIO로 임명돼 하우스 전체의 투자를 총괄한다.채진호 신임 CIO가 이끌던 PE부문 대표에는 이혁진 PE부문 파트너가 임명됐다.이경형 그로쓰캐피탈부문 대표는 시니어 파트너로 승진해 부문 대표를 맡는다.곽동걸 CEO 겸 대표파트너는 1999년 스틱인베스트먼트 창업에 참여한 창립 멤버로, CIO와 대표이사를 거치며 회사의 투자 전반을 이끌어 왔다.앞으로는 CEO로서의 경영 총괄에 더해 대표파트너로서 파트너 조직",
+        "summaryLines": [
+          "스틱이벤스트먼트는 곽동걸 CEO가 대표 파트너로 승진했다고 22일",
+          "PE부문을 이끌어 온 채진호 대표(시니어 파트너)는 CIO로 임명돼 하우스 전체의 투자를 총괄",
+          "채진호 신임 CIO가 이끌던 PE부문 대표에는 이혁진 PE부문 파트너가 임명"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-14",
+        "rank": 14,
+        "section": "LP",
+        "subCategory": "Allocation",
+        "rawSection": "LP",
+        "title": "\"부동산은 주식보다 안전할까\"…대체투자의 재발견",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더벨",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612211520239560109464",
+        "summaryText": "민성훈 수원대학교 도시부동산학과 교수가 신간 '대체투자의 모든 것'을 통해 대체자산을 둘러싼 시장의 통념에 의문을 던졌다. 부동산과 주식의 위험도 비교를 비롯해 자산군별 투자 성과를 분석하며 대체투자에 대한 기존 인식을 재조명했다.",
+        "summaryLines": [
+          "민성훈 수원대학교 도시부동산학과 교수가 신간 '대체투자의 모든 것'을 통해 대체자산을 둘러싼 시장의 통념에 의문을…",
+          "부동산과 주식의 위험도 비교를 비롯해 자산군별 투자 성과를 분석하며 대체투자에 대한 기존 인식을 재조명"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-15",
+        "rank": 15,
+        "section": "LP",
+        "subCategory": "Portfolio Review",
+        "rawSection": "LP",
+        "title": "부동산 대출 1000억 넣는 건근공...수익률 눈높이도 높아졌다",
+        "titleBadges": [],
+        "source": "이데일리",
+        "sourceBadge": "이데",
+        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=05195526645681144",
+        "summaryText": "이 기사는 2026년12월22일 16시59분에 마켓인 프리미엄 콘텐츠로 선공개 되었습니다. 건설근로자공제회(이하 건근공)가 국내 부동산 선순위 대출 시장에 1000억원을 투입한다.",
+        "summaryLines": [
+          "건설근로자공제회(이하 건근공)가 국내 부동산 선순위 대출 시장에 1000억원을 투입"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [
+          "건설근로자공제회"
+        ],
+        "lpProfileLinks": [
+          {
+            "code": "cwma",
+            "name": "건설근로자공제회",
+            "url": "https://kpef-lp.vercel.app/institution-cwma.html"
+          }
+        ],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-16",
+        "rank": 16,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "1세대 PEF 스틱, 경영·투자 리더십 강화",
+        "titleBadges": [],
+        "source": "파이낸셜뉴스",
+        "sourceBadge": "파",
+        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
+        "sourceIconStyle": "",
+        "url": "https://www.fnnews.com/news/202612221815297567",
+        "summaryText": "국내 1세대 사모펀드 운용사 스틱인베스트먼트가 경영과 투자 부문의 리더십을 재편한다.1999년 스틱 창업에 참여한 곽 CEO는 경영 총괄에 더해 파트너 조직을 이끌며 투자 확대와 국내외 기관투자자 네트워크 강화를 주도한다.",
+        "summaryLines": [
+          "국내 1세대 사모펀드 운용사 스틱인베스트먼트가 경영과 투자 부문의 리더십을 재편한다.1999년 스틱 창업에 참여한…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-17",
+        "rank": 17,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "2조 GPU 금융에도 끄떡없는 현대차…신평사 시선은 SKT·KT 등 통신사로",
+        "titleBadges": [],
+        "source": "인베스트조선",
+        "sourceBadge": "인베",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/22/2026122280160.html",
+        "summaryText": "2조 GPU 금융에도 끄떡없는 현대차…신평사 시선은 SKT·KT 등 통신사로-인베스트조선",
+        "summaryLines": [
+          "2조 GPU 금융에도 끄떡없는 현대차",
+          "신평사 시선은 SKT·KT 등 통신사로-인베스트조선"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-18",
+        "rank": 18,
+        "section": "GP",
+        "subCategory": "People",
+        "rawSection": "GP",
+        "title": "스틱인베스트먼트 리더십 개편…곽동걸 대표파트너 승진",
+        "titleBadges": [],
+        "source": "한국경제",
+        "sourceBadge": "한경",
+        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
+        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
+        "url": "https://marketinsight.hankyung.com/article/202612225435r",
+        "summaryText": "스틱인베스트먼트 리더십 개편…곽동걸 대표파트너 승진, 이경형 시니어파트너 승진, 채진호 시니어파트너 CIO 선임 PE부문 대표엔 이혁진 파트너...스틱인베 경영진 개편",
+        "summaryLines": [
+          "스틱인베스트먼트 리더십 개편",
+          "곽동걸 대표파트너 승진, 이경형 시니어파트너 승진, 채진호 시니어파트너 CIO 선임 PE부문 대표엔 이혁진 파트너",
+          "스틱인베 경영진 개편"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-19",
+        "rank": 19,
+        "section": "GP",
+        "subCategory": "Fundraising",
+        "rawSection": "GP",
+        "title": "충남도, 민선 9기 출범 반년 만에 2434억 규모 벤처펀드 조성…공약목표 24.3%",
+        "titleBadges": [],
+        "source": "머니투데이",
+        "sourceBadge": "머",
+        "sourceIconUrl": "https://menu.mt.co.kr/common/favicons/favicon-180.ico",
+        "sourceIconStyle": "",
+        "url": "https://www.mt.co.kr/policy/2026/12/22/2026122210364621830",
+        "summaryText": "충남도가 민선 9기 출범 반년 만에 공약목표의 24.3%인 2434억4000만원 규모의 벤처투자펀드 3개를 조성했다. 여기에 한국모태펀드와 한국산업은행 등 정책자금, 금융기관과 운용사 등의 민간자금이 더해져 출자금의 24배가 넘는 투자 재원이 모인다.",
+        "summaryLines": [
+          "충남도가 민선 9기 출범 반년 만에 공약목표의 24.3%인 2434억4000만원 규모의 벤처투자펀드 3개를 조성",
+          "여기에 한국모태펀드와 한국산업은행 등 정책자금, 금융기관과 운용사 등의 민간자금이 더해져 출자금의 24배가 넘는…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [
+          "한국벤처투자",
+          "한국산업은행"
+        ],
+        "lpProfileLinks": [
+          {
+            "code": "kdb",
+            "name": "한국산업은행",
+            "url": "https://kpef-lp.vercel.app/institution-kdb.html"
+          }
+        ],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-20",
+        "rank": 20,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "‘토종 PEF’ 스틱인베스트, 새해 경영진 개편…차세대 리더 전진 배치",
+        "titleBadges": [],
+        "source": "뉴스톱",
+        "sourceBadge": "톱",
+        "sourceIconUrl": "https://cdn.newstopkorea.com/image/logo/toplogo_20250923031735.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 5px;",
+        "url": "https://www.newstopkorea.com/ko-kr/articles/49881",
+        "summaryText": "‘토종 PEF’ 스틱인베스트, 새해 경영진 개편…차세대 리더 전진 배치 뉴스톱",
+        "summaryLines": [
+          "토종 PEF’ 스틱인베스트, 새해 경영진 개편",
+          "차세대 리더 전진 배치 뉴스톱"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-21",
+        "rank": 21,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "“증거없다” 수사팀 의견에도…이정현, 김병주 기소 지휘",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20129886",
+        "summaryText": "이정현 검찰총장 직무대행(공소청 차장)이 홈플러스 전자단기사채 부정거래 의혹과 관련해 김병주 MBK파트너스 회장에 대한 기소 의견을 존중하라는 이례적인 서면 지휘를 내렸다. 증거 부족을 이유로 불기소 입장을 고수해온 일선 수사팀과 본청 수뇌부 간 갈등이 커질 것으로 전",
+        "summaryLines": [
+          "이정현 검찰총장 직무대행(공소청 차장)이 홈플러스 전자단기사채 부정거래 의혹과 관련해 김병주 MBK파트너스 회장에…",
+          "증거 부족을 이유로 불기소 입장을 고수해온 일선 수사팀과 본청 수뇌부 간 갈등이 커질 것으로 전"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [
+          "엠비케이파트너스"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261223-22",
+        "rank": 22,
+        "section": "Market",
+        "subCategory": "Regulation",
+        "rawSection": "Market",
+        "title": "종투사 내년 모험자본 의무비율 20% 앞두고 '숨통'…금감원, 인정 범위 확대",
+        "titleBadges": [],
+        "source": "블로터",
+        "sourceBadge": "블로터",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682116",
+        "summaryText": "금융감독원이 금융투자업권의 모험자본 공급을 활성화하기 위해 모험자본 인정 범위를 넓히고 스몰캡 리서치에 인센티브를 부여하는 등 관련 규제를 합리적으로 개선한다.금융감독원은 모험자본 의무비율 규제 개선을 골자로 한 '금융투자업규정 시행세칙' 개정을 완료하고 내년 1월1일부터 시행할 예정",
+        "summaryLines": [
+          "금융감독원이 금융투자업권의 모험자본 공급을 활성화하기 위해 모험자본 인정 범위를 넓히고 스몰캡 리서치에 인센티브를…",
+          "금융감독원은 모험자본 의무비율 규제 개선을 골자로 한 '금융투자업규정 시행세칙' 개정을 완료하고 내년 1월1일부터…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 5,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      }
+    ]
+  },
+  {
     "reportDate": "2026-12-22",
     "visibleDate": "2026.12.22",
     "basis": "",
@@ -111,8 +892,16 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -222,8 +1011,16 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -305,8 +1102,16 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -360,8 +1165,16 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
+        "gpNames": [
+          "센트로이드인베스트먼트파트너스"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "1551",
+            "name": "센트로이드인베스트먼트파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-1551.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -393,7 +1206,13 @@
         "lpNames": [
           "경찰공제회"
         ],
-        "lpProfileLinks": [],
+        "lpProfileLinks": [
+          {
+            "code": "pmaa",
+            "name": "경찰공제회",
+            "url": "https://kpef-lp.vercel.app/institution-pmaa.html"
+          }
+        ],
         "peopleCount": 0,
         "searchTerms": [],
         "programLinks": []
@@ -418,12 +1237,26 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [
           "국민연금기금"
         ],
-        "lpProfileLinks": [],
+        "lpProfileLinks": [
+          {
+            "code": "nps",
+            "name": "국민연금기금",
+            "url": "https://kpef-lp.vercel.app/institution-nps.html"
+          }
+        ],
         "peopleCount": 0,
         "searchTerms": [],
         "programLinks": []
@@ -448,8 +1281,16 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
+        "gpNames": [
+          "이앤에프프라이빗에퀴티"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "291",
+            "name": "이앤에프프라이빗에퀴티",
+            "url": "https://kpef-gp.vercel.app/gp-291.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -504,12 +1345,26 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
+        "gpNames": [
+          "스틱인베스트먼트"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "22",
+            "name": "스틱인베스트먼트",
+            "url": "https://kpef-gp.vercel.app/gp-22.html"
+          }
+        ],
         "lpNames": [
           "국민연금기금"
         ],
-        "lpProfileLinks": [],
+        "lpProfileLinks": [
+          {
+            "code": "nps",
+            "name": "국민연금기금",
+            "url": "https://kpef-lp.vercel.app/institution-nps.html"
+          }
+        ],
         "peopleCount": 0,
         "searchTerms": [],
         "programLinks": []
@@ -647,8 +1502,22 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 5,
-        "gpNames": [],
-        "gpProfileLinks": [],
+        "gpNames": [
+          "아이엠엠크레딧앤솔루션",
+          "아이엠엠프라이빗에쿼티"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "17237",
+            "name": "아이엠엠크레딧앤솔루션",
+            "url": "https://kpef-gp.vercel.app/gp-17237.html"
+          },
+          {
+            "id": "9",
+            "name": "아이엠엠프라이빗에쿼티",
+            "url": "https://kpef-gp.vercel.app/gp-9.html"
+          }
+        ],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -794,16 +1663,8 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 2,
-        "gpNames": [
-          "한앤컴퍼니"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "56",
-            "name": "한앤컴퍼니",
-            "url": "https://kpef-gp.vercel.app/gp-56.html"
-          }
-        ],
+        "gpNames": [],
+        "gpProfileLinks": [],
         "lpNames": [],
         "lpProfileLinks": [],
         "peopleCount": 0,
@@ -14997,432 +15858,6 @@
         "gpProfileLinks": [],
         "lpNames": [],
         "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      }
-    ]
-  },
-  {
-    "reportDate": "2026-11-23",
-    "visibleDate": "2026.11.23",
-    "basis": "",
-    "articleCount": 12,
-    "articles": [
-      {
-        "id": "clip-20261123-0",
-        "rank": 0,
-        "section": "AI & PE",
-        "subCategory": "AI 전략·운영",
-        "rawSection": "AI & PE",
-        "title": "[증시 AI충격파]DB증권 \"신용재평가 국면…사이클 훼손보다 차입점검 필요\"",
-        "titleBadges": [],
-        "source": "연합인포맥스",
-        "sourceBadge": "인포",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445924",
-        "summaryText": "미국 증시에서 인공지능(AI) 관련 자산 가격 조정이 이어지고 있다. 이같은 조정으로 AI 투자 사이클 자체가 훼손되거나 금융시장 전반의 신용 위기로 번질 단계는 아니라는 분석이 나왔다.다만 중간선거 이후 시장의 관심이 AI 기업의 이익 전망에서 차입 부담으로 옮겨간 만큼 신용 리스크에 대한 선별적인 점검이 필요하다는 진단이다.박성우 DB증권 연구원은 23일 \"현재는 'AI 신용재평가' 국면으로 리스크 관리가 중요해졌다\"며 이같이 분석했다.박 연구원은 AI 관련 주가가 고점을 찍은 지난 10월 초 이후 위험이 두 단계로 진행됐다고",
-        "summaryLines": [
-          "미국 증시에서 인공지능(AI) 관련 자산 가격 조정이 이어지고 있다",
-          "이같은 조정으로 AI 투자 사이클 자체가 훼손되거나 금융시장 전반의 신용 위기로 번질 단계는 아니라는 분석이 나왔다",
-          "다만 중간선거 이후 시장의 관심이 AI 기업의 이익 전망에서 차입 부담으로 옮겨간 만큼 신용 리스크에 대한 선별적…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 0,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261123-1",
-        "rank": 1,
-        "section": "AI & PE",
-        "subCategory": "AI 리스크·규제",
-        "rawSection": "AI & PE",
-        "title": "MBK, AI·K에스테틱·거버넌스 투자에 초점 [시그널]",
-        "titleBadges": [],
-        "source": "서울경제",
-        "sourceBadge": "서",
-        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
-        "sourceIconStyle": "",
-        "url": "https://www.sedaily.com/article/20117346",
-        "summaryText": "김병주 MBK파트너스 회장이 동북아시아에서의 유망 투자 테마로 인공지능(AI)과 K에스테틱스, 기업 거버넌스, 인구구조 변화를 지목했다. 성장 동력이 다른 만큼 구조 변화에 맞춰 투자 대상을 찾겠다는 방침이다.",
-        "summaryLines": [
-          "김병주 MBK파트너스 회장이 동북아시아에서의 유망 투자 테마로 인공지능(AI)과 K에스테틱스, 기업 거버넌스, 인…",
-          "성장 동력이 다른 만큼 구조 변화에 맞춰 투자 대상을 찾겠다는 방침이다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 0,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261123-2",
-        "rank": 2,
-        "section": "AI & PE",
-        "subCategory": "AI 전략·운영",
-        "rawSection": "AI & PE",
-        "title": "“AI 신용 재평가, 위기 아닌 옥석 가리기”",
-        "titleBadges": [],
-        "source": "이데일리",
-        "sourceBadge": "이데",
-        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02013926645648344",
-        "summaryText": "인공지능(AI) 관련주가 급락했지만 대형 기술기업의 투자 전망은 유지되는 가운데, 신용시장에선 오라클과 코어위브 등 차입 의존도가 높은 기업의 위험이 커지고 있다는 진단이 나왔다. DB증권은 미국 중간선거 이후 시장이 AI 기업의 차입 부담을 더 엄격하게 따지기 시작...",
-        "summaryLines": [
-          "인공지능(AI) 관련주가 급락했지만 대형 기술기업의 투자 전망은 유지되는 가운데, 신용시장에선 오라클과 코어위브…",
-          "DB증권은 미국 중간선거 이후 시장이 AI 기업의 차입 부담을 더 엄격하게 따지기 시작"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 0,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261123-3",
-        "rank": 3,
-        "section": "Deal",
-        "subCategory": "Signing·Closing",
-        "rawSection": "Deal",
-        "title": "IMM 컨소시엄, 현대LNG해운 매각 완료",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한경",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://www.hankyung.com/article/2026112224831",
-        "summaryText": "IMM 컨소시엄, 현대LNG해운 매각 완료, IMM PE·IMM인베, 2014년 HMM 사업부 인수 후 12년 만에 회수 계약 후 2~3개월 걸리던 심사에 1년…산업부 이례적 고강도 검증 국적 선사 지위 유지키로…‘2중 안보심사’ 규제 속 M&A 성사",
-        "summaryLines": [
-          "IMM 컨소시엄, 현대LNG해운 매각 완료, IMM PE·IMM인베, 2014년 HMM 사업부 인수 후 12년 만…",
-          "산업부 이례적 고강도 검증 국적 선사 지위 유지키로",
-          "2중 안보심사’ 규제 속 M&A 성사"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "아이엠엠프라이빗에쿼티",
-          "아이엠엠인베스트먼트"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "9",
-            "name": "아이엠엠프라이빗에쿼티",
-            "url": "https://kpef-gp.vercel.app/gp-9.html"
-          },
-          {
-            "id": "41",
-            "name": "아이엠엠인베스트먼트",
-            "url": "https://kpef-gp.vercel.app/gp-41.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261123-4",
-        "rank": 4,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "NH증권 M&A 주역 재회…헤더슨PE, 바이아웃 본격화",
-        "titleBadges": [],
-        "source": "더벨",
-        "sourceBadge": "더벨",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611190712293900103912",
-        "summaryText": "국내 사모펀드(PEF) 운용사 헤더슨프라이빗에쿼티(이하 헤더슨PE)가 성준 부대표를 영입하고 경영권 투자에 힘을 싣는다. 이재호 대표와 성 부대표는 과거 NH투자증권에서 인수합병(M&A) 업무를 함께한 사이다.",
-        "summaryLines": [
-          "국내 사모펀드(PEF) 운용사 헤더슨프라이빗에쿼티(이하 헤더슨PE)가 성준 부대표를 영입하고 경영권 투자에 힘을…",
-          "이재호 대표와 성 부대표는 과거 NH투자증권에서 인수합병(M&A) 업무를 함께한 사이다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261123-5",
-        "rank": 5,
-        "section": "Deal",
-        "subCategory": "Ownership",
-        "rawSection": "Deal",
-        "title": "영업익 4.5배 키운 IMM…현대LNG해운 '12년 밸류업' 마침표 [fn마켓워치]",
-        "titleBadges": [],
-        "source": "파이낸셜뉴스",
-        "sourceBadge": "파",
-        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
-        "sourceIconStyle": "",
-        "url": "https://www.fnnews.com/news/202611221542112681",
-        "summaryText": "IMM프라이빗에쿼티와 IMM인베스트먼트가 현대LNG해운의 수익성을 대폭 끌어올리며 12년간의 투자를 마무리한다.",
-        "summaryLines": [
-          "IMM프라이빗에쿼티와 IMM인베스트먼트가 현대LNG해운의 수익성을 대폭 끌어올리며 12년간의 투자를 마무리"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "아이엠엠프라이빗에쿼티",
-          "아이엠엠인베스트먼트"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "9",
-            "name": "아이엠엠프라이빗에쿼티",
-            "url": "https://kpef-gp.vercel.app/gp-9.html"
-          },
-          {
-            "id": "41",
-            "name": "아이엠엠인베스트먼트",
-            "url": "https://kpef-gp.vercel.app/gp-41.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261123-6",
-        "rank": 6,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "MBK파트너스, ‘삼성S펜’ 기술 日 와콤 인수 추진",
-        "titleBadges": [],
-        "source": "매일경제",
-        "sourceBadge": "매",
-        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.mk.co.kr/news/stock/12215508",
-        "summaryText": "총 1조1600억원 공개매수 국내 사모투자펀드(PEF) 운용사 MBK 파트너스가 글로벌 펜 태블릿 시장 선도 기업인 일본 와콤 인수를 추진한다. 인수 규모는 우리돈 1조1600억원에 달한다.",
-        "summaryLines": [
-          "총 1조1600억원 공개매수 국내 사모투자펀드(PEF) 운용사 MBK 파트너스가 글로벌 펜 태블릿 시장 선도 기업…",
-          "인수 규모는 우리돈 1조1600억원에 달"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261123-7",
-        "rank": 7,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "MBK, '갤럭시 S펜 기술' 日와콤 1.2조원에 인수 추진…삼성전자도 재출자",
-        "titleBadges": [],
-        "source": "인베스트조선",
-        "sourceBadge": "인베",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.investchosun.com/site/data/html_dir/2026/11/22/2026112280045.html",
-        "summaryText": "MBK, '갤럭시 S펜 기술' 日와콤 1.2조원에 인수 추진…삼성전자도 재출자-인베스트조선",
-        "summaryLines": [
-          "삼성전자도 재출자-인베스트조선"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261123-8",
-        "rank": 8,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "'갤럭시 S펜 기술' 日와콤…MBK, 1.2조에 인수 추진",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한경",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://www.hankyung.com/article/2026112224781",
-        "summaryText": "'갤럭시 S펜 기술' 日와콤…MBK, 1.2조에 인수 추진, 송은경 기자, 경제",
-        "summaryLines": [
-          "'갤럭시 S펜 기술' 日와콤",
-          "MBK, 1.2조에 인수 추진, 송은경 기자, 경제"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261123-9",
-        "rank": 9,
-        "section": "GP",
-        "subCategory": "Fundraising",
-        "rawSection": "GP",
-        "title": "제네시스PE, 8500억 2호 블라인드펀드 결성[시그널]",
-        "titleBadges": [],
-        "source": "서울경제",
-        "sourceBadge": "서",
-        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
-        "sourceIconStyle": "",
-        "url": "https://www.sedaily.com/article/20116956",
-        "summaryText": "국내 사모펀드(PEF) 운용사 제네시스프라이빗에쿼티(PE)가 8500억 원 규모로 2호 블라인드펀드를 결성했다. 당초 목표 대비 2500억 원가량 펀드 규모가 커졌는데 제네시스PE만의 ‘롤업 전략’이 긍정적인 평가를 받은 영향으로 풀이된다.",
-        "summaryLines": [
-          "국내 사모펀드(PEF) 운용사 제네시스프라이빗에쿼티(PE)가 8500억 원 규모로 2호 블라인드펀드를 결성",
-          "당초 목표 대비 2500억 원가량 펀드 규모가 커졌는데 제네시스PE만의 ‘롤업 전략’이 긍정적인 평가를 받은 영향…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "제네시스프라이빗에쿼티"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "20271",
-            "name": "제네시스프라이빗에쿼티",
-            "url": "https://kpef-gp.vercel.app/gp-20271.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261123-10",
-        "rank": 10,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "IMM '장기보유' 에어퍼스트, 국내서 이정표 세우나[PE는 지금]",
-        "titleBadges": [],
-        "source": "아시아경제",
-        "sourceBadge": "아경",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.asiae.co.kr/article/2026112014131808814",
-        "summaryText": "국내 사모펀드(PEF) 운용사 IMM프라이빗에쿼티(PE)가 산업용 가스 업체 에어퍼스트를 장기 보유하기 위한 마지막 관.",
-        "summaryLines": [
-          "국내 사모펀드(PEF) 운용사 IMM프라이빗에쿼티(PE)가 산업용 가스 업체 에어퍼스트를 장기 보유하기 위한 마지…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "아이엠엠프라이빗에쿼티"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "9",
-            "name": "아이엠엠프라이빗에쿼티",
-            "url": "https://kpef-gp.vercel.app/gp-9.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261123-11",
-        "rank": 11,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "'주가하락·금리상승' 투자기관들, 헤지펀드 잇단 출자",
-        "titleBadges": [],
-        "source": "이투데이",
-        "sourceBadge": "투",
-        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
-        "url": "https://www.etoday.co.kr/news/view/2651242",
-        "summaryText": "행정공제회, 국내외 운용사 최대 5곳 선정교직원공제회도 4000억 츨자롱숏·멀티전략 활용 수익원 다변화급락장 대응 경험 검증▲여의도 증권가코스피",
-        "summaryLines": [
-          "국내외 운용사 최대 5곳 선정교직원공제회도 4000억 츨자롱숏·멀티전략 활용 수익원 다변화급락장 대응 경험 검증"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "대한지방행정공제회"
-        ],
-        "lpProfileLinks": [
-          {
-            "code": "poba",
-            "name": "대한지방행정공제회",
-            "url": "https://kpef-lp.vercel.app/institution-poba.html"
-          }
-        ],
         "peopleCount": 0,
         "searchTerms": [],
         "programLinks": []
