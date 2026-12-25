@@ -1,5 +1,532 @@
 [
   {
+    "reportDate": "2026-12-25",
+    "visibleDate": "2026.12.25",
+    "basis": "",
+    "articleCount": 17,
+    "articles": [
+      {
+        "id": "clip-20261225-0",
+        "rank": 0,
+        "section": "AI & PE",
+        "subCategory": "AI 전략·운영",
+        "rawSection": "AI & PE",
+        "title": "SK하이닉스, AI·반도체 기업에 27조 출자…‘제2 키옥시아’ 키운다",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20130920",
+        "summaryText": "SK하이닉스(000660)가 내년 인공지능(AI) 및 반도체 펀드에 100억 달러(약 13조 4000억 원)를 출자한다. 지난 1월 미국 AI 솔루션 기업에 최대 100억 달러를 투입하기로 한 데 이은 것으로 올해 출자를 약정한 금액만 최대 200억 달러(약 26조 8",
+        "summaryLines": [
+          "SK하이닉스(000660)가 내년 인공지능(AI) 및 반도체 펀드에 100억 달러(약 13조 4000억 원)를 출자",
+          "지난 1월 미국 AI 솔루션 기업에 최대 100억 달러를 투입하기로 한 데 이은 것으로 올해 출자를 약정한 금액만…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 0,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-1",
+        "rank": 1,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "[마켓인]회수 집중한 한앤코, 투자 속도낸 IMM…엇갈린 대형 사모펀드 전략",
+        "titleBadges": [],
+        "source": "이데일리",
+        "sourceBadge": "이데",
+        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03296406645681800",
+        "summaryText": "이 기사는 2026년12월24일 08시50분에 마켓인 프리미엄 콘텐츠로 선공개 되었습니다. 대형 사모펀드(PEF) 운용사들은 올해 각기 다른 행보를 보였다.",
+        "summaryLines": [
+          "대형 사모펀드(PEF) 운용사들은 올해 각기 다른 행보를 보였다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "한앤컴퍼니"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "56",
+            "name": "한앤컴퍼니",
+            "url": "https://kpef-gp.vercel.app/gp-56.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-2",
+        "rank": 2,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "[티맵 M&A] 어펄마·이스트브릿지, 5년 만에 엑시트",
+        "titleBadges": [],
+        "source": "블로터",
+        "sourceBadge": "블로터",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682420",
+        "summaryText": "티맵모빌리티 인수합병(M&A)을 둘러싼 쟁점을 짚어봅니다. 사모펀드(PEF) 운용사 어펄마캐피탈과 이스트브릿지파트너스가 티맵모빌리티에 투자한 지 약 5년 만에 엑시트(투자금 회수)에 나선다.",
+        "summaryLines": [
+          "티맵모빌리티 인수합병(M&A)을 둘러싼 쟁점을 짚어봅니다",
+          "사모펀드(PEF) 운용사 어펄마캐피탈과 이스트브릿지파트너스가 티맵모빌리티에 투자한 지 약 5년 만에 엑시트(투자금…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "어펄마캐피탈",
+          "이스트브릿지파트너스"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "7361",
+            "name": "어펄마캐피탈",
+            "url": "https://kpef-gp.vercel.app/gp-7361.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-3",
+        "rank": 3,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "해외서 통한 K뷰티…화장품사·PEF ‘눈독’ [시그널]",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20130829",
+        "summaryText": "기능성 그린뷰티 브랜드 이즈앤트리 예비입찰에 원매자들이 모인 배경에는 K뷰티 기업 투자 열풍이 지목된다. 해외에서 경쟁력을 입증한 유망 브랜드를 사들여 몸집을 키우려는 화장품 기업과 성장성 높은 투자처를 찾는 사모펀드(PEF)의 수요가 끊이지 않고 있다는 진단이다.",
+        "summaryLines": [
+          "기능성 그린뷰티 브랜드 이즈앤트리 예비입찰에 원매자들이 모인 배경에는 K뷰티 기업 투자 열풍이 지목",
+          "해외에서 경쟁력을 입증한 유망 브랜드를 사들여 몸집을 키우려는 화장품 기업과 성장성 높은 투자처를 찾는 사모펀드(…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-4",
+        "rank": 4,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "프랙시스, 4호 투자에 본격 속도…3호는 회수 전략 재정비",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더벨",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221006497000105161",
+        "summaryText": "사모투자펀드(PEF) 운용사 프랙시스캐피탈파트너스(이하 프랙시스)가 올해 4호 블라인드펀드로 양자컴퓨터와 인공지능(AI) 반도체 기업에 1100억원 넘게 투자했다. 4호 펀드의 첫 투자처인 반려동물 장례업체 21그램에는 자금을 더 대 전국에 장례식장 10곳 이상을 확보",
+        "summaryLines": [
+          "사모투자펀드(PEF) 운용사 프랙시스캐피탈파트너스(이하 프랙시스)가 올해 4호 블라인드펀드로 양자컴퓨터와 인공지능…",
+          "4호 펀드의 첫 투자처인 반려동물 장례업체 21그램에는 자금을 더 대 전국에 장례식장 10곳 이상을 확보"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "프랙시스캐피탈파트너스"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "165",
+            "name": "프랙시스캐피탈파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-165.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-5",
+        "rank": 5,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "올영도 노렸던 ‘이즈앤트리’ 매물로 [시그널]",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20130828",
+        "summaryText": "K뷰티 열풍으로 몸값이 올라가는 가운데 스킨케어 브랜드 이즈앤트리가 경영권 매물로 나왔다. 이즈앤트리는 CJ올리브영이 지난해 인수를 추진해 화제가 되기도 했다.",
+        "summaryLines": [
+          "K뷰티 열풍으로 몸값이 올라가는 가운데 스킨케어 브랜드 이즈앤트리가 경영권 매물로 나왔다",
+          "이즈앤트리는 CJ올리브영이 지난해 인수를 추진해 화제가 되기도"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-6",
+        "rank": 6,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "넥스플렉스 인수에 2190억 투입하는 아이텍...자금 조달 어떻게 하나",
+        "titleBadges": [],
+        "source": "파이낸셜뉴스",
+        "sourceBadge": "파",
+        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
+        "sourceIconStyle": "",
+        "url": "https://www.fnnews.com/news/202612241520424823",
+        "summaryText": "코스닥 상장사 아이텍이 첨단 전자소재 기업 넥스플렉스 인수를 위해 자체 보유자금과 외부 차입, 유상증자를 병행한다. 넥스플렉스 인수 거래 종결 예정일은 내년 2월 12일인 반면 유상증자 대금은 이보다",
+        "summaryLines": [
+          "코스닥 상장사 아이텍이 첨단 전자소재 기업 넥스플렉스 인수를 위해 자체 보유자금과 외부 차입, 유상증자를 병행",
+          "넥스플렉스 인수 거래 종결 예정일은 내년 2월 12일인 반면 유상증자 대금은 이보다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-7",
+        "rank": 7,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "티맵, 골드만삭스가 6000억원에 인수…\"고용 승계\"(종합)",
+        "titleBadges": [],
+        "source": "뉴시스",
+        "sourceBadge": "뉴",
+        "sourceIconUrl": "https://img1.newsis.com/n_www/images/ci/2024/logo2024.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 11px;",
+        "url": "https://www.newsis.com/view/NISX20261224_0003923572",
+        "summaryText": "골드만삭스, 티맵모빌리티 경영권 확보 SK스퀘어는 2대 주주로 남아 협력 지속",
+        "summaryLines": [
+          "티맵모빌리티 경영권 확보 SK스퀘어는 2대 주주로 남아 협력 지속"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-8",
+        "rank": 8,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "[딜 인사이드] 넥스플렉스 2190억 베팅…경영권은 제한적 I 아이텍②",
+        "titleBadges": [],
+        "source": "블로터",
+        "sourceBadge": "블로터",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682331",
+        "summaryText": "시스템반도체 테스트 기업 아이텍이 전자소재 기업 넥스플렉스 인수에 자기자본을 웃도는 자금을 투입한다. 사모펀드(PEF)를 통한 간접 인수 방식을 택해 대규모 인수금융을 직접 조달하는 부담을 덜었다.",
+        "summaryLines": [
+          "시스템반도체 테스트 기업 아이텍이 전자소재 기업 넥스플렉스 인수에 자기자본을 웃도는 자금을 투입",
+          "사모펀드(PEF)를 통한 간접 인수 방식을 택해 대규모 인수금융을 직접 조달하는 부담을 덜었다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-9",
+        "rank": 9,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "아이텍, 창사 이래 최대 투자에 900억 증자",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더벨",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612210146517650105769",
+        "summaryText": "아이텍이 창사 이래 최대 규모 투자의 막바지로 향하고 있다. 유상증자 등을 통해 자금을 조달하고 첨단 전자소재 전문기업 넥스플렉스를 인수한다는 계획이다.",
+        "summaryLines": [
+          "아이텍이 창사 이래 최대 규모 투자의 막바지로 향하고 있다",
+          "유상증자 등을 통해 자금을 조달하고 첨단 전자소재 전문기업 넥스플렉스를 인수한다는 계획이다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-10",
+        "rank": 10,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "韓 내비 1위 티맵…6000억에 글로벌 IB 골드만삭스 품으로 [시그널]",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20130871",
+        "summaryText": "글로벌 투자은행(IB) 골드만삭스가 국내 1위 내비게이션 ‘티맵’ 운영사 티맵모빌리티의 경영권을 약 6000억 원에 인수한다. 24일 IB 업계에 따르면 골드만삭스 대체투자 부문인 골드만삭스 얼터너티브는 티맵모빌리티 최대주주인 SK스퀘어와 경영권 인수를 위한 주식매매계",
+        "summaryLines": [
+          "글로벌 투자은행(IB) 골드만삭스가 국내 1위 내비게이션 ‘티맵’ 운영사 티맵모빌리티의 경영권을 약 6000억 원…",
+          "24일 IB 업계에 따르면 골드만삭스 대체투자 부문인 골드만삭스 얼터너티브는 티맵모빌리티 최대주주인 SK스퀘어와…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-11",
+        "rank": 11,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "'1조 몸값' 닥터엘시아, 물적분할 이어 상표권도 한곳에",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더벨",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221716122400109089",
+        "summaryText": "국내 화장품 브랜드 닥터엘시아가 매각에 앞서 사업구조를 재편한 것으로 나타났다. 지난해 화장품 사업을 별도 법인으로 떼어낸 데 이어 올해는 두 법인에 분산돼 있던 해외 상표권까지 신설법인으로 옮겼다.",
+        "summaryLines": [
+          "국내 화장품 브랜드 닥터엘시아가 매각에 앞서 사업구조를 재편한 것으로 나타났다",
+          "지난해 화장품 사업을 별도 법인으로 떼어낸 데 이어 올해는 두 법인에 분산돼 있던 해외 상표권까지 신설법인으로 옮…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-12",
+        "rank": 12,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "창업자가 되사서 키운 고위드…더시드파트너스, 2대 주주로 [fn마켓워치]",
+        "titleBadges": [],
+        "source": "파이낸셜뉴스",
+        "sourceBadge": "파",
+        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
+        "sourceIconStyle": "",
+        "url": "https://www.fnnews.com/news/202612240939282900",
+        "summaryText": "사모펀드 운용사 더시드파트너스가 기업간거래 핀테크 기업 고위드 인수를 위해 결성한 펀드를 해산했다. 쿼터백그룹과 고위드 등 디지털 금융 분야 기업의 경영권을 인수해 성장을 지원하는 투자를 이어왔다.",
+        "summaryLines": [
+          "사모펀드 운용사 더시드파트너스가 기업간거래 핀테크 기업 고위드 인수를 위해 결성한 펀드를 해산",
+          "쿼터백그룹과 고위드 등 디지털 금융 분야 기업의 경영권을 인수해 성장을 지원하는 투자를 이어왔다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "더시드파트너스"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-13",
+        "rank": 13,
+        "section": "LP",
+        "subCategory": "Governance",
+        "rawSection": "LP",
+        "title": "국민연금 가점에 전주 향하는 PEF…'간판 사무소' 우려도",
+        "titleBadges": [],
+        "source": "이투데이",
+        "sourceBadge": "투",
+        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
+        "url": "https://www.etoday.co.kr/news/view/2664907",
+        "summaryText": "H&Q·IMM홀딩스 잇달아 전주사무소 개소중견 PEF도 블라인드펀드 조성 앞두고 검토일부 운용사 상근 인력 없이 사무공간만 확보KIC·공제회 이전에 전주",
+        "summaryLines": [
+          "H&Q·IMM홀딩스 잇달아 전주사무소 개소중견 PEF도 블라인드펀드 조성 앞두고 검토일부 운용사 상근 인력 없이…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [
+          "에이치앤큐코리아파트너스"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [
+          "국민연금기금",
+          "한국투자공사"
+        ],
+        "lpProfileLinks": [
+          {
+            "code": "nps",
+            "name": "국민연금기금",
+            "url": "https://kpef-lp.vercel.app/institution-nps.html"
+          }
+        ],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-14",
+        "rank": 14,
+        "section": "LP",
+        "subCategory": "Governance",
+        "rawSection": "LP",
+        "title": "국민연금, 국내주식 투자 '예외확대' 축소…내년 비중상한 24.8%",
+        "titleBadges": [],
+        "source": "머니투데이",
+        "sourceBadge": "머",
+        "sourceIconUrl": "https://menu.mt.co.kr/common/favicons/favicon-180.ico",
+        "sourceIconStyle": "",
+        "url": "https://www.mt.co.kr/stock/2026/12/24/2026122421204326991",
+        "summaryText": "국민연금이 국내주식에 적용했던 한시적 비중확대 조치를 종료하고 전략적자산배분(SAA) 허용범위를 축소키로 결정했다. SAA 허용범위는 시장 상황에 따라 목표비중을 벗어날 수 있는 상하한을 말한다.",
+        "summaryLines": [
+          "국민연금이 국내주식에 적용했던 한시적 비중확대 조치를 종료하고 전략적자산배분(SAA) 허용범위를 축소키로 결정",
+          "SAA 허용범위는 시장 상황에 따라 목표비중을 벗어날 수 있는 상하한을 말"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [
+          "국민연금기금"
+        ],
+        "lpProfileLinks": [
+          {
+            "code": "nps",
+            "name": "국민연금기금",
+            "url": "https://kpef-lp.vercel.app/institution-nps.html"
+          }
+        ],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-15",
+        "rank": 15,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "'아늑호텔' 키운 TS인베…278억 펀드로 첫 부동산 연계 투자",
+        "titleBadges": [],
+        "source": "머니투데이",
+        "sourceBadge": "머",
+        "sourceIconUrl": "https://menu.mt.co.kr/common/favicons/favicon-180.ico",
+        "sourceIconStyle": "",
+        "url": "https://www.mt.co.kr/future/2026/12/24/2026122409434651173",
+        "summaryText": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다.",
+        "summaryLines": [
+          "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261225-16",
+        "rank": 16,
+        "section": "Market",
+        "subCategory": "Market View",
+        "rawSection": "Market",
+        "title": "[상법 대전환②] 행동하는 주주들…지배권 거래도 흔들다",
+        "titleBadges": [],
+        "source": "연합인포맥스",
+        "sourceBadge": "인포",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451143",
+        "summaryText": "올해 국내 인수·합병(M&A) 시장에서는 대주주와 인수자가 합의한 거래 조건을 일반주주들이 뒤집는 일이 벌어졌다.주주들의 반발로 공개매수 가격이 10% 넘게 오르고 인수 대상이 상장 자회사로까지 확대됐다.최대주주가 받는 지배권 프리미엄을 일반주주도 똑같이 누리는 사례도 등장했다.이사의 충실의무 대상에 주주를 명시한 상법 개정을 전후로 일반주주 권익에 대한 관심이 높아지면서 배당 확대와 자사주 소각에 집중됐던 주주행동주의가 지배권 거래 영역으로까지 확산했다.◇주주 반발에 공개매수 무산…몸값 다시 쓴 가비아24일 금융투자업계에 따르면",
+        "summaryLines": [
+          "올해 국내 인수·합병(M&A) 시장에서는 대주주와 인수자가 합의한 거래 조건을 일반주주들이 뒤집는 일이 벌어졌다",
+          "주주들의 반발로 공개매수 가격이 10% 넘게 오르고 인수 대상이 상장 자회사로까지 확대",
+          "최대주주가 받는 지배권 프리미엄을 일반주주도 똑같이 누리는 사례도 등장"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 5,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      }
+    ]
+  },
+  {
     "reportDate": "2026-12-24",
     "visibleDate": "2026.12.24",
     "basis": "",
@@ -15494,707 +16021,6 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 5,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      }
-    ]
-  },
-  {
-    "reportDate": "2026-11-25",
-    "visibleDate": "2026.11.25",
-    "basis": "",
-    "articleCount": 22,
-    "articles": [
-      {
-        "id": "clip-20261125-0",
-        "rank": 0,
-        "section": "AI & PE",
-        "subCategory": "AI 전략·운영",
-        "rawSection": "AI & PE",
-        "title": "테스투자파트너스, 로브로스 베팅…피지컬AI 보폭 확대",
-        "titleBadges": [],
-        "source": "더벨",
-        "sourceBadge": "더벨",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611230739498040103413",
-        "summaryText": "반도체 장비 제조사 테스의 기업형 벤처캐피탈(CVC)인 테스투자파트너스가 산업용 휴머노이드 로봇 기업 로브로스에 투자한다. 최근 바이오 기업에 이어 피지컬 인공지능(AI) 분야로 투자 영역을 넓히는 모습이다.",
-        "summaryLines": [
-          "반도체 장비 제조사 테스의 기업형 벤처캐피탈(CVC)인 테스투자파트너스가 산업용 휴머노이드 로봇 기업 로브로스에…",
-          "최근 바이오 기업에 이어 피지컬 인공지능(AI) 분야로 투자 영역을 넓히는 모습이다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 0,
-        "gpNames": [
-          "테스투자파트너스"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-1",
-        "rank": 1,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "[마켓인]올해 신규 인수 ‘0건’…바이아웃 명가 한앤코의 변신",
-        "titleBadges": [],
-        "source": "이데일리",
-        "sourceBadge": "이데",
-        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03903206645649000",
-        "summaryText": "이 기사는 2026년11월24일 15시42분에 마켓인 프리미엄 콘텐츠로 선공개 되었습니다. 국내 대표 바이아웃(경영권 인수) 사모펀드(PEF) 운용사인 한앤컴퍼니가 체질 개선에 나섰다.",
-        "summaryLines": [
-          "국내 대표 바이아웃(경영권 인수) 사모펀드(PEF) 운용사인 한앤컴퍼니가 체질 개선에"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "한앤컴퍼니"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "56",
-            "name": "한앤컴퍼니",
-            "url": "https://kpef-gp.vercel.app/gp-56.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-2",
-        "rank": 2,
-        "section": "Deal",
-        "subCategory": "Exit",
-        "rawSection": "Deal",
-        "title": "MBK, '1조+α 몸값' 프리미엄 초콜릿 오키드 매각 추진",
-        "titleBadges": [],
-        "source": "더벨",
-        "sourceBadge": "더벨",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611230057052460108383",
-        "summaryText": "MBK파트너스가 고디바재팬과 벨기에 프리미엄 초콜릿 브랜드 피에르 마르콜리니(Pierre Marcolini)를 보유한 일본 지주회사 오키드(Orchid) 매각을 추진하고 있다. 올해 중순부터 잠재 원매자들에게 투자설명서를 배포하며 매각 작업을 구체화했다.",
-        "summaryLines": [
-          "MBK파트너스가 고디바재팬과 벨기에 프리미엄 초콜릿 브랜드 피에르 마르콜리니(Pierre Marcolini)를 보…",
-          "올해 중순부터 잠재 원매자들에게 투자설명서를 배포하며 매각 작업을 구체화"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-3",
-        "rank": 3,
-        "section": "Market",
-        "subCategory": "Market View",
-        "rawSection": "Market",
-        "title": "다올투자證 경영권 매각설 수면 위로",
-        "titleBadges": [],
-        "source": "파이낸셜뉴스",
-        "sourceBadge": "파",
-        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
-        "sourceIconStyle": "",
-        "url": "https://www.fnnews.com/news/202611242109161913",
-        "summaryText": "중소형 증권사를 둘러싼 인수합병 시장이 다시 달아오르고 있다.KCGI의 한양증권 인수에 이어 Sh수협은행이 상상인증권 인수에 나선 가운데 다올투자증권 경영권 매각 가능성까지 수면으로 떠오르면서다.24일 투자은행 업계에 따르면 다올투자증권 최대주주인 이병철…",
-        "summaryLines": [
-          "중소형 증권사를 둘러싼 인수합병 시장이 다시 달아오르고 있다",
-          "KCGI의 한양증권 인수에 이어 Sh수협은행이 상상인증권 인수에 나선 가운데 다올투자증권 경영권 매각 가능성까지…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
-        "gpNames": [
-          "케이씨지아이"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "수협중앙회"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-4",
-        "rank": 4,
-        "section": "Market",
-        "subCategory": "Market View",
-        "rawSection": "Market",
-        "title": "삼성 금융 네트워크 글로벌 영토 넓힌다…해외 M&A 속도",
-        "titleBadges": [],
-        "source": "서울경제",
-        "sourceBadge": "서",
-        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
-        "sourceIconStyle": "",
-        "url": "https://www.sedaily.com/article/20118374",
-        "summaryText": "삼성생명·삼성화재·삼성증권·삼성자산운용 등 삼성그룹 주요 금융 계열사들이 네트워크를 활용해 미국 등 주요",
-        "summaryLines": [
-          "삼성생명·삼성화재·삼성증권·삼성자산운용 등 삼성그룹 주요 금융 계열사들이 네트워크를 활용해 미국 등 주요"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-5",
-        "rank": 5,
-        "section": "GP",
-        "subCategory": "Track Record",
-        "rawSection": "GP",
-        "title": "미래에셋벤처, 시드부터 프리IPO까지…딥테크 성장 파트너",
-        "titleBadges": [],
-        "source": "더벨",
-        "sourceBadge": "더벨",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611241359264560108412",
-        "summaryText": "올해 펀드레이징과 투자에서 존재감을 키운 미래에셋벤처투자가 스타트업 성장을 이끈 최고의 파트너로 선정됐다. 자금을 보태며 딥테크 기업의 성장 단계마다",
-        "summaryLines": [
-          "올해 펀드레이징과 투자에서 존재감을 키운 미래에셋벤처투자가 스타트업 성장을 이끈 최고의 파트너로 선정",
-          "자금을 보태며 딥테크 기업의 성장 단계마다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "미래에셋벤처투자"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-6",
-        "rank": 6,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "다올證 인수전, DB·유진·LF 참전하나",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한경",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://www.hankyung.com/article/2026112476371",
-        "summaryText": "[단독] 다올證 인수전, DB·유진·LF 참전하나, 이병철 회장, 지분 매각 추진 저축銀·운용사·PE도 함께 품어 증권사 없는 JB금융도 후보 거론",
-        "summaryLines": [
-          "DB·유진·LF 참전하나",
-          "지분 매각 추진 저축銀·운용사·PE도 함께 품어 증권사 없는 JB금융도 후보 거론"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-7",
-        "rank": 7,
-        "section": "Deal",
-        "subCategory": "Exit",
-        "rawSection": "Deal",
-        "title": "어펄마, 세아FSI 매각 종결…세아그룹 투자로 3.8배 회수",
-        "titleBadges": [],
-        "source": "아시아경제",
-        "sourceBadge": "아경",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.asiae.co.kr/article/2026112418022513133",
-        "summaryText": "사모펀드(PEF) 운용사 어펄마캐피탈이 세아FSI 매각을 마무리하며 세아그룹에서 사들인 계열사 패키지 투자에서 원.",
-        "summaryLines": [
-          "사모펀드(PEF) 운용사 어펄마캐피탈이 세아FSI 매각을 마무리하며 세아그룹에서 사들인 계열사 패키지 투자에서 원"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "어펄마캐피탈"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "7361",
-            "name": "어펄마캐피탈",
-            "url": "https://kpef-gp.vercel.app/gp-7361.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-8",
-        "rank": 8,
-        "section": "Market",
-        "subCategory": "Market View",
-        "rawSection": "Market",
-        "title": "[마켓인]\"바이아웃만으론 부족\"…글로벌 PE들 하이브리드 투자 확대",
-        "titleBadges": [],
-        "source": "이데일리",
-        "sourceBadge": "이데",
-        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04280406645649000",
-        "summaryText": "이 기사는 2026년11월24일 17시09분에 마켓인 프리미엄 콘텐츠로 선공개 되었습니다. 글로벌 사모펀드(PEF) 운용사들이 전통적인 바이아웃(buyout·경영권 인수)에서 벗어나 에쿼티와 대출의 특성을 결합한 하이브리드 투자로 영역을 넓히고 있다.",
-        "summaryLines": [
-          "글로벌 사모펀드(PEF) 운용사들이 전통적인 바이아웃(buyout·경영권 인수)에서 벗어나 에쿼티와 대출의 특성을…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-9",
-        "rank": 9,
-        "section": "Market",
-        "subCategory": "Market View",
-        "rawSection": "Market",
-        "title": "“대기업 믿었는데” 자금 회수 막히자 법정 찾는 FI [시그널]",
-        "titleBadges": [],
-        "source": "서울경제",
-        "sourceBadge": "서",
-        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
-        "sourceIconStyle": "",
-        "url": "https://www.sedaily.com/article/20118387",
-        "summaryText": "대기업에 투자했던 재무적투자자(FI)들이 투자금 회수(엑시트)에 난항을 겪으면서 법정 다툼으로 번지고 있다. 발행사의 회생·사업 부진에 중복상장 규제까지 겹치면서 FI 엑시트가 갈수록 요원해지는 상황이어서 업계에서는 유사 갈등이 더 늘어날 것으로 보고 있다.",
-        "summaryLines": [
-          "대기업에 투자했던 재무적투자자(FI)들이 투자금 회수(엑시트)에 난항을 겪으면서 법정 다툼으로 번지고 있다",
-          "발행사의 회생·사업 부진에 중복상장 규제까지 겹치면서 FI 엑시트가 갈수록 요원해지는 상황이어서 업계에서는 유사…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-10",
-        "rank": 10,
-        "section": "Market",
-        "subCategory": "Sector Theme",
-        "rawSection": "Market",
-        "title": "[밸류업 점검] LG화학, 바이오 R&D 2조 투자…다음 과제는 매출",
-        "titleBadges": [],
-        "source": "블로터",
-        "sourceBadge": "블로터",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.bloter.net/news/articleView.html?idxno=679513",
-        "summaryText": "LG화학이 항암 신약에 연구개발(R&D)에 자원을 집중한다. 생명과학 R&D에 2027년까지 2조원을 투입한다는 기존 목표는 현재 집행 속도를 유지하면 달성 가능하다.",
-        "summaryLines": [
-          "LG화학이 항암 신약에 연구개발(R&D)에 자원을 집중",
-          "생명과학 R&D에 2027년까지 2조원을 투입한다는 기존 목표는 현재 집행 속도를 유지하면 달성 가능하다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-11",
-        "rank": 11,
-        "section": "GP",
-        "subCategory": "People",
-        "rawSection": "GP",
-        "title": "'IPO 드림팀' 4인방, 상장 길목마다 밀착 밸류업",
-        "titleBadges": [],
-        "source": "더벨",
-        "sourceBadge": "더벨",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611231024031520107813",
-        "summaryText": "패스웨이그룹의 경쟁력은 사람에서 나온다. 기술 기업이 코스닥에 상장하기까지 거치는 길목을 각기 다른 자리에서 경험한 전문가들이 한 팀을 이루고 있다.",
-        "summaryLines": [
-          "패스웨이그룹의 경쟁력은 사람에서 나온다",
-          "기술 기업이 코스닥에 상장하기까지 거치는 길목을 각기 다른 자리에서 경험한 전문가들이 한 팀을 이루고 있다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-12",
-        "rank": 12,
-        "section": "Market",
-        "subCategory": "Regulation",
-        "rawSection": "Market",
-        "title": "“몸값 높여야 하는데”…투썸, 강매 의혹에 엑시트 암초? [재계톡톡]- 매경ECONOMY",
-        "titleBadges": [],
-        "source": "매일경제",
-        "sourceBadge": "매",
-        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.mk.co.kr/news/business/12214716",
-        "summaryText": "사모펀드의 일반적인 투자 기간을 고려하면 매각을 검토할 만한 시점이다. 최근 투썸 미국 시장 진출도 기업가치를 높이기 위한 행보라는 해석이 나온다.",
-        "summaryLines": [
-          "사모펀드의 일반적인 투자 기간을 고려하면 매각을 검토할 만한 시점이다",
-          "최근 투썸 미국 시장 진출도 기업가치를 높이기 위한 행보라는 해석이 나온다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-13",
-        "rank": 13,
-        "section": "LP",
-        "subCategory": "Governance",
-        "rawSection": "LP",
-        "title": "[벤처캐피탈리스트] 성장금융 황인정, 웨이브벤처스 독립…PE·VC 동시 구축",
-        "titleBadges": [],
-        "source": "딜사이트",
-        "sourceBadge": "딜",
-        "sourceIconUrl": "https://dealsite.co.kr/static/images/favicon.svg",
-        "sourceIconStyle": "",
-        "url": "https://dealsite.co.kr/articles/173366",
-        "summaryText": "황인정 대표가 설립한 웨이브벤처스가 자본금 26억원을 확보하고 PE와 VC를 아우르는 운용 체계를 구축했다. 조영호 전 SBI인베스트먼트 이사를 투자본부장으로 영입하고 정명국 부사장이 바이아웃과 성장 단계 투자를 담당한다.",
-        "summaryLines": [
-          "황인정 대표가 설립한 웨이브벤처스가 자본금 26억원을 확보하고 PE와 VC를 아우르는 운용 체계를 구축",
-          "조영호 전 SBI인베스트먼트 이사를 투자본부장으로 영입하고 정명국 부사장이 바이아웃과 성장 단계 투자를 담당"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "한국성장금융"
-        ],
-        "lpProfileLinks": [
-          {
-            "code": "kgrowth",
-            "name": "한국성장금융",
-            "url": "https://kpef-lp.vercel.app/institution-kgrowth.html"
-          }
-        ],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-14",
-        "rank": 14,
-        "section": "LP",
-        "subCategory": "Allocation",
-        "rawSection": "LP",
-        "title": "현대해상, 대체투자 평가손실 1400억…대응카드는 '대출형 자산'",
-        "titleBadges": [],
-        "source": "블로터",
-        "sourceBadge": "블로터",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.bloter.net/news/articleView.html?idxno=679552",
-        "summaryText": "현대해상이 대체투자 손실과 금리 변동에 따른 투자손익 악화에 대응해 자산운용 전략을 손질한다. 평가손실이 발생한 대체투자는 변동성이 상대적으로 낮은 대출형 자산을 중심으로 운용하고 기업대출과 크레디트채권 등 중위험·중수익 자산 비중을 늘리려는 취지다.",
-        "summaryLines": [
-          "현대해상이 대체투자 손실과 금리 변동에 따른 투자손익 악화에 대응해 자산운용 전략을 손질",
-          "평가손실이 발생한 대체투자는 변동성이 상대적으로 낮은 대출형 자산을 중심으로 운용하고 기업대출과 크레디트채권 등…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-15",
-        "rank": 15,
-        "section": "LP",
-        "subCategory": "Governance",
-        "rawSection": "LP",
-        "title": "KCGI자산운용, 전주사무소 개소…국민연금과 접점 확대",
-        "titleBadges": [],
-        "source": "이투데이",
-        "sourceBadge": "투",
-        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
-        "url": "https://www.etoday.co.kr/news/view/2652088",
-        "summaryText": "KCGI자산운용이 국민연금공단 기금운용본부가 자리한 전주에 사무소를 열고 연기금과의 협력 강화에 나선다.KCGI자산운용은 24일 전북 전주시 덕진구",
-        "summaryLines": [
-          "KCGI자산운용이 국민연금공단 기금운용본부가 자리한 전주에 사무소를 열고 연기금과의 협력 강화에 나선다",
-          "KCGI자산운용은 24일 전북 전주시 덕진구"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금"
-        ],
-        "lpProfileLinks": [
-          {
-            "code": "nps",
-            "name": "국민연금기금",
-            "url": "https://kpef-lp.vercel.app/institution-nps.html"
-          }
-        ],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-16",
-        "rank": 16,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "IMM·글랜우드 이어 VIG도 크레딧 분사…VAC, 별도 GP 등록",
-        "titleBadges": [],
-        "source": "뉴스톱",
-        "sourceBadge": "톱",
-        "sourceIconUrl": "https://cdn.newstopkorea.com/image/logo/toplogo_20250923031735.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 5px;",
-        "url": "https://www.newstopkorea.com/ko-kr/articles/49266",
-        "summaryText": "국내 대형 사모펀드(PEF) 업계에서 크레딧 투자 조직의 독립 행보가 잇따르는 가운데, VIG파트너스도 크레딧 부문인 VIG얼터너티브크레딧(VAC)을 별도 운용사로 분리하는 막바지 작업에 들어갔다.",
-        "summaryLines": [
-          "국내 대형 사모펀드(PEF) 업계에서 크레딧 투자 조직의 독립 행보가 잇따르는 가운데",
-          "VIG파트너스도 크레딧 부문인 VIG얼터너티브크레딧(VAC)을 별도 운용사로 분리하는 막바지 작업에 들어갔다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "글랜우드프라이빗에쿼티",
-          "브이아이지파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "311",
-            "name": "글랜우드프라이빗에쿼티",
-            "url": "https://kpef-gp.vercel.app/gp-311.html"
-          },
-          {
-            "id": "1048",
-            "name": "브이아이지파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-1048.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-17",
-        "rank": 17,
-        "section": "GP",
-        "subCategory": "Fundraising",
-        "rawSection": "GP",
-        "title": "아크 2호 3000억 클로징…그로쓰마켓 강자 해외도 리업",
-        "titleBadges": [],
-        "source": "딜사이트",
-        "sourceBadge": "딜",
-        "sourceIconUrl": "https://dealsite.co.kr/static/images/favicon.svg",
-        "sourceIconStyle": "",
-        "url": "https://dealsite.co.kr/articles/173348",
-        "summaryText": "아크앤파트너스가 2호 블라인드펀드 국내 자금 모집을 3000억원 수준에서 마무리했다. 당초 2000억원 규모였던 펀드 사이즈는 국내 기관들의 출자 성원으로 3000억원으로 증액되었다.",
-        "summaryLines": [
-          "아크앤파트너스가 2호 블라인드펀드 국내 자금 모집을 3000억원 수준에서 마무리",
-          "당초 2000억원 규모였던 펀드 사이즈는 국내 기관들의 출자 성원으로 3000억원으로 증액되었다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "아크앤파트너스"
-        ],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-18",
-        "rank": 18,
-        "section": "GP",
-        "subCategory": "Fundraising",
-        "rawSection": "GP",
-        "title": "IMM, 1천800억 펀드 조성해 산은 투자 딜 합류…삼성증권 PBS 계약",
-        "titleBadges": [],
-        "source": "연합인포맥스",
-        "sourceBadge": "인포",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446186",
-        "summaryText": "IMM크레딧솔루션(IMM ICS)이 1천825억원 규모의 신규 펀드를 설정하며 대규모 투자 집행을 마쳤다.정책자금 출자 사업 탈락이라는 변수를 딛고 독자적인 자금 조달과 투자 강행으로 돌파구를 마련한 행보다.23일 투자은행(IB) 업계에 따르면 IMM크레딧솔루션은 지난 19일 'IMM 그로스솔루션 1호' 펀드의 설정을 완료했다. 펀드 총 설정액은 1천825억원으로 이달 설정된 일반 사모펀드(헤지펀드) 가운데 단일 펀드 기준 최대 규모다.이번 펀드의 신탁계약과 프라임브로커리지서비스(PBS)는 삼성증권이 전담했다.삼성증권은 펀드 자산",
-        "summaryLines": [
-          "IMM크레딧솔루션(IMM ICS)이 1천825억원 규모의 신규 펀드를 설정하며 대규모 투자 집행을 마쳤다",
-          "정책자금 출자 사업 탈락이라는 변수를 딛고 독자적인 자금 조달과 투자 강행으로 돌파구를 마련한 행보다.23일 투자…",
-          "펀드 총 설정액은 1천825억원으로 이달 설정된 일반 사모펀드(헤지펀드) 가운데 단일 펀드 기준 최대 규모다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "한국산업은행"
-        ],
-        "lpProfileLinks": [
-          {
-            "code": "kdb",
-            "name": "한국산업은행",
-            "url": "https://kpef-lp.vercel.app/institution-kdb.html"
-          }
-        ],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-19",
-        "rank": 19,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "영풍·MBK \"﻿최윤범, 1조원대 투자 손실 책임지고 사퇴하라\"",
-        "titleBadges": [],
-        "source": "블로터",
-        "sourceBadge": "블로터",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.bloter.net/news/articleView.html?idxno=679533",
-        "summaryText": "고려아연 최대주주인 영풍과 MBK파트너스가 최윤범 고려아연 회장에게 1조원대 투자 손실과 주주권 침해에 대한 책임을 지고 사퇴하라고 요구했다.영풍·MBK는 24일 입장문을 내고",
-        "summaryLines": [
-          "고려아연 최대주주인 영풍과 MBK파트너스가 최윤범 고려아연 회장에게 1조원대 투자 손실과 주주권 침해에 대한 책임…",
-          "영풍·MBK는 24일 입장문을 내고"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-20",
-        "rank": 20,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "삼부토건, 두번째 회생 종결 신청…'공공공사' 수주 재개 추진",
-        "titleBadges": [],
-        "source": "블로터",
-        "sourceBadge": "블로터",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.bloter.net/news/articleView.html?idxno=679536",
-        "summaryText": "삼부토건이 기업회생을 신청한 지 약 1년9개월 만에 서울회생법원에 회생절차 종결을 신청했다. 채무조정과 유상증자를 통해 완전자본잠식 상태에서 벗어났다.",
-        "summaryLines": [
-          "삼부토건이 기업회생을 신청한 지 약 1년9개월 만에 서울회생법원에 회생절차 종결을 신청",
-          "채무조정과 유상증자를 통해 완전자본잠식 상태에서 벗어났다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261125-21",
-        "rank": 21,
-        "section": "Deal",
-        "subCategory": "Financing",
-        "rawSection": "Deal",
-        "title": "TKL인베스트먼트, 풍원정밀 200억 영구CB 투자 추진",
-        "titleBadges": [],
-        "source": "더벨",
-        "sourceBadge": "더벨",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611201359234720101010",
-        "summaryText": "신생 사모투자펀드(PEF) 운용사 TKL인베스트먼트가 코스닥 상장사 풍원정밀의 영구전환사채(CB) 인수를 추진한다. 유기발광다이오드(OLED) 공정용 파인메탈마스크(FMM)를 개발하는 풍원정밀에 투자하기 위해 펀드 조성에 나섰다.",
-        "summaryLines": [
-          "신생 사모투자펀드(PEF) 운용사 TKL인베스트먼트가 코스닥 상장사 풍원정밀의 영구전환사채(CB) 인수를 추진",
-          "유기발광다이오드(OLED) 공정용 파인메탈마스크(FMM)를 개발하는 풍원정밀에 투자하기 위해 펀드 조성에"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
         "gpNames": [],
         "gpProfileLinks": [],
         "lpNames": [],
