@@ -1,5 +1,377 @@
 [
   {
+    "reportDate": "2026-12-28",
+    "visibleDate": "2026.12.28",
+    "basis": "",
+    "articleCount": 12,
+    "articles": [
+      {
+        "id": "clip-20261228-0",
+        "rank": 0,
+        "section": "AI & PE",
+        "subCategory": "AI 전략·운영",
+        "rawSection": "AI & PE",
+        "title": "AI가 깨운 빅딜…M&A 40% 급증[시그널]",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20131290",
+        "summaryText": "올해 인공지능(AI) 시장을 선점하려는 기업들이 투자에 나선 데 힘입어 국내 인수합병(M&A) 시장이 역대 최대 규모로 불어났다. 글로벌 사모펀드(PEF) 운용사들은 굵직한 조 단위 매물을 잇달아 품으며 MBK파트너스와 한앤컴퍼니 등 국내 PEF의 빈자리를 차지했다.",
+        "summaryLines": [
+          "올해 인공지능(AI) 시장을 선점하려는 기업들이 투자에 나선 데 힘입어 국내 인수합병(M&A) 시장이 역대 최대…",
+          "글로벌 사모펀드(PEF) 운용사들은 굵직한 조 단위 매물을 잇달아 품으며 MBK파트너스와 한앤컴퍼니 등 국내 PE…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 0,
+        "gpNames": [
+          "엠비케이파트너스",
+          "한앤컴퍼니"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          },
+          {
+            "id": "56",
+            "name": "한앤컴퍼니",
+            "url": "https://kpef-gp.vercel.app/gp-56.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261228-1",
+        "rank": 1,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "국내 대형 PEF 회수 주력…외국계는 조단위 경영권 딜 싹쓸이 [시그널]",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20131288",
+        "summaryText": "올해 국내 인수합병(M&A) 시장의 큰 특징은 지난해에 이어 국내 사모펀드(PEF) 운용사의 조 단위 딜이 실종된 점이다. MBK파트너스는 일본 투자를, 한앤컴퍼니는 투자금 회수에 집중한 사이 글로벌 PEF가 주요",
+        "summaryLines": [
+          "올해 국내 인수합병(M&A) 시장의 큰 특징은 지난해에 이어 국내 사모펀드(PEF) 운용사의 조 단위 딜이 실종된…",
+          "MBK파트너스는 일본 투자를, 한앤컴퍼니는 투자금 회수에 집중한 사이 글로벌 PEF가 주요"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "엠비케이파트너스",
+          "한앤컴퍼니"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          },
+          {
+            "id": "56",
+            "name": "한앤컴퍼니",
+            "url": "https://kpef-gp.vercel.app/gp-56.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261228-2",
+        "rank": 2,
+        "section": "Deal",
+        "subCategory": "Auction",
+        "rawSection": "Deal",
+        "title": "차일피일 밀리는 맘스터치 매각…높은 눈높이 맞춰줄 원매자 찾기 '분주'",
+        "titleBadges": [],
+        "source": "인베스트조선",
+        "sourceBadge": "인베",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480136.html",
+        "summaryText": "차일피일 밀리는 맘스터치 매각…높은 눈높이 맞춰줄 원매자 찾기 '분주'-인베스트조선",
+        "summaryLines": [
+          "차일피일 밀리는 맘스터치 매각",
+          "높은 눈높이 맞춰줄 원매자 찾기 '분주'-인베스트조선"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261228-3",
+        "rank": 3,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "전북 가는 KIC, 남산 사옥 인수 가능성 낮아져…8000억대 매각 변수",
+        "titleBadges": [],
+        "source": "이투데이",
+        "sourceBadge": "투",
+        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
+        "url": "https://www.etoday.co.kr/news/view/2665184",
+        "summaryText": "미래에셋운용, 남산스테이트 내년 1월 말 입찰KIC, 지방 이전 발표에 서울 사옥 인수 부담 커져우선매수권 행사 신중…임차 유지 기간도 변수▲한국투자",
+        "summaryLines": [
+          "미래에셋운용, 남산스테이트 내년 1월 말 입찰KIC, 지방 이전 발표에 서울 사옥 인수 부담 커져우선매수권 행사…",
+          "임차 유지 기간도 변수"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [
+          "한국투자공사"
+        ],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261228-4",
+        "rank": 4,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "'농슬라' 대동 M&A에 印 타페·美 PEF 참전",
+        "titleBadges": [],
+        "source": "한국경제",
+        "sourceBadge": "한경",
+        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
+        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
+        "url": "https://www.hankyung.com/article/2026122740981",
+        "summaryText": "'농슬라' 대동 M&A에 印 타페·美 PEF 참전, ARS로 M&A 신속 추진 '세계 3위' 타페 인수 유력 경영권 지분 가치 1500억원 내년 2월 초 최종 인수후보 선정",
+        "summaryLines": [
+          "ARS로 M&A 신속 추진 '세계 3위' 타페 인수 유력 경영권 지분 가치 1500억원 내년 2월 초 최종 인수후…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261228-5",
+        "rank": 5,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "대동 인수전에···인도 타페·美 플래티넘 참여 저울질",
+        "titleBadges": [],
+        "source": "매일경제",
+        "sourceBadge": "매",
+        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.mk.co.kr/news/business/12243787",
+        "summaryText": "타페, 대동과 기술협약 이력 플래티넘, 농기계 포트폴리오 확장",
+        "summaryLines": [
+          "대동과 기술협약 이력 플래티넘",
+          "농기계 포트폴리오 확장"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261228-6",
+        "rank": 6,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "[2026 재계결산②] SK, 하이닉스 초호황·에너지 계열사는 재편",
+        "titleBadges": [],
+        "source": "연합인포맥스",
+        "sourceBadge": "인포",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451397",
+        "summaryText": "2026년 SK그룹을 관통한 핵심 키워드는 반도체 호황과 에너지 사업의 재편이었다.고대역폭 메모리(HBM) 시장 점유율 1위를 지킨 SK하이닉스[000660]는 인공지능(AI) 메모리 반도체의 폭발적인 수요에 기반해 매 분기 최대 실적을 경신했다.그룹 차원에서는 SK실트론과 SK시그넷의 매각, SK이노베이션[096770]과 SK아이이테크놀로지(SKIET)의 합병, SK인천석유화학 지분 매각 등 에너지 분야 재편이 잇따랐다.◇ SK하이닉스, 분기 매출 100조원 돌파, 영업이익률 80% 신기원SK하이닉스는 지난 3분기 연결 기준 매",
+        "summaryLines": [
+          "2026년 SK그룹을 관통한 핵심 키워드는 반도체 호황과 에너지 사업의 재편이었다",
+          "고대역폭 메모리(HBM) 시장 점유율 1위를 지킨 SK하이닉스[000660]는 인공지능(AI) 메모리 반도체의 폭…",
+          "그룹 차원에서는 SK실트론과 SK시그넷의 매각, SK이노베이션[096770]과 SK아이이테크놀로지(SKIET)의…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261228-7",
+        "rank": 7,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "“후계자 없는 中企 늘어…승계형 M&A로 새 성장 모색”",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20131342",
+        "summaryText": "은퇴를 앞둔 창업주들이 자녀에게 경영권을 물려주는 대신 인수합병(M&A)을 통해 기업승계를 추진하는 사례가 늘어나고 있다. 후계자 부재와 높은 상속세 부담, 경영환경 악화 등이 복합적으로 작용한 결과다.",
+        "summaryLines": [
+          "은퇴를 앞둔 창업주들이 자녀에게 경영권을 물려주는 대신 인수합병(M&A)을 통해 기업승계를 추진하는 사례가 늘어나…",
+          "후계자 부재와 높은 상속세 부담, 경영환경 악화 등이 복합적으로 작용한 결과다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261228-8",
+        "rank": 8,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "미중 갈등에 日로 몰리는 투자금",
+        "titleBadges": [],
+        "source": "매일경제",
+        "sourceBadge": "매",
+        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.mk.co.kr/news/world/12243722",
+        "summaryText": "日기업 인수·출자 8년來 최대中은 자국 기업 해외 진출 지원",
+        "summaryLines": [
+          "日기업 인수·출자 8년來 최대中은 자국 기업 해외 진출 지원"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261228-9",
+        "rank": 9,
+        "section": "Deal",
+        "subCategory": "Ownership",
+        "rawSection": "Deal",
+        "title": "[2027 신년기획] 日, 밸류업 모범국가로 꼽히지만 현지에선 \"야구로 치면 아직 5회\"",
+        "titleBadges": [],
+        "source": "매일경제",
+        "sourceBadge": "매",
+        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.mk.co.kr/news/stock/12243689",
+        "summaryText": "현지 증시 전문가 진단은여전히 예금 선호하는 日가계투자 자산 비중 29%에 그쳐설비 투자 보수적인 日기업들자기자본이익률 미국의 절반",
+        "summaryLines": [
+          "현지 증시 전문가 진단은여전히 예금 선호하는 日가계투자 자산 비중 29%에 그쳐설비 투자 보수적인 日기업들자기자본…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261228-10",
+        "rank": 10,
+        "section": "LP",
+        "subCategory": "Allocation",
+        "rawSection": "LP",
+        "title": "‘2600조 운용’ 日연기금 이사장…“시장 영향주는 리밸런싱 경계”",
+        "titleBadges": [],
+        "source": "매일경제",
+        "sourceBadge": "매",
+        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.mk.co.kr/news/society/12243520",
+        "summaryText": "가즈토 GPIF이사장 인터뷰 日투자비중 50% 자국편향 지적에 “시총고려한 설계…금융충격 쿠션 과도한 수익보다",
+        "summaryLines": [
+          "가즈토 GPIF이사장 인터뷰 日투자비중 50% 자국편향 지적에 “시총고려한 설계",
+          "금융충격 쿠션 과도한 수익보다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261228-11",
+        "rank": 11,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "AI·반도체에 로봇·헬스케어·보안까지…2027년 이끌 테마는",
+        "titleBadges": [],
+        "source": "인베스트조선",
+        "sourceBadge": "인베",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480132.html",
+        "summaryText": "AI·반도체에 로봇·헬스케어·보안까지…2027년 이끌 테마는-인베스트조선",
+        "summaryLines": [
+          "AI·반도체에 로봇·헬스케어·보안까지",
+          "2027년 이끌 테마는-인베스트조선"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      }
+    ]
+  },
+  {
     "reportDate": "2026-12-27",
     "visibleDate": "2026.12.27",
     "basis": "",
@@ -14149,662 +14521,6 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      }
-    ]
-  },
-  {
-    "reportDate": "2026-11-28",
-    "visibleDate": "2026.11.28",
-    "basis": "",
-    "articleCount": 20,
-    "articles": [
-      {
-        "id": "clip-20261128-0",
-        "rank": 0,
-        "section": "AI & PE",
-        "subCategory": "AI 전략·운영",
-        "rawSection": "AI & PE",
-        "title": "中 AI 연산력 45% 증발…딥시크 “美와 3~6개월이던 격차 9개월로”",
-        "titleBadges": [],
-        "source": "서울경제",
-        "sourceBadge": "서",
-        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
-        "sourceIconStyle": "",
-        "url": "https://www.sedaily.com/article/20120006",
-        "summaryText": "미국을 턱밑까지 추격하던 중국 인공지능(AI) 기업들의 신규 모델 출시가 줄줄이 연기되고 있다. 미국 정부가 제3국을 통한 첨단 반도체 접근을 차단한 가운데 미국 AI 기업들도 ‘증류’ 단속 수위를 높이면서다.",
-        "summaryLines": [
-          "미국을 턱밑까지 추격하던 중국 인공지능(AI) 기업들의 신규 모델 출시가 줄줄이 연기되고 있다",
-          "미국 정부가 제3국을 통한 첨단 반도체 접근을 차단한 가운데 미국 AI 기업들도 ‘증류’ 단속 수위를 높이면서다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 0,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-1",
-        "rank": 1,
-        "section": "AI & PE",
-        "subCategory": "AI 전략·운영",
-        "rawSection": "AI & PE",
-        "title": "[미국 특징주] BOE \"AI 빅테크 4조달러 규모 금융시스템 리스크\"",
-        "titleBadges": [],
-        "source": "뉴스핌",
-        "sourceBadge": "핌",
-        "sourceIconUrl": "https://img.newspim.com/m/mweb/favicon_144X144V2.png",
-        "sourceIconStyle": "",
-        "url": "https://www.newspim.com/news/view/20261127000922",
-        "summaryText": "[서울=뉴스핌] 황숙혜 기자 = 4조달러에 달하는 하이퍼스케일러 부채 및 약정이 금융시스템에 커다란 위협 요인이라고 영국 중앙은행인 영란은행(BOE)이 경고했다.인공지능(AI) 분야로 흘러드는 자본 규모가 금융시장 위험을 키우는 한편, AI와 양자컴퓨팅이 사이버 공격을",
-        "summaryLines": [
-          "4조달러에 달하는 하이퍼스케일러 부채 및 약정이 금융시스템에 커다란 위협 요인이라고 영국 중앙은행인 영란은행(BO…",
-          "인공지능(AI) 분야로 흘러드는 자본 규모가 금융시장 위험을 키우는 한편, AI와 양자컴퓨팅이 사이버 공격을"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 0,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-2",
-        "rank": 2,
-        "section": "국민성장펀드",
-        "subCategory": "정책펀드",
-        "rawSection": "국민성장펀드",
-        "title": "스틱인베, 국민성장펀드 업고 1兆 블라인드펀드 결성",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한경",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://marketinsight.hankyung.com/article/202611275150r",
-        "summaryText": "스틱인베, 국민성장펀드 업고 1兆 블라인드펀드 결성, 최소 목표액 2배로 펀드 결성",
-        "summaryLines": [
-          "최소 목표액 2배로 펀드 결성"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 1,
-        "gpNames": [
-          "스틱인베스트먼트"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "22",
-            "name": "스틱인베스트먼트",
-            "url": "https://kpef-gp.vercel.app/gp-22.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-3",
-        "rank": 3,
-        "section": "Deal",
-        "subCategory": "Signing·Closing",
-        "rawSection": "Deal",
-        "title": "맥쿼리, K-ODM 베팅…화성·나우코스 3000억 딜 클로징",
-        "titleBadges": [],
-        "source": "블로터",
-        "sourceBadge": "블로터",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.bloter.net/news/articleView.html?idxno=679878",
-        "summaryText": "맥쿼리자산운용 PE본부(맥쿼리PE)가 화장품 제조업자개발생산(ODM) 기업 화성코스메틱과 나우코스 인수를 마무리하며 K-뷰티 제조 밸류체인에 진입한다. 전통 인프라 투자 강자로 꼽혀온 맥쿼리PE가 뷰티 제조업으로 보폭을 넓힌 것을 두고 시장의 이목이 쏠리는 가운데, 맥쿼리PE는 이번",
-        "summaryLines": [
-          "맥쿼리자산운용 PE본부(맥쿼리PE)가 화장품 제조업자개발생산(ODM) 기업 화성코스메틱과 나우코스 인수를 마무리하…",
-          "전통 인프라 투자 강자로 꼽혀온 맥쿼리PE가 뷰티 제조업으로 보폭을 넓힌 것을 두고 시장의 이목이 쏠리는 가운데…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "맥쿼리자산운용"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "9162",
-            "name": "맥쿼리자산운용",
-            "url": "https://kpef-gp.vercel.app/gp-9162.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-4",
-        "rank": 4,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "韓 중징계 위기 MBK…日 6조원대 바이아웃 질주",
-        "titleBadges": [],
-        "source": "딜사이트",
-        "sourceBadge": "딜",
-        "sourceIconUrl": "https://dealsite.co.kr/static/images/favicon.svg",
-        "sourceIconStyle": "",
-        "url": "https://dealsite.co.kr/articles/173139",
-        "summaryText": "MBK파트너스가 올해 일본에서 약 6조원(6617억엔) 규모의 공격적인 인수합병을 추진하고 있다. 와콤을 약 1조1600억원에 인수하는 것을 포함해 5건의 주요",
-        "summaryLines": [
-          "MBK파트너스가 올해 일본에서 약 6조원(6617억엔) 규모의 공격적인 인수합병을 추진하고 있다",
-          "와콤을 약 1조1600억원에 인수하는 것을 포함해 5건의 주요"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-5",
-        "rank": 5,
-        "section": "Deal",
-        "subCategory": "Issue",
-        "rawSection": "Deal",
-        "title": "중복상장 막힌 기업, 투자금 회수 막막한 FI… 카카오·TPG 분쟁 예의주시",
-        "titleBadges": [],
-        "source": "조선비즈",
-        "sourceBadge": "조",
-        "sourceIconUrl": "https://biz.chosun.com/pf/resources/icons/favicon_chosun.png?d=446",
-        "sourceIconStyle": "",
-        "url": "https://biz.chosun.com/stock/market_trend/2026/11/28/MT36BDH3V5FODFOA57DCCE2EMU",
-        "summaryText": "이 기사는 2026년 11월 26일 17시 13분 조선비즈 머니무브(MM) 사이트에 표출됐습니다. 카카오와 글로벌 사모펀드(PEF) 운용사 텍사스퍼시픽그룹(TPG)의 국제중재가 중복상장 문제에 직면한 대기업 계열사와 재무적투자자(FI)들의 관심을 끌고 있다.",
-        "summaryLines": [
-          "카카오와 글로벌 사모펀드(PEF) 운용사 텍사스퍼시픽그룹(TPG)의 국제중재가 중복상장 문제에 직면한 대기업 계열…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-6",
-        "rank": 6,
-        "section": "Deal",
-        "subCategory": "Signing·Closing",
-        "rawSection": "Deal",
-        "title": "맥쿼리, 화성코스메틱·나우코스 인수 완료…K뷰티 ODM 키운다",
-        "titleBadges": [],
-        "source": "이투데이",
-        "sourceBadge": "투",
-        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
-        "url": "https://www.etoday.co.kr/news/view/2653984",
-        "summaryText": "맥쿼리자산운용이 국내 화장품 제조자개발생산(ODM) 기업인 화성코스메틱과 나우코스 인수를 마무리했다. K뷰티의 글로벌 성장세에 발맞춰 색조와 기",
-        "summaryLines": [
-          "맥쿼리자산운용이 국내 화장품 제조자개발생산(ODM) 기업인 화성코스메틱과 나우코스 인수를 마무리",
-          "K뷰티의 글로벌 성장세에 발맞춰 색조와 기"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-7",
-        "rank": 7,
-        "section": "Deal",
-        "subCategory": "Exit",
-        "rawSection": "Deal",
-        "title": "골프존홀딩스·MBK 8년 동행 '마침표' 수순…2684억 엑시트 [fn마켓워치]",
-        "titleBadges": [],
-        "source": "파이낸셜뉴스",
-        "sourceBadge": "파",
-        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
-        "sourceIconStyle": "",
-        "url": "https://www.fnnews.com/news/202611270843584348",
-        "summaryText": "골프존홀딩스와 국내 사모펀드 운용사 MBK파트너스의 8년 동행이 마침표를 찍게 됐다. 골프존홀딩스는 일방적인 매각 추진이라며 법적 대응 가능성까지 내비쳤으나 임대차 계약 등 주요",
-        "summaryLines": [
-          "골프존홀딩스와 국내 사모펀드 운용사 MBK파트너스의 8년 동행이 마침표를 찍게",
-          "골프존홀딩스는 일방적인 매각 추진이라며 법적 대응 가능성까지 내비쳤으나 임대차 계약 등 주요"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-8",
-        "rank": 8,
-        "section": "Deal",
-        "subCategory": "Signing·Closing",
-        "rawSection": "Deal",
-        "title": "맥쿼리, 화성코스메틱·나우코스 인수 완료…“글로벌 ODM 추진”",
-        "titleBadges": [],
-        "source": "서울경제",
-        "sourceBadge": "서",
-        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
-        "sourceIconStyle": "",
-        "url": "https://www.sedaily.com/article/20119901",
-        "summaryText": "글로벌 사모펀드(PEF) 운용사 맥쿼리자산운용은 국내 화장품 제조자개발생산(ODM) 업체인 화성코스메틱과 나우코스의 지분 100% 인수를 완료했다고 27일 밝혔다. 화성코스메틱과 나우코스는 원재료 구매부터 제형 연구개발(R&D), 생산설비 설계, 제조 및 패키징에 이르",
-        "summaryLines": [
-          "글로벌 사모펀드(PEF) 운용사 맥쿼리자산운용은 국내 화장품 제조자개발생산(ODM) 업체인 화성코스메틱과 나우코스…",
-          "화성코스메틱과 나우코스는 원재료 구매부터 제형 연구개발(R&D), 생산설비 설계, 제조 및 패키징에 이르"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "맥쿼리자산운용"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "9162",
-            "name": "맥쿼리자산운용",
-            "url": "https://kpef-gp.vercel.app/gp-9162.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-9",
-        "rank": 9,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "MBK, 넉 달 전부터 삼성과 협의…1조원대 와콤 공개매수 막전막후",
-        "titleBadges": [],
-        "source": "머니투데이",
-        "sourceBadge": "머",
-        "sourceIconUrl": "https://menu.mt.co.kr/common/favicons/favicon-180.ico",
-        "sourceIconStyle": "",
-        "url": "https://www.mt.co.kr/stock/2026/11/27/2026112714130336337",
-        "summaryText": "MBK파트너스 펀드의 일본 와콤 주식 공개매수 계획 발표 넉 달여 전부터 MBK파트너스와 와콤 경영진이 와콤의 주주인 삼성전자와 인수 계획을 협의했던 것으로 27일 확인됐다. 삼성과 와콤이 과거 자본제휴계약에서 합의했던 인수 정보 공유 조항이 발동하면서 삼성전자도 일찌감치 갤럭시 공급망의 일원인 와콤의 주인이 바뀌는 과정을 MBK 측과 협의한 것이다.",
-        "summaryLines": [
-          "MBK파트너스 펀드의 일본 와콤 주식 공개매수 계획 발표 넉 달여 전부터 MBK파트너스와 와콤 경영진이 와콤의 주…",
-          "삼성과 와콤이 과거 자본제휴계약에서 합의했던 인수 정보 공유 조항이 발동하면서 삼성전자도 일찌감치 갤럭시 공급망의…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-10",
-        "rank": 10,
-        "section": "Deal",
-        "subCategory": "Signing·Closing",
-        "rawSection": "Deal",
-        "title": "맥쿼리, 화성코스메틱·나우코스 인수 완료… 어펄마는 투자금 2배 회수",
-        "titleBadges": [],
-        "source": "조선비즈",
-        "sourceBadge": "조",
-        "sourceIconUrl": "https://biz.chosun.com/pf/resources/icons/favicon_chosun.png?d=446",
-        "sourceIconStyle": "",
-        "url": "https://biz.chosun.com/stock/stock_general/2026/11/27/MBLZEFLQENCR3NKPPQLO456P3Y",
-        "summaryText": "글로벌 자산운용사 맥쿼리자산운용이 화장품 제조업체 화성코스메틱과 나우코스 인수를 마무리했다. 지난 9월 주식매매계약(SPA)을 체결한 지 약 두 달 만이다.",
-        "summaryLines": [
-          "글로벌 자산운용사 맥쿼리자산운용이 화장품 제조업체 화성코스메틱과 나우코스 인수를 마무리",
-          "지난 9월 주식매매계약(SPA)을 체결한 지 약 두 달 만이다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "어펄마캐피탈"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "7361",
-            "name": "어펄마캐피탈",
-            "url": "https://kpef-gp.vercel.app/gp-7361.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-11",
-        "rank": 11,
-        "section": "Deal",
-        "subCategory": "Exit",
-        "rawSection": "Deal",
-        "title": "골프존홀딩스, 골프존카운티 매각 동참…'4개 골프장' 임대차 갈등 봉합",
-        "titleBadges": [],
-        "source": "이투데이",
-        "sourceBadge": "투",
-        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
-        "url": "https://www.etoday.co.kr/news/view/2653749",
-        "summaryText": "사모펀드(PEF) 운용사 MBK파트너스와 골프존홀딩스가 골프존카운티 매각을 둘러싼 갈등을 봉합했다. 매각 과정에서 핵심 쟁점으로 떠올랐던 4개 골프",
-        "summaryLines": [
-          "사모펀드(PEF) 운용사 MBK파트너스와 골프존홀딩스가 골프존카운티 매각을 둘러싼 갈등을 봉합",
-          "매각 과정에서 핵심 쟁점으로 떠올랐던 4개 골프"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "엠비케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "2",
-            "name": "엠비케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-2.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-12",
-        "rank": 12,
-        "section": "Deal",
-        "subCategory": "Exit",
-        "rawSection": "Deal",
-        "title": "[Up&Down] KDB생명, 일곱 번째 매각도 불발 자본 확충 부담에 발목",
-        "titleBadges": [],
-        "source": "매일경제",
-        "sourceBadge": "매",
-        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.mk.co.kr/news/business/12220184",
-        "summaryText": "KDB생명의 일곱 번째 매각 시도가 무산됐다. 한국산업은행은 지난 11월 18일 KDB생명 매각 우선협상대상자인 한국투자금융지주와 매매계약 협상을 종료한다고 밝혔다.",
-        "summaryLines": [
-          "KDB생명의 일곱 번째 매각 시도가 무산",
-          "한국산업은행은 지난 11월 18일 KDB생명 매각 우선협상대상자인 한국투자금융지주와 매매계약 협상을 종료한다고"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "한국산업은행"
-        ],
-        "lpProfileLinks": [
-          {
-            "code": "kdb",
-            "name": "한국산업은행",
-            "url": "https://kpef-lp.vercel.app/institution-kdb.html"
-          }
-        ],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-13",
-        "rank": 13,
-        "section": "Deal",
-        "subCategory": "Exit",
-        "rawSection": "Deal",
-        "title": "'1년 만에 목표수익률 달성'…한투밸류 'K-기업가치 포커스' 조기 청산",
-        "titleBadges": [],
-        "source": "연합인포맥스",
-        "sourceBadge": "인포",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4446895",
-        "summaryText": "한국투자밸류자산운용이 지난해 11월 설정한 손익차등형 공모펀드가 목표수익률을 훌쩍 뛰어넘는 성과를 거두며 설정 1년 만에 조기 청산됐다.26일 금융투자업계에 따르면 한국투자밸류자산운용은 지난주 '한국밸류 코리아기업가치포커스 증권투자신탁 1호(사모투자재간접형)'에 편입된 7개 하위 일반사모투자신탁을 일괄 청산하고 상환 절차를 밟았다.청산된 하위 펀드는 ▲K-AI소프트웨어&디바이스 ▲K-모빌리티 ▲K-바이오 ▲K-에너지인프라 ▲K-지배구조 ▲K-지속성장배당 ▲K-컬처트렌드 등 7종이다.해당 상품은 지난해 11월 한국투자증권이 단독 판",
-        "summaryLines": [
-          "한국투자밸류자산운용이 지난해 11월 설정한 손익차등형 공모펀드가 목표수익률을 훌쩍 뛰어넘는 성과를 거두며 설정 1…",
-          "청산된 하위 펀드는",
-          "해당 상품은 지난해 11월 한국투자증권이 단독 판"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-14",
-        "rank": 14,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "[김동선의 뉴한화] 타임월드 못 판 갤러리아…명품관 재건축 '재원 숙제'",
-        "titleBadges": [],
-        "source": "블로터",
-        "sourceBadge": "블로터",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.bloter.net/news/articleView.html?idxno=679879",
-        "summaryText": "한화갤러리아가 대전 타임월드 매각을 접으면서 압구정 명품관 재건축에 쓸 수 있는 자금 조달 선택지가 줄었다. 파이브가이즈 운영사 매각이 1년 가까이 지연되는 사이 서울 부지 매입이 잇따르며 연결 기준 총차입금은 지난해 말의 2.8배로 늘었다.",
-        "summaryLines": [
-          "한화갤러리아가 대전 타임월드 매각을 접으면서 압구정 명품관 재건축에 쓸 수 있는 자금 조달 선택지가 줄었다",
-          "파이브가이즈 운영사 매각이 1년 가까이 지연되는 사이 서울 부지 매입이 잇따르며 연결 기준 총차입금은 지난해 말의…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-15",
-        "rank": 15,
-        "section": "LP",
-        "subCategory": "Governance",
-        "rawSection": "LP",
-        "title": "\"공제회 돈은 나랏돈 아니다\"…지방이전 저지 나선 공제회노조 연합 [fn마켓워치]",
-        "titleBadges": [],
-        "source": "파이낸셜뉴스",
-        "sourceBadge": "파",
-        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
-        "sourceIconStyle": "",
-        "url": "https://www.fnnews.com/news/202611271350498878",
-        "summaryText": "금융기관 지방이전을 둘러싼 논란이 자산운용의 독립성과 경제적 비용 부담 문제로 확산하고 있다. 한편 공제회노동조합협의회는 정부가 회원과 노조의 의견을 외면한 채 지방이전을 추진할 경우 170만 회원과 연계해 투쟁 수위를 높일 방침이다.",
-        "summaryLines": [
-          "금융기관 지방이전을 둘러싼 논란이 자산운용의 독립성과 경제적 비용 부담 문제로 확산하고 있다",
-          "한편 공제회노동조합협의회는 정부가 회원과 노조의 의견을 외면한 채 지방이전을 추진할 경우 170만 회원과 연계해…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-16",
-        "rank": 16,
-        "section": "LP",
-        "subCategory": "Governance",
-        "rawSection": "LP",
-        "title": "“공제회 자산은 회원 돈”… 공제회·KIC 노조 ‘지방이전 저지’ 결의대회",
-        "titleBadges": [],
-        "source": "조선비즈",
-        "sourceBadge": "조",
-        "sourceIconUrl": "https://biz.chosun.com/pf/resources/icons/favicon_chosun.png?d=446",
-        "sourceIconStyle": "",
-        "url": "https://biz.chosun.com/stock/stock_general/2026/11/27/HYZCP5EGMRCHRKS3OFYUGZYQGA",
-        "summaryText": "8개 공제회와 한국투자공사(KIC) 노동조합이 청와대 앞에 모여 지방이전 저지에 나섰다. 정부가 연내 2차 공공기관 지방이전 계획 확정을 앞둔 가운데 수익률 하락과 전문인력 이탈을 앞세워 투쟁 수위를 끌어올렸다.",
-        "summaryLines": [
-          "8개 공제회와 한국투자공사(KIC) 노동조합이 청와대 앞에 모여 지방이전 저지에",
-          "정부가 연내 2차 공공기관 지방이전 계획 확정을 앞둔 가운데 수익률 하락과 전문인력 이탈을 앞세워 투쟁 수위를 끌…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "한국투자공사"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-17",
-        "rank": 17,
-        "section": "LP",
-        "subCategory": "Governance",
-        "rawSection": "LP",
-        "title": "고용보험기금, 미래·NH·KB증권 '3파전'",
-        "titleBadges": [],
-        "source": "더벨",
-        "sourceBadge": "더벨",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611241815328760101626",
-        "summaryText": "KB증권과 NH투자증권이 고용보험기금 외부위탁운용관리(OCIO) 주간운용사 입찰 제안서 준비에 착수했다. 현 주간운용사인 미래에셋증권과 3파전이 예상된다.",
-        "summaryLines": [
-          "KB증권과 NH투자증권이 고용보험기금 외부위탁운용관리(OCIO) 주간운용사 입찰 제안서 준비에 착수",
-          "현 주간운용사인 미래에셋증권과 3파전이 예상"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [
-          "NH투자증권"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "44",
-            "name": "NH투자증권",
-            "url": "https://kpef-gp.vercel.app/gp-44.html"
-          }
-        ],
-        "lpNames": [
-          "고용보험기금"
-        ],
-        "lpProfileLinks": [
-          {
-            "code": "moel_eif",
-            "name": "고용보험기금",
-            "url": "https://kpef-lp.vercel.app/institution-moel_eif.html"
-          }
-        ],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-18",
-        "rank": 18,
-        "section": "GP",
-        "subCategory": "Organization",
-        "rawSection": "GP",
-        "title": "맥쿼리, '색조·스킨케어' 한 지붕에…2500억 매출 플랫폼 확보 [fn마켓워치]",
-        "titleBadges": [],
-        "source": "파이낸셜뉴스",
-        "sourceBadge": "파",
-        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
-        "sourceIconStyle": "",
-        "url": "https://www.fnnews.com/news/202611271417103309",
-        "summaryText": "글로벌 자산운용사 맥쿼리자산운용이 색조화장품과 스킨케어 제조기업을 한 지붕 아래 두고 K뷰티 투자 확대에 나섰다.",
-        "summaryLines": [
-          "글로벌 자산운용사 맥쿼리자산운용이 색조화장품과 스킨케어 제조기업을 한 지붕 아래 두고 K뷰티 투자 확대에"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261128-19",
-        "rank": 19,
-        "section": "Market",
-        "subCategory": "Market View",
-        "rawSection": "Market",
-        "title": "우회로도 베끼기도 막혀…中 연구원 “우린 끝났다”",
-        "titleBadges": [],
-        "source": "서울경제",
-        "sourceBadge": "서",
-        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
-        "sourceIconStyle": "",
-        "url": "https://www.sedaily.com/article/20119994",
-        "summaryText": "미국 정부가 중국 인공지능(AI) 기업의 반도체 우회 접근을 차단하면서 중국 AI 연산능력(컴퓨팅)의 45%가 증발됐다는 분석이 나왔다. 뛰어난 가성비로 미국을 추격하던 중국 AI 산업에 제동이 걸린 것이다.",
-        "summaryLines": [
-          "미국 정부가 중국 인공지능(AI) 기업의 반도체 우회 접근을 차단하면서 중국 AI 연산능력(컴퓨팅)의 45%가 증…",
-          "뛰어난 가성비로 미국을 추격하던 중국 AI 산업에 제동이 걸린 것이다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
         "gpNames": [],
         "gpProfileLinks": [],
         "lpNames": [],
