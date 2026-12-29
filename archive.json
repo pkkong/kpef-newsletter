@@ -1,5 +1,643 @@
 [
   {
+    "reportDate": "2026-12-29",
+    "visibleDate": "2026.12.29",
+    "basis": "",
+    "articleCount": 21,
+    "articles": [
+      {
+        "id": "clip-20261229-0",
+        "rank": 0,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "글로벌 PEF 투자회수 6년 만 바닥…골드만 “불평 말고 팔아라”",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20131844",
+        "summaryText": "지난달 말 데이비드 솔로몬 골드만삭스 최고경영자(CEO)의 뉴욕 소호 펜트하우스에 사모펀드(PE) 운용사 관계자들이 모였다. 이들은 거래 시장 탓에 투자자에게 현금을 돌려줄 수 없다며 서로를 위로했다.",
+        "summaryLines": [
+          "지난달 말 데이비드 솔로몬 골드만삭스 최고경영자(CEO)의 뉴욕 소호 펜트하우스에 사모펀드(PE) 운용사 관계자들…",
+          "이들은 거래 시장 탓에 투자자에게 현금을 돌려줄 수 없다며 서로를 위로"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-1",
+        "rank": 1,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "대주주보다 소액주주에 43% 더…KKR의 日 카레집 인수법, 한국서도 통할까",
+        "titleBadges": [],
+        "source": "인베스트조선",
+        "sourceBadge": "인베",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.investchosun.com/site/data/html_dir/2026/12/28/2026122880163.html",
+        "summaryText": "소액주주에 43% 더…KKR의 日 카레집 인수법, 한국서도 통할까-인베스트조선",
+        "summaryLines": [
+          "소액주주에 43% 더",
+          "KKR의 日 카레집 인수법, 한국서도 통할까-인베스트조선"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-2",
+        "rank": 2,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "좋은 매물과 좋은 딜 사이",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더벨",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221910407120106176",
+        "summaryText": "“좋은 매물과 좋은 딜은 다르다.” 최근 만난 한 사모펀드(PEF) 운용사 대표의 말이다. 아무리 성장성과 수익성을 두루 갖춘 기업이라도 사들이는 가격에 따라 얼마든지 나쁜 투자가 될 수 있다는 얘기다.",
+        "summaryLines": [
+          "좋은 매물과 좋은 딜은 다르다.” 최근 만난 한 사모펀드(PEF) 운용사 대표의 말이다",
+          "아무리 성장성과 수익성을 두루 갖춘 기업이라도 사들이는 가격에 따라 얼마든지 나쁜 투자가 될 수 있다는 얘기다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-3",
+        "rank": 3,
+        "section": "Deal",
+        "subCategory": "Ownership",
+        "rawSection": "Deal",
+        "title": "美 운용사 미리캐피털, 국내 증시 밸류업에 승부수",
+        "titleBadges": [],
+        "source": "매일경제",
+        "sourceBadge": "매",
+        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.mk.co.kr/news/stock/12244393",
+        "summaryText": "스틱지분 27% 보유 최대주주국내상장사 전방위 투자 눈길이달에만 3개社 42억 사들여",
+        "summaryLines": [
+          "스틱지분 27% 보유 최대주주국내상장사 전방위 투자 눈길이달에만 3개社 42억 사들여"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-4",
+        "rank": 4,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "티에스인베, 멀티에셋 투자 본격화…크레딧·부동산 '투트랙’",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더벨",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221648087000108054",
+        "summaryText": "티에스인베스트먼트(TS인베스트먼트)가 내년 멀티에셋 투자 전략을 본격화한다. 기존 인수합병(M&A)과 그로스(Growth) 투자를 이어가는 동시에 대출펀드와 실물자산 연계 사모투자펀드(PEF) 결성을 추진하며 운용 영역을 넓힐 계획이다.",
+        "summaryLines": [
+          "티에스인베스트먼트(TS인베스트먼트)가 내년 멀티에셋 투자 전략을 본격화",
+          "기존 인수합병(M&A)과 그로스(Growth) 투자를 이어가는 동시에 대출펀드와 실물자산 연계 사모투자펀드(PEF…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "티에스인베스트먼트"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-5",
+        "rank": 5,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "법원 출석한 김준식 대동 회장 \"ARS 기간 내 M&A 성사가 목표\"",
+        "titleBadges": [],
+        "source": "머니투데이",
+        "sourceBadge": "머",
+        "sourceIconUrl": "https://menu.mt.co.kr/common/favicons/favicon-180.ico",
+        "sourceIconStyle": "",
+        "url": "https://www.mt.co.kr/living/2026/12/29/2026122816581512482",
+        "summaryText": "'농슬라'(농기계의 테슬라)로 불리던 국내 농기계 1위 기업 대동의 경영진이 법원에 출석해 자율구조조정지원(ARS) 프로그램 적용의 필요성을 강조했다. 대동은 국내외 사모펀드와 농기계 업체 등 잠재적 인수 후보들과 접촉하고 있다.",
+        "summaryLines": [
+          "'농슬라'(농기계의 테슬라)로 불리던 국내 농기계 1위 기업 대동의 경영진이 법원에 출석해 자율구조조정지원(ARS…",
+          "대동은 국내외 사모펀드와 농기계 업체 등 잠재적 인수 후보들과 접촉하고 있다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-6",
+        "rank": 6,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "순손실에도 800억 배당한 쌍용C&E…단기 빚 1.3조 상환 능력은?",
+        "titleBadges": [],
+        "source": "뉴스핌",
+        "sourceBadge": "핌",
+        "sourceIconUrl": "https://img.newspim.com/m/mweb/favicon_144X144V2.png",
+        "sourceIconStyle": "",
+        "url": "https://www.newspim.com/news/view/20261228000845",
+        "summaryText": "[서울=뉴스핌] 이석훈 기자 = 쌍용C&E가 지난해 적자를 기록하고도 올해 대주주인 사모펀드(PEF) 한앤컴퍼니 측에 800억원을 배당했다. 올해 영업활동으로 창출한 현금은 설비투자와 이자 비용을 충당하기에도 부족한 수준이다.1년 안에 갚아야 할 단기",
+        "summaryLines": [
+          "쌍용C&E가 지난해 적자를 기록하고도 올해 대주주인 사모펀드(PEF) 한앤컴퍼니 측에 800억원을 배당",
+          "올해 영업활동으로 창출한 현금은 설비투자와 이자 비용을 충당하기에도 부족한 수준이다.1년 안에 갚아야 할 단기"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "한앤컴퍼니"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "56",
+            "name": "한앤컴퍼니",
+            "url": "https://kpef-gp.vercel.app/gp-56.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-7",
+        "rank": 7,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "전쟁 중에도 韓 찾는 오일머니..내년 투자 결실 기대",
+        "titleBadges": [],
+        "source": "이데일리",
+        "sourceBadge": "이데",
+        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02246806645683440",
+        "summaryText": "이 기사는 2026년12월28일 19시02분에 마켓인 프리미엄 콘텐츠로 선공개 되었습니다. 세계 최대 국부펀드가 즐비한 중동으로 글로벌 투자은행(IB)업계의 시선이 향하고 있습니다.",
+        "summaryLines": [
+          "세계 최대 국부펀드가 즐비한 중동으로 글로벌 투자은행(IB)업계의 시선이 향하고 있습니다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-8",
+        "rank": 8,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "비싸게 팔 날만 기다렸는데…기업 몸값 하락에 큰손들 '비상'",
+        "titleBadges": [],
+        "source": "한국경제",
+        "sourceBadge": "한경",
+        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
+        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
+        "url": "https://www.hankyung.com/article/2026122865611",
+        "summaryText": "비싸게 팔 날만 기다렸는데…기업 몸값 하락에 큰손들 '비상' , \"내년 더 어렵다…PEF, 보유기업 팔아야\" 골드만, 사모펀드에 쓴소리 AI 혁신에 SW기업 몸값 하락 자금 회수 창구인 IPO도 한파 내년 금리 더 올라 차입금 압박 \"눈높이 낮춰 매도가 조정해야\"",
+        "summaryLines": [
+          "비싸게 팔 날만 기다렸는데",
+          "기업 몸값 하락에 큰손들 '비상' , \"내년 더 어렵다",
+          "PEF, 보유기업 팔아야\" 골드만, 사모펀드에 쓴소리 AI 혁신에 SW기업 몸값 하락 자금 회수 창구인 IPO도…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-9",
+        "rank": 9,
+        "section": "LP",
+        "subCategory": "Mandate",
+        "rawSection": "LP",
+        "title": "전문건설공제조합, 롱숏 위탁운용사에 '타임폴리오·인사이트'",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더벨",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612231600027000107320",
+        "summaryText": "전문건설공제조합이 국내주식 절대수익형 위탁운용사로 타임폴리오자산운용과 인사이트자산운용을 선정했다. 순노출도를 낮게 유지해 온 롱숏 펀드만 지원할 수 있도록 한 출자사업에서 두 하우스가 최종 관문을 넘었다.",
+        "summaryLines": [
+          "전문건설공제조합이 국내주식 절대수익형 위탁운용사로 타임폴리오자산운용과 인사이트자산운용을 선정",
+          "순노출도를 낮게 유지해 온 롱숏 펀드만 지원할 수 있도록 한 출자사업에서 두 하우스가 최종 관문을 넘었다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [
+          "타임폴리오자산운용"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [
+          "전문건설공제조합"
+        ],
+        "lpProfileLinks": [
+          {
+            "code": "kfinco",
+            "name": "전문건설공제조합",
+            "url": "https://kpef-lp.vercel.app/institution-kfinco.html"
+          }
+        ],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-10",
+        "rank": 10,
+        "section": "LP",
+        "subCategory": "Governance",
+        "rawSection": "LP",
+        "title": "국민연금, 기금운용본부 임원 인사 단행…전략부문장에 최형돈",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20131727",
+        "summaryText": "국민연금 기금운용본부 전략부문장에 대체투자 전문가인 최형돈 사모·벤처투자실장이 선임됐다. 시장에서는 향후 국민연금 기금의 대체투자 부문이 확대될 것으로 보고 있다.",
+        "summaryLines": [
+          "국민연금 기금운용본부 전략부문장에 대체투자 전문가인 최형돈 사모·벤처투자실장이 선임",
+          "시장에서는 향후 국민연금 기금의 대체투자 부문이 확대될 것으로 보고 있다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [
+          "국민연금기금"
+        ],
+        "lpProfileLinks": [
+          {
+            "code": "nps",
+            "name": "국민연금기금",
+            "url": "https://kpef-lp.vercel.app/institution-nps.html"
+          }
+        ],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-11",
+        "rank": 11,
+        "section": "LP",
+        "subCategory": "Governance",
+        "rawSection": "LP",
+        "title": "국민연금, 이규홍 체제 첫 임원 인사...전략부문장에 최형돈 [fn마켓워치]",
+        "titleBadges": [],
+        "source": "파이낸셜뉴스",
+        "sourceBadge": "파",
+        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
+        "sourceIconStyle": "",
+        "url": "https://www.fnnews.com/news/202612281842300952",
+        "summaryText": "국민연금 기금운용본부가 이규홍 기금운용본부장 체제 첫 임원 인사에서 대체투자 전문가에게 운용전략의 키를 맡겼다.28일 투자은행 업계에 따르면 국민연금 기금운용본부는 내년 1월 1일자부터 최 실장을 전략부문장으로 선임했다.",
+        "summaryLines": [
+          "국민연금 기금운용본부가 이규홍 기금운용본부장 체제 첫 임원 인사에서 대체투자 전문가에게 운용전략의 키를 맡겼다.2…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 3,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [
+          "국민연금기금"
+        ],
+        "lpProfileLinks": [
+          {
+            "code": "nps",
+            "name": "국민연금기금",
+            "url": "https://kpef-lp.vercel.app/institution-nps.html"
+          }
+        ],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-12",
+        "rank": 12,
+        "section": "GP",
+        "subCategory": "People",
+        "rawSection": "GP",
+        "title": "청주시엔 \"불참\", 수원시엔 \"대표사\"…KKR 소각사 이상한 행보",
+        "titleBadges": [],
+        "source": "블로터",
+        "sourceBadge": "블로터",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682236",
+        "summaryText": "글로벌 사모펀드(PEF) 운용사 KKR 계열사인 리뉴에너지충북이 수도권 생활폐기물 처리 입찰에 참여하지 않기로 충북 청주시와 약속하고도 경기 수원시 소각 용역에 응찰했다. 청주시 관계자에 따르면 리뉴에너지충북은 시에",
+        "summaryLines": [
+          "글로벌 사모펀드(PEF) 운용사 KKR 계열사인 리뉴에너지충북이 수도권 생활폐기물 처리 입찰에 참여하지 않기로 충…",
+          "청주시 관계자에 따르면 리뉴에너지충북은 시에"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-13",
+        "rank": 13,
+        "section": "GP",
+        "subCategory": "Fundraising",
+        "rawSection": "GP",
+        "title": "NH벤처투자, 신임 대표에 이수석 NH선물 부사장…펀드 결성 확대 주력",
+        "titleBadges": [],
+        "source": "머니투데이",
+        "sourceBadge": "머",
+        "sourceIconUrl": "https://menu.mt.co.kr/common/favicons/favicon-180.ico",
+        "sourceIconStyle": "",
+        "url": "https://www.mt.co.kr/future/2026/12/28/2026122816101960101",
+        "summaryText": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 ‘데이터랩’에서 볼 수 있습니다.",
+        "summaryLines": [
+          "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 ‘데이터랩’에서 볼 수 있습…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-14",
+        "rank": 14,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "강성부의 실험 '산돌', 이사회 중심 모범기업 육성의 꿈",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더벨",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612220526219620106457",
+        "summaryText": "행동주의 투자자로 이름을 알린 강성부 KCGI 대표에게 산돌은 여느 투자 기업과 다르다. 펀드가 아닌 KCGI 법인 자금으로 지분을 확보한 뒤 직접 이사회 의장을 맡았다.",
+        "summaryLines": [
+          "행동주의 투자자로 이름을 알린 강성부 KCGI 대표에게 산돌은 여느 투자 기업과 다르다",
+          "펀드가 아닌 KCGI 법인 자금으로 지분을 확보한 뒤 직접 이사회 의장을 맡았다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [
+          "케이씨지아이"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-15",
+        "rank": 15,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "신한운용, 산재기금 수주전 참전…삼성 12년 독주에 도전장",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20131799",
+        "summaryText": "신한자산운용이 약 30조 원 규모의 산업재해보상보험및예방기금(산재보험기금) 주간운용사 수주전에 뛰어든다. 국민연금 출신 최고경영자(CEO)인 이석원 대표의 주도아래 공적기금 시장 공략에 속도를 내는 행보다.",
+        "summaryLines": [
+          "신한자산운용이 약 30조 원 규모의 산업재해보상보험및예방기금(산재보험기금) 주간운용사 수주전에 뛰어든다",
+          "국민연금 출신 최고경영자(CEO)인 이석원 대표의 주도아래 공적기금 시장 공략에 속도를 내는 행보다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [
+          "산재보험기금"
+        ],
+        "lpProfileLinks": [
+          {
+            "code": "moel_iaci",
+            "name": "산재보험기금",
+            "url": "https://kpef-lp.vercel.app/institution-moel_iaci.html"
+          }
+        ],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-16",
+        "rank": 16,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "5억서 240억 키운 ‘나눔의 힘’…IMM, 강남드림빌에 성탄 선물",
+        "titleBadges": [],
+        "source": "뉴스톱",
+        "sourceBadge": "톱",
+        "sourceIconUrl": "https://cdn.newstopkorea.com/image/logo/toplogo_20250923031735.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 5px;",
+        "url": "https://www.newstopkorea.com/ko-kr/articles/50015",
+        "summaryText": "5억서 240억 키운 ‘나눔의 힘’…IMM, 강남드림빌에 성탄 선물 뉴스톱",
+        "summaryLines": [
+          "5억서 240억 키운 ‘나눔의 힘",
+          "IMM, 강남드림빌에 성탄 선물 뉴스톱"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-17",
+        "rank": 17,
+        "section": "Market",
+        "subCategory": "Market View",
+        "rawSection": "Market",
+        "title": "씨앤씨인터 주가 급락에 LP들 '한숨' …인수금융 신용보강 우려도",
+        "titleBadges": [],
+        "source": "아시아경제",
+        "sourceBadge": "아경",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.asiae.co.kr/article/2026122817030997081",
+        "summaryText": "색조화장품 ODM(제조자개발생산기업) 씨앤씨인터내셔널의 주가가 내리막길을 걷고 실적도 부진을 면치 못하면서 .",
+        "summaryLines": [
+          "색조화장품 ODM(제조자개발생산기업) 씨앤씨인터내셔널의 주가가 내리막길을 걷고 실적도 부진을 면치 못하면서"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 5,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-18",
+        "rank": 18,
+        "section": "Market",
+        "subCategory": "Market View",
+        "rawSection": "Market",
+        "title": "“코스닥 살리려면…30조 펀드로 기업 키워야”",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20131289",
+        "summaryText": "정부가 코스닥시장 활성화에 나섰지만, 올해 코스닥지수는 마이너스를 벗어나지 못했다. 코스닥 기업의 성장 둔화와 투자 자금유입 축소 등이 복합적으로 작용한 결과로 풀이된다.",
+        "summaryLines": [
+          "정부가 코스닥시장 활성화에 나섰지만, 올해 코스닥지수는 마이너스를 벗어나지 못",
+          "코스닥 기업의 성장 둔화와 투자 자금유입 축소 등이 복합적으로 작용한 결과로"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 5,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-19",
+        "rank": 19,
+        "section": "Market",
+        "subCategory": "Market View",
+        "rawSection": "Market",
+        "title": "이차전지 열풍 올라탔다 발 묶인 투자자들… CB 재발행·풋옵션·고발 ‘각자도생’",
+        "titleBadges": [],
+        "source": "조선비즈",
+        "sourceBadge": "조",
+        "sourceIconUrl": "https://biz.chosun.com/pf/resources/icons/favicon_chosun.png?d=446",
+        "sourceIconStyle": "",
+        "url": "https://biz.chosun.com/stock/2026/12/29/JBRJRRDHHFACPLNKGN3EJCKR5Y",
+        "summaryText": "에코프로비엠 CB 4000억, 새 CB로 재투자 하나기술 4회차 CB 투자자, 풋옵션도 못 써 에너지머티리얼즈 파산 신청에 형사고발까지 “돈 받지 못하는 투자자 더 늘 것” 관측도 이 기사는 2026년 12월 28일 16시 39분 조선비즈 머니무브(MM) 사이트에…",
+        "summaryLines": [
+          "에코프로비엠 CB 4000억, 새 CB로 재투자 하나기술 4회차 CB 투자자",
+          "풋옵션도 못 써 에너지머티리얼즈 파산 신청에 형사고발까지 “돈 받지 못하는 투자자 더 늘 것” 관측도"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 5,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20261229-20",
+        "rank": 20,
+        "section": "Market",
+        "subCategory": "Market View",
+        "rawSection": "Market",
+        "title": "트럼프의 쿠바 공습…산타랠리 급제동 [박신영의 개장전 요것만]",
+        "titleBadges": [],
+        "source": "한국경제",
+        "sourceBadge": "한경",
+        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
+        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
+        "url": "https://www.hankyung.com/article/202612297029i",
+        "summaryText": "트럼프의 쿠바 공습…산타랠리 급제동 [박신영의 개장전 요것만], 박신영 기자, 경제",
+        "summaryLines": [
+          "트럼프의 쿠바 공습",
+          "산타랠리 급제동 [박신영의 개장전 요것만], 박신영 기자, 경제"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 5,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      }
+    ]
+  },
+  {
     "reportDate": "2026-12-28",
     "visibleDate": "2026.12.28",
     "basis": "",
@@ -14422,105 +15060,6 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 5,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      }
-    ]
-  },
-  {
-    "reportDate": "2026-11-29",
-    "visibleDate": "2026.11.29",
-    "basis": "",
-    "articleCount": 3,
-    "articles": [
-      {
-        "id": "clip-20261129-0",
-        "rank": 0,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "김부터 웨딩홀까지 부지런히 담았다…UCK파트너스 투자 영역 다각화 [하우스리뷰]",
-        "titleBadges": [],
-        "source": "헤럴드경제",
-        "sourceBadge": "헤",
-        "sourceIconUrl": "https://static.heraldcorp.com/wbazic/biz/www/image/m_touch_icon180.png",
-        "sourceIconStyle": "",
-        "url": "https://biz.heraldcorp.com/article/10952085",
-        "summaryText": "UCK파트너스가 국내 인수·합병(M&A) 시장이 얼어붙은 상황 속에서도 올 한 해만 4건의 바이아웃 및 지분 투자를 잇달아 매듭지었다.",
-        "summaryLines": [
-          "UCK파트너스가 국내 인수·합병(M&A) 시장이 얼어붙은 상황 속에서도 올 한 해만 4건의 바이아웃 및 지분 투자…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "유씨케이파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "21453",
-            "name": "유씨케이파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-21453.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261129-1",
-        "rank": 1,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "스페이스X 59조원 조달에 KB증권 참여… 4000억원 주선",
-        "titleBadges": [],
-        "source": "조선비즈",
-        "sourceBadge": "조",
-        "sourceIconUrl": "https://biz.chosun.com/pf/resources/icons/favicon_chosun.png?d=446",
-        "sourceIconStyle": "",
-        "url": "https://biz.chosun.com/stock/market_trend/2026/11/29/WBGCLJMOMRF5LM6BWOSSOBJSAY",
-        "summaryText": "글로벌 PEF 아폴로, 아시아 금융기관 참여 요청 KB증권, 연 8% 수익률 선순위 채권 셀다운 이 기사는 2026년 11월 27일 14시 39분 조선비즈 머니무브(MM) 사이트에 표출됐습니다.",
-        "summaryLines": [
-          "글로벌 PEF 아폴로",
-          "아시아 금융기관 참여 요청 KB증권, 연 8% 수익률 선순위 채권 셀다운"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261129-2",
-        "rank": 2,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "[데스크시각] 카카오 이사회의 걱정, 상장 조건으로 바꿔라",
-        "titleBadges": [],
-        "source": "블로터",
-        "sourceBadge": "블로터",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.bloter.net/news/articleView.html?idxno=679703",
-        "summaryText": "카카오 이사회가 자회사 카카오모빌리티의 미국 주식예탁증서(ADR) 상장에 반대한 이유는 네 가지다. 이사회는 회사로 들어오는 돈이 없고 투자 수요가 나뉘어 카카오 가치가 깎인다고 봤다.",
-        "summaryLines": [
-          "카카오 이사회가 자회사 카카오모빌리티의 미국 주식예탁증서(ADR) 상장에 반대한 이유는 네 가지다",
-          "이사회는 회사로 들어오는 돈이 없고 투자 수요가 나뉘어 카카오 가치가 깎인다고 봤다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
         "gpNames": [],
         "gpProfileLinks": [],
         "lpNames": [],
