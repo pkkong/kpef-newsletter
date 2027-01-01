@@ -1,5 +1,374 @@
 [
   {
+    "reportDate": "2027-01-01",
+    "visibleDate": "2027.01.01",
+    "basis": "",
+    "articleCount": 12,
+    "articles": [
+      {
+        "id": "clip-20270101-0",
+        "rank": 0,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "미국 너머 찾는 투자 기회…아시아로 보폭 넓힌다",
+        "titleBadges": [],
+        "source": "이데일리",
+        "sourceBadge": "이데",
+        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01492406648593456",
+        "summaryText": "이 기사는 2026년12월31일 17시34분에 마켓인 프리미엄 콘텐츠로 선공개 되었습니다. 아시아 시장을 바라보는 자본시장의 각도가 달라지고 있다.",
+        "summaryLines": [
+          "아시아 시장을 바라보는 자본시장의 각도가 달라지고 있다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20270101-1",
+        "rank": 1,
+        "section": "Deal",
+        "subCategory": "Signing·Closing",
+        "rawSection": "Deal",
+        "title": "H&Q, 파이브가이즈 딜 클로징…한화갤러리아 협력관계로[fn마켓워치]",
+        "titleBadges": [],
+        "source": "파이낸셜뉴스",
+        "sourceBadge": "파",
+        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
+        "sourceIconStyle": "",
+        "url": "https://www.fnnews.com/news/202612310855298670",
+        "summaryText": "국내 사모펀드 운용사 H&Q에쿼티파트너스가 1년 동안 진행한 파이브가이즈를 인수하는 딜이 오늘 종료된다. 거래가 끝나면 H&Q와 한화갤러리아의 지분율은 각각 91%, 9%가 되고, 에프지코리아는 한화갤러리아의 종속회사에서 빠진다.",
+        "summaryLines": [
+          "국내 사모펀드 운용사 H&Q에쿼티파트너스가 1년 동안 진행한 파이브가이즈를 인수하는 딜이 오늘 종료",
+          "거래가 끝나면 H&Q와 한화갤러리아의 지분율은 각각 91%, 9%가 되고, 에프지코리아는 한화갤러리아의 종속회사에…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "에이치앤큐코리아파트너스"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20270101-2",
+        "rank": 2,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "크레센도, 동아지질 매각 본궤도…노앤파트너스와 '바인딩 MOU'",
+        "titleBadges": [],
+        "source": "한국경제",
+        "sourceBadge": "한경",
+        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
+        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
+        "url": "https://marketinsight.hankyung.com/article/202612313742r",
+        "summaryText": "크레센도, 동아지질 매각 본궤도…노앤파트너스와 '바인딩 MOU', 내년 2월 말까지 배타적 협상 실사 거쳐 최종 매매가 확정",
+        "summaryLines": [
+          "크레센도, 동아지질 매각 본궤도",
+          "노앤파트너스와 '바인딩 MOU', 내년 2월 말까지 배타적 협상 실사 거쳐 최종 매매가 확정"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "크레센도에쿼티파트너스",
+          "노앤파트너스"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "186",
+            "name": "크레센도에쿼티파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-186.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20270101-3",
+        "rank": 3,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "SK네트웍스, 가전 렌털사업도 판다[시그널]",
+        "titleBadges": [],
+        "source": "서울경제",
+        "sourceBadge": "서",
+        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
+        "sourceIconStyle": "",
+        "url": "https://www.sedaily.com/article/20133192",
+        "summaryText": "SK네트웍스가 비핵심 자회사를 정리하는 리밸런싱의 일환으로 가전 렌털 자회사 SK인텔릭스(옛 SK매직) 매각을 추진하고 있다. 전략적투자자(SI)도 인수 가능성을 살펴보는 것으로 파악됐다.",
+        "summaryLines": [
+          "SK네트웍스가 비핵심 자회사를 정리하는 리밸런싱의 일환으로 가전 렌털 자회사 SK인텔릭스(옛 SK매직) 매각을 추…",
+          "전략적투자자(SI)도 인수 가능성을 살펴보는 것으로 파악"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20270101-4",
+        "rank": 4,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "‘회생절차 대동’ 협력사 연쇄도산 위기인데…회장은 보유지분 매각중",
+        "titleBadges": [],
+        "source": "매일경제",
+        "sourceBadge": "매",
+        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.mk.co.kr/news/stock/12246830",
+        "summaryText": "200여곳 납품대금 피해액 1천억 김준식 회장 사재출연 아닌 매각 채권단 “회사 살리려는 의지있나” 워크아웃 아닌 회생 신청도 불만",
+        "summaryLines": [
+          "200여곳 납품대금 피해액 1천억 김준식 회장 사재출연 아닌 매각 채권단 “회사 살리려는 의지있나” 워크아웃 아닌…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20270101-5",
+        "rank": 5,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "하네스 엔지니어링·에버그린 펀드·디지털자산 트레저리 [This Week 경제용어]- 매경ECONOMY",
+        "titleBadges": [],
+        "source": "매일경제",
+        "sourceBadge": "매",
+        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.mk.co.kr/news/business/12247143",
+        "summaryText": "최근 사모대출과 부동산 등 대체 투자 시장에서 활용도가 높아졌다. 투자자는 만기까지 기다리지 않고 정해진 시기에 자금 회수를 신청할 수 있다는 점에서 유연성이 높다.",
+        "summaryLines": [
+          "최근 사모대출과 부동산 등 대체 투자 시장에서 활용도가 높아졌다",
+          "투자자는 만기까지 기다리지 않고 정해진 시기에 자금 회수를 신청할 수 있다는 점에서 유연성이 높다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20270101-6",
+        "rank": 6,
+        "section": "Deal",
+        "subCategory": "Exit",
+        "rawSection": "Deal",
+        "title": "코오롱그룹, 강남 '호텔 카푸치노' 763억에 매각…싱가포르계 자산운용사가 인수",
+        "titleBadges": [],
+        "source": "뉴시스",
+        "sourceBadge": "뉴",
+        "sourceIconUrl": "https://img1.newsis.com/n_www/images/ci/2024/logo2024.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 11px;",
+        "url": "https://www.newsis.com/view/NISX20261231_0003931775",
+        "summaryText": "논현동 토지·건물 처분 이사회 의결 내년 1월 말 매각대금 수령 예정",
+        "summaryLines": [
+          "논현동 토지·건물 처분 이사회 의결 내년 1월 말 매각대금 수령 예정"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20270101-7",
+        "rank": 7,
+        "section": "Deal",
+        "subCategory": "Acquisition",
+        "rawSection": "Deal",
+        "title": "1년 뒤 들어올 돈까지 보인다…큰손들 베팅한 '황금알' 정체",
+        "titleBadges": [],
+        "source": "한국경제",
+        "sourceBadge": "한경",
+        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
+        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
+        "url": "https://www.hankyung.com/article/2026123139811",
+        "summaryText": "1년 뒤 들어올 돈까지 보인다…큰손들 베팅한 '황금알' 정체, 웨딩에 꽂힌 사모펀드 '황금알' 된 예식장 투자 러시 대기업 물러난 웨딩시장 2026년 5800억 베팅 결혼 느는데 예식장 10년새 31%↓ 대형업체 수익 늘자 잇따라 인수 HCEI '스드메 중개 플랫폼' 베팅 짭짤한 이익에 UCK는 재인수도",
+        "summaryLines": [
+          "1년 뒤 들어올 돈까지 보인다",
+          "큰손들 베팅한 '황금알' 정체, 웨딩에 꽂힌 사모펀드 '황금알' 된 예식장 투자 러시 대기업 물러난 웨딩시장 20…"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 2,
+        "gpNames": [
+          "유씨케이파트너스"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "21453",
+            "name": "유씨케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-21453.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20270101-8",
+        "rank": 8,
+        "section": "GP",
+        "subCategory": "Strategy",
+        "rawSection": "GP",
+        "title": "손해 감수한 딜 구조, 14년 만에 아이티엠반도체 2대주주로",
+        "titleBadges": [],
+        "source": "더벨",
+        "sourceBadge": "더벨",
+        "sourceIconUrl": "",
+        "sourceIconStyle": "",
+        "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612280047176260105195",
+        "summaryText": "나이스그룹이 아이티엠반도체 경영권을 14년 만에 에이치프라이빗에쿼티(에이치PE)에 넘겼다. 아이티엠반도체의 상장 유지와 빠른 딜 클로징을 위해 최대주주가 손해를 감수하는 구조를 설계했다는 점에서 눈길을 끈다.",
+        "summaryLines": [
+          "나이스그룹이 아이티엠반도체 경영권을 14년 만에 에이치프라이빗에쿼티(에이치PE)에 넘겼다",
+          "아이티엠반도체의 상장 유지와 빠른 딜 클로징을 위해 최대주주가 손해를 감수하는 구조를 설계했다는 점에서 눈길을 끈다"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 4,
+        "gpNames": [
+          "에이치프라이빗에쿼티"
+        ],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20270101-9",
+        "rank": 9,
+        "section": "Market",
+        "subCategory": "Market View",
+        "rawSection": "Market",
+        "title": "'70조→35조→17조' M&A 22년 최저...내년 반전 카드는[마켓인]",
+        "titleBadges": [],
+        "source": "이데일리",
+        "sourceBadge": "이데",
+        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
+        "sourceIconStyle": "",
+        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03453846645684096",
+        "summaryText": "이 기사는 2026년12월31일 15시09분에 마켓인 프리미엄 콘텐츠로 선공개 되었습니다. 올해 국내 인수합병(M&A) 거래액이 고금리와 규제 부담 속에 17조원에 그치며 22년 만에 최저를 기록했다.",
+        "summaryLines": [
+          "올해 국내 인수합병(M&A) 거래액이 고금리와 규제 부담 속에 17조원에 그치며 22년 만에 최저를 기록"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 5,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20270101-10",
+        "rank": 10,
+        "section": "Market",
+        "subCategory": "Capital Market",
+        "rawSection": "Market",
+        "title": "실손·자동차보험 개편, 카드사 고금리 충격...금융권 덮친 해킹 사태",
+        "titleBadges": [],
+        "source": "조세일보",
+        "sourceBadge": "세",
+        "sourceIconUrl": "https://m.joseilbo.com/images/jose_head_logo.png",
+        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 11px;",
+        "url": "https://www.joseilbo.com/news/htmls/2026/12/20261231582958.html",
+        "summaryText": "2026년 보험·카드업계는 고금리에 따른 수익성 악화와 금융당국의 규제 강화, 시장 재편이라는 복합적인 도전에 직면했다. 보험업계에서는 5세대 실손의료보험 출시",
+        "summaryLines": [
+          "2026년 보험·카드업계는 고금리에 따른 수익성 악화와 금융당국의 규제 강화, 시장 재편이라는 복합적인 도전에 직면",
+          "보험업계에서는 5세대 실손의료보험 출시"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 5,
+        "gpNames": [],
+        "gpProfileLinks": [],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      },
+      {
+        "id": "clip-20270101-11",
+        "rank": 11,
+        "section": "Market",
+        "subCategory": "Market View",
+        "rawSection": "Market",
+        "title": "김병주 회장 빠졌지만…'1.5조 사기 의혹' MBK 임원들 법정 선다",
+        "titleBadges": [],
+        "source": "한국경제",
+        "sourceBadge": "한경",
+        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
+        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
+        "url": "https://www.hankyung.com/article/202612313631g",
+        "summaryText": "김병주 회장 빠졌지만…'1.5조 사기 의혹' MBK 임원들 법정 선다, 김광일 부회장 등 핵심 경영진 5명 기소돼",
+        "summaryLines": [
+          "김병주 회장 빠졌지만",
+          "'1.5조 사기 의혹' MBK 임원들 법정 선다, 김광일 부회장 등 핵심 경영진 5명 기소돼"
+        ],
+        "tagVersion": "news-taxonomy-v1",
+        "sectionOrder": 5,
+        "gpNames": [
+          "엠비케이파트너스"
+        ],
+        "gpProfileLinks": [
+          {
+            "id": "2",
+            "name": "엠비케이파트너스",
+            "url": "https://kpef-gp.vercel.app/gp-2.html"
+          }
+        ],
+        "lpNames": [],
+        "lpProfileLinks": [],
+        "peopleCount": 0,
+        "searchTerms": [],
+        "programLinks": []
+      }
+    ]
+  },
+  {
     "reportDate": "2026-12-31",
     "visibleDate": "2026.12.31",
     "basis": "",
@@ -14160,674 +14529,6 @@
         ],
         "tagVersion": "news-taxonomy-v1",
         "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      }
-    ]
-  },
-  {
-    "reportDate": "2026-12-02",
-    "visibleDate": "2026.12.02",
-    "basis": "",
-    "articleCount": 21,
-    "articles": [
-      {
-        "id": "clip-20261202-0",
-        "rank": 0,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "[오케스트라PE-KMCT M&A]① 고베제강·미쓰비시가 세운 日 동관기업, 오케스트라PE 품에",
-        "titleBadges": [],
-        "source": "블로터",
-        "sourceBadge": "블로터",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.bloter.net/news/articleView.html?idxno=680166",
-        "summaryText": "오케스트라프라이빗에쿼티(오케스트라PE)가 일본 동관 제조기업 KMCT를 인수한다. KMCT는 고베제강과 미쓰비시머티리얼즈의 합작사로 출발해 일본 사모펀드 운용사(PEF) 마루노우치캐피탈을 거쳤다.",
-        "summaryLines": [
-          "오케스트라프라이빗에쿼티(오케스트라PE)가 일본 동관 제조기업 KMCT를 인수",
-          "KMCT는 고베제강과 미쓰비시머티리얼즈의 합작사로 출발해 일본 사모펀드 운용사(PEF) 마루노우치캐피탈을 거쳤다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-1",
-        "rank": 1,
-        "section": "Deal",
-        "subCategory": "Financing",
-        "rawSection": "Deal",
-        "title": "“회수 후 재투자” SBVA, 노타 CB 254억 인수",
-        "titleBadges": [],
-        "source": "조선비즈",
-        "sourceBadge": "조",
-        "sourceIconUrl": "https://biz.chosun.com/pf/resources/icons/favicon_chosun.png?d=446",
-        "sourceIconStyle": "",
-        "url": "https://biz.chosun.com/stock/stock_general/2026/12/01/WEKTRGRKPRBMTGKXKLIFAAJNKI",
-        "summaryText": "벤처캐피털(VC) SBVA가 코스닥 상장사 노타에 254억원을 재투자한다. 노타가 발행하는 334억원 규모 사모 전환사채(CB)의 4분의 3을 SBVA 펀드가 인수하기로 했다.",
-        "summaryLines": [
-          "벤처캐피털(VC) SBVA가 코스닥 상장사 노타에 254억원을 재투자",
-          "노타가 발행하는 334억원 규모 사모 전환사채(CB)의 4분의 3을 SBVA 펀드가 인수하기로"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-2",
-        "rank": 2,
-        "section": "Deal",
-        "subCategory": "Issue",
-        "rawSection": "Deal",
-        "title": "[마켓인]자금 조달 난항에…VIG 유영산업 매각 무산되나",
-        "titleBadges": [],
-        "source": "이데일리",
-        "sourceBadge": "이데",
-        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04470646645674256",
-        "summaryText": "이 기사는 2026년12월01일 16시17분에 마켓인 프리미엄 콘텐츠로 선공개 되었습니다. 국내 사모펀드(PEF) 운용사 VIG파트너스가 추진 중인 신발 소재 기업 유영산업 매각이 무산 위기에 놓였다.",
-        "summaryLines": [
-          "국내 사모펀드(PEF) 운용사 VIG파트너스가 추진 중인 신발 소재 기업 유영산업 매각이 무산 위기에 놓였다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [
-          "브이아이지파트너스"
-        ],
-        "gpProfileLinks": [
-          {
-            "id": "1048",
-            "name": "브이아이지파트너스",
-            "url": "https://kpef-gp.vercel.app/gp-1048.html"
-          }
-        ],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-3",
-        "rank": 3,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "돈 덜 빌리고 '곳간'부터 활용 …\"M&A 계획 없다\" 77%",
-        "titleBadges": [],
-        "source": "매일경제",
-        "sourceBadge": "매",
-        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.mk.co.kr/news/business/12223072",
-        "summaryText": "47개社 내년 자금운용 보니고금리발 조달비용 상승 우려비핵심 자산·지분 매각 무게\"신용악화 기업 더 늘 것\" 43%비용절감에도 AI투자는 확대\"IPO시장 올해보다 위축\" 40%내년 기대주는 토스·무신사順",
-        "summaryLines": [
-          "47개社 내년 자금운용 보니고금리발 조달비용 상승 우려비핵심 자산·지분 매각 무게\"신용악화 기업 더 늘 것\" 43…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-4",
-        "rank": 4,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "나우IB캐피탈, 빙과 제조사 어니스트에프앤티 경영권 인수",
-        "titleBadges": [],
-        "source": "조선비즈",
-        "sourceBadge": "조",
-        "sourceIconUrl": "https://biz.chosun.com/pf/resources/icons/favicon_chosun.png?d=446",
-        "sourceIconStyle": "",
-        "url": "https://biz.chosun.com/stock/market_trend/2026/12/01/T5PVELJSRBEJVEAAR7YWX7FWHU",
-        "summaryText": "이 기사는 2026년 12월 1일 15시 43분 조선비즈 머니무브(MM) 사이트에 표출됐습니다. 국내 사모펀드(PEF) 운용사 나우IB캐피탈이 빙과 제품을 만드는 농업회사법인 어니스트에프앤티를 인수한다.",
-        "summaryLines": [
-          "국내 사모펀드(PEF) 운용사 나우IB캐피탈이 빙과 제품을 만드는 농업회사법인 어니스트에프앤티를 인수"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-5",
-        "rank": 5,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "유진그룹, 다올투자증권 인수…합병 땐 자기자본 15위 도약",
-        "titleBadges": [],
-        "source": "딜사이트",
-        "sourceBadge": "딜",
-        "sourceIconUrl": "https://dealsite.co.kr/static/images/favicon.svg",
-        "sourceIconStyle": "",
-        "url": "https://dealsite.co.kr/articles/173892",
-        "summaryText": "유진투자증권이 다올투자증권 주식 3064만7436주를 3001억6986만원에 현금 취득하기로 결정했다. 양사의 자기자본을 합산하면 2조699억원으로 중소형 증권사 중 15위 수준에 해당한다.",
-        "summaryLines": [
-          "유진투자증권이 다올투자증권 주식 3064만7436주를 3001억6986만원에 현금 취득하기로 결정",
-          "양사의 자기자본을 합산하면 2조699억원으로 중소형 증권사 중 15위 수준에 해당"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-6",
-        "rank": 6,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "[마켓인]유진투자증권, 3002억원에 다올투자증권 품는다…합병 추진(종합)",
-        "titleBadges": [],
-        "source": "이데일리",
-        "sourceBadge": "이데",
-        "sourceIconUrl": "https://image.edaily.co.kr/images/favicon/favicon_180x180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04001606645674256",
-        "summaryText": "유진투자증권이 다올투자증권 경영권을 3002억원에 인수한다. 인수 이후 양사 간 합병을 추진해 자기자본을 늘리고 기존 사업의 수익성과 경쟁력을 강화한다는 구상이다.",
-        "summaryLines": [
-          "유진투자증권이 다올투자증권 경영권을 3002억원에 인수",
-          "인수 이후 양사 간 합병을 추진해 자기자본을 늘리고 기존 사업의 수익성과 경쟁력을 강화한다는 구상이다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-7",
-        "rank": 7,
-        "section": "Deal",
-        "subCategory": "Acquisition",
-        "rawSection": "Deal",
-        "title": "유진그룹, 다올證 품고 금융영토 확장…'자본 2조 증권사' 도약",
-        "titleBadges": [],
-        "source": "이투데이",
-        "sourceBadge": "투",
-        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
-        "url": "https://www.etoday.co.kr/news/view/2655347",
-        "summaryText": "증권·운용·저축은행·PE 아우르는 금융 포트폴리오 확대합병 시 자기자본 2조원 넘어…기업금융 경쟁력 강화대형사 중심 시장 재편에 중소형 증권사 M&A",
-        "summaryLines": [
-          "증권·운용·저축은행·PE 아우르는 금융 포트폴리오 확대합병 시 자기자본 2조원 넘어",
-          "기업금융 경쟁력 강화대형사 중심 시장 재편에 중소형 증권사 M&A"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-8",
-        "rank": 8,
-        "section": "Deal",
-        "subCategory": "Auction",
-        "rawSection": "Deal",
-        "title": "베인캐피탈, 타나베파마 亞 사업 매각…주관사에 BofA",
-        "titleBadges": [],
-        "source": "매일경제",
-        "sourceBadge": "매",
-        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.mk.co.kr/news/stock/12223139",
-        "summaryText": "창업 348년 된 장수 제약사 한국·대만·동남아 사업부 몸값 2000억 넘게 거론 日 전략적 투자자 인수 유력",
-        "summaryLines": [
-          "창업 348년 된 장수 제약사 한국·대만·동남아 사업부 몸값 2000억 넘게 거론 日 전략적 투자자 인수 유력"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-9",
-        "rank": 9,
-        "section": "Deal",
-        "subCategory": "Exit",
-        "rawSection": "Deal",
-        "title": "동양, 300억원 투자로 1683억원 회수…출자금 5.6배 성과",
-        "titleBadges": [],
-        "source": "매일경제",
-        "sourceBadge": "매",
-        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.mk.co.kr/news/stock/12222907",
-        "summaryText": "유진그룹 계열사 동양은 우리금융지주 투자를 통해 약 5년 만에 1683억원 규모의 투자금을 회수했다고 1일 밝혔다. 지난 2021년 최초 출자금 300억원 대비 약 5.6배에 달하는 규모다.",
-        "summaryLines": [
-          "유진그룹 계열사 동양은 우리금융지주 투자를 통해 약 5년 만에 1683억원 규모의 투자금을 회수했다고 1일",
-          "지난 2021년 최초 출자금 300억원 대비 약 5.6배에 달하는 규모다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-10",
-        "rank": 10,
-        "section": "Deal",
-        "subCategory": "Exit",
-        "rawSection": "Deal",
-        "title": "동양, 우리금융지주 투자금 1683억원 규모 회수",
-        "titleBadges": [],
-        "source": "뉴스핌",
-        "sourceBadge": "핌",
-        "sourceIconUrl": "https://img.newspim.com/m/mweb/favicon_144X144V2.png",
-        "sourceIconStyle": "",
-        "url": "https://www.newspim.com/news/view/20261201000912",
-        "summaryText": "[서울=뉴스핌] 설희 기자= 유진그룹 계열사 동양이 우리금융지주 투자를 통해 약 5년 만에 1683억원 규모의 투자금을 회수했다고 1일 밝혔다. 지난 2021년 최초 출자금 300억원 대비 약 5.6배에 달하는 규모다.이번 투자는 지난 2021년 예금보험공사의",
-        "summaryLines": [
-          "유진그룹 계열사 동양이 우리금융지주 투자를 통해 약 5년 만에 1683억원 규모의 투자금을 회수했다고 1일",
-          "지난 2021년 최초 출자금 300억원 대비 약 5.6배에 달하는 규모다",
-          "이번 투자는 지난 2021년 예금보험공사의"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 2,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "예금보험기금"
-        ],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-11",
-        "rank": 11,
-        "section": "LP",
-        "subCategory": "Allocation",
-        "rawSection": "LP",
-        "title": "국민연금, 대체투자 여력 늘린다…'프로젝트 펀드' 위탁 비중서 제외",
-        "titleBadges": [],
-        "source": "아시아경제",
-        "sourceBadge": "아경",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.asiae.co.kr/article/2026120118371678661",
-        "summaryText": "국민연금이 대체투자 위탁운용 비중 상한(99%)에 막혀 대체투자를 늘리지 못하는 일이 없도록 비중 계산 방식을 바.",
-        "summaryLines": [
-          "국민연금이 대체투자 위탁운용 비중 상한(99%)에 막혀 대체투자를 늘리지 못하는 일이 없도록 비중 계산 방식을 바"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금"
-        ],
-        "lpProfileLinks": [
-          {
-            "code": "nps",
-            "name": "국민연금기금",
-            "url": "https://kpef-lp.vercel.app/institution-nps.html"
-          }
-        ],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-12",
-        "rank": 12,
-        "section": "LP",
-        "subCategory": "Mandate",
-        "rawSection": "LP",
-        "title": "국민연금, 대체투자 위탁운용 산정서 ‘프로젝트 펀드’ 제외 [시그널]",
-        "titleBadges": [],
-        "source": "서울경제",
-        "sourceBadge": "서",
-        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
-        "sourceIconStyle": "",
-        "url": "https://www.sedaily.com/article/20121449",
-        "summaryText": "국민연금이 대체투자 위탁운용 비중을 산정할 때 직접투자 성격이 있는 프로젝트 펀드를 제외하기로 했다. 위탁운용 비중이 목표범위 상한에 근접하면서 대체투자 확대에 제약이 발생할 수 있다는 판단에서다.",
-        "summaryLines": [
-          "국민연금이 대체투자 위탁운용 비중을 산정할 때 직접투자 성격이 있는 프로젝트 펀드를 제외하기로",
-          "위탁운용 비중이 목표범위 상한에 근접하면서 대체투자 확대에 제약이 발생할 수 있다는 판단에서다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금"
-        ],
-        "lpProfileLinks": [
-          {
-            "code": "nps",
-            "name": "국민연금기금",
-            "url": "https://kpef-lp.vercel.app/institution-nps.html"
-          }
-        ],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-13",
-        "rank": 13,
-        "section": "LP",
-        "subCategory": "Mandate",
-        "rawSection": "LP",
-        "title": "국민연금, 237조 대체투자 위탁운용 제약 푼다",
-        "titleBadges": [],
-        "source": "한국경제",
-        "sourceBadge": "한경",
-        "sourceIconUrl": "https://hkstatic.hankyung.com/resource/common/img/logo/logo-hk-short-w.svg",
-        "sourceIconStyle": "--logo-bg: #17376f; --logo-border: #17376f; --logo-img-width: 30px; --logo-img-height: 18px;",
-        "url": "https://marketinsight.hankyung.com/article/202612012872r",
-        "summaryText": "국민연금, 237조 대체투자 위탁운용 제약 푼다, 프로젝트펀드 위탁운용 비중 산정서 제외 새 기준 적용하면 98.6%서 76.8%로 올해 연금 급여 지급 예산 1조2540억원 증액",
-        "summaryLines": [
-          "프로젝트펀드 위탁운용 비중 산정서 제외 새 기준 적용하면 98.6%서 76.8%로 올해 연금 급여 지급 예산 1조…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금"
-        ],
-        "lpProfileLinks": [
-          {
-            "code": "nps",
-            "name": "국민연금기금",
-            "url": "https://kpef-lp.vercel.app/institution-nps.html"
-          }
-        ],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-14",
-        "rank": 14,
-        "section": "LP",
-        "subCategory": "Allocation",
-        "rawSection": "LP",
-        "title": "국민연금, 대체투자 확대 제약 푼다…프로젝트펀드 위탁비중 산정서 제외",
-        "titleBadges": [],
-        "source": "이투데이",
-        "sourceBadge": "투",
-        "sourceIconUrl": "https://www.etoday.co.kr/images/etoday_logo_pc.png",
-        "sourceIconStyle": "--logo-img-width: 31px; --logo-img-height: 15px;",
-        "url": "https://www.etoday.co.kr/news/view/2655485",
-        "summaryText": "▲전북특별자치도 전주시 덕진구에 위치한 국민연금 기금운용본부. (국민연금공단)국민연금이 대체투자 확대를 제약할 수 있는 위탁운용 비중 산정 방",
-        "summaryLines": [
-          "(국민연금공단)국민연금이 대체투자 확대를 제약할 수 있는 위탁운용 비중 산정 방"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금"
-        ],
-        "lpProfileLinks": [
-          {
-            "code": "nps",
-            "name": "국민연금기금",
-            "url": "https://kpef-lp.vercel.app/institution-nps.html"
-          }
-        ],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-15",
-        "rank": 15,
-        "section": "LP",
-        "subCategory": "Mandate",
-        "rawSection": "LP",
-        "title": "국민연금 대체투자 여지 더 높인다…위탁운용 비중 산정 시 '프로젝트 펀드' 제외",
-        "titleBadges": [],
-        "source": "파이낸셜뉴스",
-        "sourceBadge": "파",
-        "sourceIconUrl": "https://static.fnnews.com/resources/w/img/icon2020/favicon-96x96.png",
-        "sourceIconStyle": "",
-        "url": "https://www.fnnews.com/news/202612011807272444",
-        "summaryText": "국민연금기금운용위원회(기금위)가 대체투자 위탁운용 비중에서 프로젝트 펀드를 비중 산정 시 제외하기로 했다. 직접투자 성격이 강하다는 이유에서다.",
-        "summaryLines": [
-          "국민연금기금운용위원회(기금위)가 대체투자 위탁운용 비중에서 프로젝트 펀드를 비중 산정 시 제외하기로",
-          "직접투자 성격이 강하다는 이유에서다"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 3,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금"
-        ],
-        "lpProfileLinks": [
-          {
-            "code": "nps",
-            "name": "국민연금기금",
-            "url": "https://kpef-lp.vercel.app/institution-nps.html"
-          }
-        ],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-16",
-        "rank": 16,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "‘K-뷰티’ 열풍에 ‘중동머니’도 꽂혔다",
-        "titleBadges": [],
-        "source": "헤럴드경제",
-        "sourceBadge": "헤",
-        "sourceIconUrl": "https://static.heraldcorp.com/wbazic/biz/www/image/m_touch_icon180.png",
-        "sourceIconStyle": "",
-        "url": "https://biz.heraldcorp.com/article/10955527",
-        "summaryText": "국내 중견 화장품 ODM(제조자 개발생산) 업체에 글로벌 사모펀드(PE) 운용사들의 러브콜이 이어지고 있는 가운데, 2일 투자은행(IB) 업계에 따르면 맥쿼리PE가 추진한 화성",
-        "summaryLines": [
-          "국내 중견 화장품 ODM(제조자 개발생산) 업체에 글로벌 사모펀드(PE) 운용사들의 러브콜이 이어지고 있는 가운데",
-          "2일 투자은행(IB) 업계에 따르면 맥쿼리PE가 추진한 화성"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-17",
-        "rank": 17,
-        "section": "GP",
-        "subCategory": "People",
-        "rawSection": "GP",
-        "title": "[인터뷰] 최성환 리서치알음 대표 \"투명한 리서치가 코스닥 IR 해법\"",
-        "titleBadges": [],
-        "source": "블로터",
-        "sourceBadge": "블로터",
-        "sourceIconUrl": "",
-        "sourceIconStyle": "",
-        "url": "https://www.bloter.net/news/articleView.html?idxno=680065",
-        "summaryText": "현재 국민연금과 산업은행 자금은 2~3조원 단위 대형주 펀드에 집중되고, 국민성장펀드나 노란우산공제회... 펀드를 출자하고 검증된 독립리서치 업계가 종목 분석 자문을 맡는 협업 구조를 제안할 계획\"이라고 밝혔다....",
-        "summaryLines": [
-          "현재 국민연금과 산업은행 자금은 2~3조원 단위 대형주 펀드에 집중되고, 국민성장펀드나 노란우산공제회",
-          "펀드를 출자하고 검증된 독립리서치 업계가 종목 분석 자문을 맡는 협업 구조를 제안할 계획\"이라고"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금",
-          "한국산업은행",
-          "중소기업중앙회"
-        ],
-        "lpProfileLinks": [
-          {
-            "code": "nps",
-            "name": "국민연금기금",
-            "url": "https://kpef-lp.vercel.app/institution-nps.html"
-          },
-          {
-            "code": "kdb",
-            "name": "한국산업은행",
-            "url": "https://kpef-lp.vercel.app/institution-kdb.html"
-          },
-          {
-            "code": "kbiz",
-            "name": "중소기업중앙회",
-            "url": "https://kpef-lp.vercel.app/institution-kbiz.html"
-          }
-        ],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-18",
-        "rank": 18,
-        "section": "GP",
-        "subCategory": "Strategy",
-        "rawSection": "GP",
-        "title": "국민연금, 올해 급여지급 예산 1.25조원 증액",
-        "titleBadges": [],
-        "source": "뉴스핌",
-        "sourceBadge": "핌",
-        "sourceIconUrl": "https://img.newspim.com/m/mweb/favicon_144X144V2.png",
-        "sourceIconStyle": "",
-        "url": "https://www.newspim.com/news/view/20261201001273",
-        "summaryText": "[서울=뉴스핌] 양태훈 기자 = 국민연금기금운용위원회가 노령연금 등 국민연금 급여의 원활한 지급을 위해 올해 급여지급 예산을 1조2540억원 증액했다. 대체투자 확대를 위한 위탁운용 비중 산정방식도 개편했다.국민연금기금운용위원회(이하 기금위)는 1일 오후 정부",
-        "summaryLines": [
-          "국민연금기금운용위원회가 노령연금 등 국민연금 급여의 원활한 지급을 위해 올해 급여지급 예산을 1조2540억원 증액",
-          "대체투자 확대를 위한 위탁운용 비중 산정방식도 개편",
-          "국민연금기금운용위원회(이하 기금위)는 1일 오후 정부"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 4,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [
-          "국민연금기금"
-        ],
-        "lpProfileLinks": [
-          {
-            "code": "nps",
-            "name": "국민연금기금",
-            "url": "https://kpef-lp.vercel.app/institution-nps.html"
-          }
-        ],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-19",
-        "rank": 19,
-        "section": "Market",
-        "subCategory": "Regulation",
-        "rawSection": "Market",
-        "title": "‘1.5조 소송전’ 카카오·TPG, 이번엔 이사 선임 충돌[시그널]",
-        "titleBadges": [],
-        "source": "서울경제",
-        "sourceBadge": "서",
-        "sourceIconUrl": "https://static.sedaily.com/img/favicon-228.png",
-        "sourceIconStyle": "",
-        "url": "https://www.sedaily.com/article/20121314",
-        "summaryText": "글로벌 사모펀드(PEF) 텍사스퍼시픽그룹(TPG)이 카카오모빌리티의 반대에도 불구하고 윤신원 TPG 한국 부대표를 이사 후보로 재지명했다. 1조 5000억 원 규모의 국제중재 소송으로 맞붙은 카카오와 TPG가 이번에는 이사회 구성권을 둘러싸고 충돌하는 양상이다.",
-        "summaryLines": [
-          "글로벌 사모펀드(PEF) 텍사스퍼시픽그룹(TPG)이 카카오모빌리티의 반대에도 불구하고 윤신원 TPG 한국 부대표를…",
-          "1조 5000억 원 규모의 국제중재 소송으로 맞붙은 카카오와 TPG가 이번에는 이사회 구성권을 둘러싸고 충돌하는…"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
-        "gpNames": [],
-        "gpProfileLinks": [],
-        "lpNames": [],
-        "lpProfileLinks": [],
-        "peopleCount": 0,
-        "searchTerms": [],
-        "programLinks": []
-      },
-      {
-        "id": "clip-20261202-20",
-        "rank": 20,
-        "section": "Market",
-        "subCategory": "Market View",
-        "rawSection": "Market",
-        "title": "주가의 역습 … 상반기 발행 CB 75%, 손실 위기",
-        "titleBadges": [],
-        "source": "매일경제",
-        "sourceBadge": "매",
-        "sourceIconUrl": "https://static.mk.co.kr/favicon_180180.png",
-        "sourceIconStyle": "",
-        "url": "https://www.mk.co.kr/news/stock/12223085",
-        "summaryText": "하반기 급락장에 투자자 울상절반가량은 이자도 한 푼 없어대기업 물량도 속속 손실구간",
-        "summaryLines": [
-          "하반기 급락장에 투자자 울상절반가량은 이자도 한 푼 없어대기업 물량도 속속 손실구간"
-        ],
-        "tagVersion": "news-taxonomy-v1",
-        "sectionOrder": 5,
         "gpNames": [],
         "gpProfileLinks": [],
         "lpNames": [],
